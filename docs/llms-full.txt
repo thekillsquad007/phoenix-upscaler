@@ -1838,8 +1838,8 @@ Neural video restoration using paired frames, so motion stays consistent instead
 
 With Generative, the main screen asks one question, how much detail:
 
-- **Best** is the default and the recommended choice. The AI rebuilds the whole picture at full size, so restores come out clean and sharp.
-- **Balanced** is faster and suits long videos. Best takes one and a half to three times as long.
+- **Best** is the default and the recommended choice. The AI works on the full-size picture, so you get real HD detail with clean, natural edges.
+- **Balanced** is faster, so it suits long videos. The AI works on a smaller copy of the picture: still much sharper than the original, but low-resolution video can show faint outlines around edges. Best takes one and a half to three times as long.
 
 Phoenix will never quietly give you a lesser result than the one you chose. If Generative is not set up, it says so and tells you what to do. If your PC has no graphics card Phoenix can use, it tells you that too, and points you to the cloud studio instead of producing a restore that isn't worth keeping.
 
@@ -1932,7 +1932,7 @@ Install it, drag your video onto the window, choose how much detail (Best is the
 
 ### Should I choose Best or Balanced?
 
-Best, unless the video is long or you are in a hurry. Best rebuilds the whole picture at full size, which is what makes a restore look clean and sharp. Balanced is faster; Best takes one and a half to three times as long.
+Best, unless the video is long or you are in a hurry. The AI works on the full-size picture, so you get real HD detail with clean, natural edges. Balanced is faster, so it suits long videos. The AI works on a smaller copy of the picture: still much sharper than the original, but low-resolution video can show faint outlines around edges. Best takes one and a half to three times as long.
 
 ### What PC do I need for Phoenix Upscaler?
 
