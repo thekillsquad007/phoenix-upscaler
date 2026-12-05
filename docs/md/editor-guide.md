@@ -1,18 +1,18 @@
 ---
 title: "Phoenix Editor guide: setup and your first edit"
 description: "How to set up Phoenix Editor and make your first edit: install it, drop in a VOD, review the cuts it found, and export a long edit plus captioned Shorts."
-url: https://phoenixlabs.space/editor-guide
+url: https://getphoenixlabs.com/editor-guide
 ---
 
 # Setup and your first edit
 
 Start to finish, from installing Phoenix Editor to exporting a finished long-form cut and a set of captioned Shorts. About ten minutes of your attention, plus however long your recording takes to process.
 
-[Get the installer](https://phoenixlabs.space/editor#download)
+[Get the installer](https://getphoenixlabs.com/editor#download)
 
 ## 1. Install it
 
-Download the installer from the [download section](https://phoenixlabs.space/editor#download) and run it. Phoenix Editor installs for your user account, so it does not ask for an administrator password.
+Download the installer from the [download section](https://getphoenixlabs.com/editor#download) and run it. Phoenix Editor installs for your user account, so it does not ask for an administrator password.
 
 Windows will probably show a blue “Windows protected your PC” box the first time. That appears for any installer without a paid code signing certificate, not because anything is wrong with the file. Click **More info**, then **Run anyway**.
 
@@ -83,4 +83,4 @@ Phoenix keeps working files next to your exports so a re-render does not have to
 
 ## Ready to try it on a real VOD?
 
-[Download Phoenix Editor](https://phoenixlabs.space/editor#download)
+[Download Phoenix Editor](https://getphoenixlabs.com/editor#download)

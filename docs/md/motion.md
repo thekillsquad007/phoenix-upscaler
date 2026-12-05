@@ -1,10 +1,10 @@
 ---
 title: "Phoenix Motion: image to video AI with sound, from $0.59"
 description: "Upload an image, say what should happen, and get a five-second video with sound. Logos, art, product shots, portraits and loops. From $0.59 a clip."
-url: https://phoenixlabs.space/motion
+url: https://getphoenixlabs.com/motion
 ---
 
-![](https://phoenixlabs.space/assets/brand/products/motion-mark-96.png)
+![](https://getphoenixlabs.com/assets/brand/products/motion-mark-96.png)
 
 Phoenix Motion · image to video
 
@@ -12,9 +12,9 @@ Phoenix Motion · image to video
 
 Phoenix Motion turns a still image into a five-second video, sound included. Drop in a picture and say what should happen. Logos, concept art, product shots, portraits, paintings, screenshots. If it's a still, it can move.
 
-[Make a clip](https://phoenixlabs.space/motion-app) [Run it on your own PC](https://phoenixlabs.space/motion-desktop)
+[Make a clip](https://getphoenixlabs.com/motion-app) [Run it on your own PC](https://getphoenixlabs.com/motion-desktop)
 
-In your browser from $0.59 a clip, paid from a balance. No subscription, no watermark. Or [Motion desktop](https://phoenixlabs.space/motion-desktop): unlimited clips on an 8 GB NVIDIA or AMD card, $49 for two years, free trial.
+In your browser from $0.59 a clip, paid from a balance. No subscription, no watermark. Or [Motion desktop](https://getphoenixlabs.com/motion-desktop): unlimited clips on an 8 GB NVIDIA or AMD card, $49 for two years, free trial.
 
 Our own logo, one prompt, first take. Unmute it: the fire is part of the clip.
 
@@ -42,7 +42,7 @@ Each of these started as a single still and the prompt under it. No editing afte
 
 **Loop:** “The phoenix logo stays completely still. Only glowing embers drift slowly upward around it and its edges shimmer with heat.” Everything else holds still, and the clip ends where it starts.
 
-Stills: the Phoenix Labs logo, and frames from *Color Harmony* and *Texas Farm Family* (public domain, Prelinger Archives). Animating family photos? Read [how to animate an old photo](https://phoenixlabs.space/animate-old-photos) first.
+Stills: the Phoenix Labs logo, and frames from *Color Harmony* and *Texas Farm Family* (public domain, Prelinger Archives). Animating family photos? Read [how to animate an old photo](https://getphoenixlabs.com/animate-old-photos) first.
 
 ## How it works
 
@@ -78,9 +78,9 @@ Per 5-second clip
 - A failed or refused clip costs nothing. The price goes straight back.
 - No subscription, no watermark, no account to make.
 
-[Make a clip](https://phoenixlabs.space/motion-app)
+[Make a clip](https://getphoenixlabs.com/motion-app)
 
-Card payments handled by Lemon Squeezy. Tax handled for you.
+Card payments handled by Creem. Tax handled for you.
 
 ### Why a balance and not a charge per clip
 
@@ -92,7 +92,7 @@ Your balance lives behind a private wallet key that your browser keeps. Every to
 
 ### Making lots of clips? Run it on your own PC
 
-[Phoenix Motion desktop](https://phoenixlabs.space/motion-desktop) makes clips on your own graphics card, 8 GB NVIDIA or AMD, with no per-clip price and nothing uploaded. Slower than here and no sound yet, but unlimited. $49 for two years, with a free trial.
+[Phoenix Motion desktop](https://getphoenixlabs.com/motion-desktop) makes clips on your own graphics card, 8 GB NVIDIA or AMD, with no per-clip price and nothing uploaded. Slower than here and no sound yet, but unlimited. $49 for two years, with a free trial.
 
 ## What you can make
 
@@ -134,8 +134,8 @@ A private code that stands for your balance, so there's no account or password. 
 
 ### Can an AI assistant make clips for me?
 
-Yes. Add our MCP server to your assistant and approve it once with a spending limit (or make it an agent key in the app, under your balance), and it can make clips from your balance up to that limit. [Setup for Claude, ChatGPT, Cursor and others](https://phoenixlabs.space/developers).
+Yes. Add our MCP server to your assistant and approve it once with a spending limit (or make it an agent key in the app, under your balance), and it can make clips from your balance up to that limit. [Setup for Claude, ChatGPT, Cursor and others](https://getphoenixlabs.com/developers).
 
 ## Pick an image. Make it move.
 
-[Make a clip](https://phoenixlabs.space/motion-app)
+[Make a clip](https://getphoenixlabs.com/motion-app)

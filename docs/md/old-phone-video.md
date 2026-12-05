@@ -1,7 +1,7 @@
 ---
 title: "How to make old phone videos look better | Phoenix Upscaler"
 description: "Old phone clips look soft, blocky and noisy on today's screens. Find the best copy, fix the compression, upscale once, and know what can't be saved."
-url: https://phoenixlabs.space/old-phone-video
+url: https://getphoenixlabs.com/old-phone-video
 ---
 
 Old phone video
@@ -53,7 +53,7 @@ It can clean up compression blocks, noise and softness, and give you a steady pi
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://phoenixlabs.space/upscaler) handles the restoring and upscaling for you: it reads each clip, deinterlaces only when it needs to, and picks its own settings for the source. It runs on your own Windows or Linux PC for $129 once, nothing uploads, and the free download restores 60-second clips so you can try your own footage first. On a Mac, or straight from your phone's browser, [Cloud Restore](https://phoenixlabs.space/studio) does the same restoration on our GPUs, from $2.99 a clip.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) handles the restoring and upscaling for you: it reads each clip, deinterlaces only when it needs to, and picks its own settings for the source. It runs on your own Windows or Linux PC for $129 once, nothing uploads, and the free download restores 60-second clips so you can try your own footage first. On a Mac, or straight from your phone's browser, [Cloud Restore](https://getphoenixlabs.com/studio) does the same restoration on our GPUs, from $2.99 a clip.
 
 ## Questions
 
@@ -71,7 +71,7 @@ Messaging apps compress videos again to save data, on top of the compression the
 
 ### Can I improve an old video on my phone?
 
-Phone editing apps can brighten a clip and sharpen it a little, but that sharpens the damage too. Real restoration needs a strong graphics card, which is why [Cloud Restore](https://phoenixlabs.space/studio) runs it on ours: open it in your phone's browser, upload the clip and pay for that one job.
+Phone editing apps can brighten a clip and sharpen it a little, but that sharpens the damage too. Real restoration needs a strong graphics card, which is why [Cloud Restore](https://getphoenixlabs.com/studio) runs it on ours: open it in your phone's browser, upload the clip and pay for that one job.
 
 ### Is there a free way to restore old phone videos?
 
@@ -81,10 +81,10 @@ Phoenix Upscaler's free download restores 60-second clips with a small watermark
 
 No. It gets you a clean, stable picture of what the old phone recorded, at a size that suits a modern screen. Anything promising to turn a 2010 clip into new-phone footage is inventing the difference.
 
-Related: [Deinterlacing video](https://phoenixlabs.space/deinterlace-video) · [Upscaling 240p and 360p video](https://phoenixlabs.space/upscale-low-resolution-video) · [How to restore old video](https://phoenixlabs.space/restore-old-video) · [Restoring VHS tapes at home](https://phoenixlabs.space/vhs-restoration-software) · [AI upscaling on an AMD Radeon](https://phoenixlabs.space/ai-video-upscaling-amd-gpu) · [Topaz Video AI alternative](https://phoenixlabs.space/topaz-video-ai-alternative) · [Phoenix Upscaler guide](https://phoenixlabs.space/upscaler-guide)
+Related: [Deinterlacing video](https://getphoenixlabs.com/deinterlace-video) · [Upscaling 240p and 360p video](https://getphoenixlabs.com/upscale-low-resolution-video) · [How to restore old video](https://getphoenixlabs.com/restore-old-video) · [Restoring VHS tapes at home](https://getphoenixlabs.com/vhs-restoration-software) · [AI upscaling on an AMD Radeon](https://getphoenixlabs.com/ai-video-upscaling-amd-gpu) · [Topaz Video AI alternative](https://getphoenixlabs.com/topaz-video-ai-alternative) · [Phoenix Upscaler guide](https://getphoenixlabs.com/upscaler-guide)
 
 ## Try it on one of your clips
 
 The free download restores 60-second clips with a small watermark. Pick one with a face in it and judge the result yourself.
 
-[Download Phoenix](https://phoenixlabs.space/upscaler#download)
+[Download Phoenix](https://getphoenixlabs.com/upscaler#download)

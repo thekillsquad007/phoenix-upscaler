@@ -1,7 +1,7 @@
 ---
 title: "How to restore old video: tapes, DVDs, film and phone clips"
 description: "How to restore old video from tapes, DVDs, film scans or an old phone: work out what's wrong, fix it in the right order, and know what restoration can't do."
-url: https://phoenixlabs.space/restore-old-video
+url: https://getphoenixlabs.com/restore-old-video
 ---
 
 Guide
@@ -10,7 +10,7 @@ Guide
 
 Tapes, DVDs, film scans and the phone clips you shot ten years ago all go soft in different ways. Fix the damage in the right order and they can look good on a modern screen. Fix it in the wrong order and you mostly get sharper noise.
 
-Updated 28 September 2026
+Updated 26 November 2026
 
 ## First, work out what's actually wrong
 
@@ -33,11 +33,11 @@ Most old footage has two or three of these at once, and each needs a different f
 
 ## Old phone video
 
-Phone clips from the early 2010s are the most common thing people want fixed, and often the most rewarding, because the subject is usually someone you know. They're progressive, so there's nothing to deinterlace, but they're small, compressed hard, and noisy anywhere the light was poor. Hunt down the original file if you can: the copy in your chat history or on a social site has been squeezed at least once more. The [old phone video guide](https://phoenixlabs.space/old-phone-video) covers where originals hide and what to expect.
+Phone clips from the early 2010s are the most common thing people want fixed, and often the most rewarding, because the subject is usually someone you know. They're progressive, so there's nothing to deinterlace, but they're small, compressed hard, and noisy anywhere the light was poor. Hunt down the original file if you can: the copy in your chat history or on a social site has been squeezed at least once more. The [old phone video guide](https://getphoenixlabs.com/old-phone-video) covers where originals hide and what to expect.
 
 ## Tapes: VHS, Hi8, MiniDV
 
-Tape needs deinterlacing and noise removal before anything else, and the capture matters as much as the restore. The [VHS restoration guide](https://phoenixlabs.space/vhs-restoration-software) covers capturing and checking a tape before you commit hours to it.
+Tape needs deinterlacing and noise removal before anything else, and the capture matters as much as the restore. The [VHS restoration guide](https://getphoenixlabs.com/vhs-restoration-software) covers capturing and checking a tape before you commit hours to it.
 
 ## Film scans
 
@@ -53,7 +53,7 @@ It can't recover detail the camera never recorded. A shot that was out of focus 
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://phoenixlabs.space/upscaler) does steps two to six for you. It reads the footage, deinterlaces when it needs to, and picks its own settings for the source. It runs on your own PC for $129 once, and the free download restores 60-second clips so you can try your own footage first. No gaming PC? [Cloud Restore](https://phoenixlabs.space/studio) does the same restoration on our GPUs, from $2.99 a clip.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) does steps two to six for you. It reads the footage, deinterlaces when it needs to, and picks its own settings for the source. It runs on your own PC for $129 once, and the free download restores 60-second clips so you can try your own footage first. No gaming PC? [Cloud Restore](https://getphoenixlabs.com/studio) does the same restoration on our GPUs, from $2.99 a clip.
 
 ## Questions
 
@@ -73,10 +73,26 @@ Lightly, if at all. Current restoration models are trained on noisy footage and 
 
 Yes. Phoenix Upscaler does all its work on your own computer, and once activated it doesn't need an internet connection.
 
-Related: [Deinterlacing video](https://phoenixlabs.space/deinterlace-video) · [Upscaling a DVD to HD](https://phoenixlabs.space/upscale-dvd-to-hd) · [Restoring VHS tapes at home](https://phoenixlabs.space/vhs-restoration-software) · [Making old phone video look better](https://phoenixlabs.space/old-phone-video) · [Upscaling 240p and 360p video](https://phoenixlabs.space/upscale-low-resolution-video) · [Topaz Video AI alternative](https://phoenixlabs.space/topaz-video-ai-alternative) · [AI upscaling on an AMD Radeon](https://phoenixlabs.space/ai-video-upscaling-amd-gpu) · [Phoenix Upscaler guide](https://phoenixlabs.space/upscaler-guide)
+### What is the best software to restore old video?
+
+It depends on what you want to pay and how much you want to tinker. Phoenix Upscaler runs on your own Windows or Linux PC for $129 once and picks its settings for you. Topaz Video is the best-known alternative, on Windows and Mac, and is sold only as a subscription, $299 a year. If you're happy with scripts, free tools such as QTGMC for deinterlacing and Video2X for upscaling do a lot, with more setup.
+
+### Are there free ways to restore old video?
+
+Yes, with some setup. QTGMC deinterlaces tape and DVD footage well, and Video2X upscales with open models. Phoenix Upscaler's free download restores 60-second clips with a small watermark, which is enough to test your own footage before paying for anything.
+
+### What PC do I need to restore old video with Phoenix?
+
+A Windows 10/11 or Linux PC. On Windows, any modern graphics card with 4 GB of video memory handles the standard and Enhanced modes. The deepest mode, Generative, needs an NVIDIA card with 8 GB or more, or on AMD an RX 7800 XT, RX 7900 or RX 9000 series card. On Linux, an AMD or NVIDIA card with 8 GB or more. Without a suitable card, Cloud Restore does the work on our GPUs.
+
+### How long does it take to restore old video?
+
+It depends on your graphics card and the mode. Time a 30-second test and multiply: a one-hour tape is 120 of those. You can also restore just the sections you care about rather than every minute.
+
+Related: [Deinterlacing video](https://getphoenixlabs.com/deinterlace-video) · [Upscaling a DVD to HD](https://getphoenixlabs.com/upscale-dvd-to-hd) · [Restoring VHS tapes at home](https://getphoenixlabs.com/vhs-restoration-software) · [Making old phone video look better](https://getphoenixlabs.com/old-phone-video) · [Upscaling 240p and 360p video](https://getphoenixlabs.com/upscale-low-resolution-video) · [Topaz Video AI alternative](https://getphoenixlabs.com/topaz-video-ai-alternative) · [AI upscaling on an AMD Radeon](https://getphoenixlabs.com/ai-video-upscaling-amd-gpu) · [Phoenix Upscaler guide](https://getphoenixlabs.com/upscaler-guide)
 
 ## Try it on your own footage
 
 The free download restores 60-second clips with a small watermark. Pick a short section with a face in it and judge the result yourself.
 
-[Download Phoenix](https://phoenixlabs.space/upscaler#download)
+[Download Phoenix](https://getphoenixlabs.com/upscaler#download)

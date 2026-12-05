@@ -1,7 +1,7 @@
 ---
 title: "How to upscale a DVD to HD (1080p) | Phoenix Upscaler"
 description: "Home DVDs look soft and blocky on a big TV. How to copy the video off the disc, fix its shape and interlacing, and upscale it to 1080p without new damage."
-url: https://phoenixlabs.space/upscale-dvd-to-hd
+url: https://getphoenixlabs.com/upscale-dvd-to-hd
 ---
 
 DVD
@@ -36,7 +36,7 @@ Resizing to square pixels before upscaling settles it for every tool that comes 
 
 Pause on something moving. Fine horizontal stripes on its edges mean the disc is interlaced. Home video needs a deinterlacer, and it has to run before anything else touches the picture.
 
-Discs of films and TV series from NTSC countries are different. They usually carry 24-frame film spread over 30-frame video in a 3:2 pattern, which needs inverse telecine, not deinterlacing. The [deinterlacing guide](https://phoenixlabs.space/deinterlace-video) explains both and has the commands.
+Discs of films and TV series from NTSC countries are different. They usually carry 24-frame film spread over 30-frame video in a 3:2 pattern, which needs inverse telecine, not deinterlacing. The [deinterlacing guide](https://getphoenixlabs.com/deinterlace-video) explains both and has the commands.
 
 ## 4. Upscale once, to 1080p
 
@@ -82,7 +82,7 @@ Done this way, a home DVD at 1080p looks like a clean, steady, slightly soft HD 
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://phoenixlabs.space/upscaler) takes the cleaned file from the steps above and does the rest. It checks for interlacing and only deinterlaces when it's there, and its restoration models are trained to repair compression damage rather than sharpen it. Generative mode rebuilds texture in faces and fabric, then finishes at up to 1080p. It runs on your own Windows or Linux PC, NVIDIA or AMD, for $129 once. It also reads the pixel shape the DVD declares and restores the picture at its proper 4:3 or 16:9 shape, so you can skip step 2. The free download restores 60-second clips with a small watermark, so try a chapter of yours before you buy.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) takes the cleaned file from the steps above and does the rest. It checks for interlacing and only deinterlaces when it's there, and its restoration models are trained to repair compression damage rather than sharpen it. Generative mode rebuilds texture in faces and fabric, then finishes at up to 1080p. It runs on your own Windows or Linux PC, NVIDIA or AMD, for $129 once. It also reads the pixel shape the DVD declares and restores the picture at its proper 4:3 or 16:9 shape, so you can skip step 2. The free download restores 60-second clips with a small watermark, so try a chapter of yours before you buy.
 
 ## Questions
 
@@ -106,10 +106,10 @@ Yes, an upscaling player or a modern TV resizes the picture as it plays. It's a 
 
 That depends on where you live, because most commercial movie discs are copy-protected and many countries forbid getting around it. Home DVDs, like camcorder discs and tape transfers you paid for, have no protection, and they're what this guide is for.
 
-Related: [Deinterlacing video](https://phoenixlabs.space/deinterlace-video) · [Restoring VHS tapes at home](https://phoenixlabs.space/vhs-restoration-software) · [How to restore old video](https://phoenixlabs.space/restore-old-video) · [Upscaling 240p and 360p video](https://phoenixlabs.space/upscale-low-resolution-video) · [Topaz Video AI alternative](https://phoenixlabs.space/topaz-video-ai-alternative) · [Phoenix Upscaler guide](https://phoenixlabs.space/upscaler-guide)
+Related: [Deinterlacing video](https://getphoenixlabs.com/deinterlace-video) · [Restoring VHS tapes at home](https://getphoenixlabs.com/vhs-restoration-software) · [How to restore old video](https://getphoenixlabs.com/restore-old-video) · [Upscaling 240p and 360p video](https://getphoenixlabs.com/upscale-low-resolution-video) · [Topaz Video AI alternative](https://getphoenixlabs.com/topaz-video-ai-alternative) · [Phoenix Upscaler guide](https://getphoenixlabs.com/upscaler-guide)
 
 ## Try it on one chapter
 
 The free download restores 60-second clips with a small watermark. Pick a scene with faces in it and judge the result yourself.
 
-[Download Phoenix](https://phoenixlabs.space/upscaler#download)
+[Download Phoenix](https://getphoenixlabs.com/upscaler#download)

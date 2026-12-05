@@ -1,14 +1,14 @@
 ---
 title: "Phoenix Upscaler guide: setup, quality modes and fixes"
 description: "How to use Phoenix Upscaler: install it, pick the right mode for your footage, set up Generative, and fix the problems people actually run into."
-url: https://phoenixlabs.space/upscaler-guide
+url: https://getphoenixlabs.com/upscaler-guide
 ---
 
 # How to use Phoenix Upscaler
 
 Everything from installing it to getting a finished file, plus the problems people actually run into and what to do about each one. Your first restore takes about five minutes of attention.
 
-[Get the installer](https://phoenixlabs.space/#download) [Skip to troubleshooting](https://phoenixlabs.space/upscaler-guide#troubleshooting)
+[Get the installer](https://getphoenixlabs.com/#download) [Skip to troubleshooting](https://getphoenixlabs.com/upscaler-guide#troubleshooting)
 
 ## What Phoenix can work with
 
@@ -27,7 +27,7 @@ What it cannot do is invent a picture that was never recorded. A clip that is ge
 
 ## 1. Install it
 
-Download the installer from the [download section](https://phoenixlabs.space/#download) and run it. It installs for your user account, so it never asks for an administrator password.
+Download the installer from the [download section](https://getphoenixlabs.com/#download) and run it. It installs for your user account, so it never asks for an administrator password.
 
 Windows will show a blue “Windows protected your PC” box the first time. That appears for any installer without a paid code signing certificate. Click **More info**, then **Run anyway**.
 
@@ -63,8 +63,8 @@ Neural video restoration using paired frames, so motion stays consistent instead
 
 With Generative, the main screen asks one question, how much detail:
 
-- **Balanced** is the recommended choice. Clean, natural detail on any footage.
-- **Best** adds a little more detail on fast-moving footage and takes about 20% longer. On a PC with a 16 GB AMD card and 24 GB of memory or more, Best works at a bigger size instead: more detail, and one and a half to three times as long as Balanced. On a still close-up it is no better than Balanced.
+- **Best** is the default and the recommended choice. The AI rebuilds the whole picture at full size, so restores come out clean and sharp.
+- **Balanced** is faster and suits long videos. Best takes one and a half to three times as long.
 
 Phoenix will never quietly give you a lesser result than the one you chose. If Generative is not set up, it says so and tells you what to do. If your PC has no graphics card Phoenix can use, it tells you that too, and points you to the cloud studio instead of producing a restore that isn't worth keeping.
 
@@ -72,7 +72,7 @@ Phoenix will never quietly give you a lesser result than the one you chose. If G
 
 Generative is the only engine with an extra step, because it needs a several-gigabyte model and a GPU compute stack built for your specific graphics card.
 
-Click **Install Generative** in the app and leave it. It downloads the model and sets up everything it needs. That is about 15 GB, so it takes 30 to 90 minutes depending on your connection, and it needs roughly 25 GB free. This happens once. When it finishes, the Balanced and Best choices appear and you can start.
+Click **Install Generative** in the app and leave it. It downloads the model and sets up everything it needs. That is about 15 GB, so it takes 30 to 90 minutes depending on your connection, and it needs roughly 25 GB free. This happens once. When it finishes, the Best and Balanced choices appear and you can start.
 
 On a PC with a 16 GB AMD card and 24 GB of memory or more, it then downloads a newer AI model too, another 7 GB that needs about 8 GB more free space. Generative works while that runs. If you set up Generative before version 0.11, choose Generative and click **Get the newer AI model (7 GB)**.
 
@@ -119,7 +119,7 @@ The app shows the reason under the Install button, and it is almost always one o
 
 ### “This PC doesn't have a graphics card Phoenix can use”
 
-Phoenix only restores with engines that make a real difference, and those need a graphics card. Without one, the [cloud studio](https://phoenixlabs.space/studio) runs the same restoration on our GPUs, priced per clip.
+Phoenix only restores with engines that make a real difference, and those need a graphics card. Without one, the [cloud studio](https://getphoenixlabs.com/studio) runs the same restoration on our GPUs, priced per clip.
 
 ### The job ran out of memory
 
@@ -147,12 +147,34 @@ A long restore writes large intermediates. Phoenix cleans them when a job finish
 - **The trial restores 60-second clips** with a watermark, so you can see exactly what your own footage looks like before paying. Generative needs a licence.
 - **One payment, $129.** No subscription, no per-clip charge, no export limit. Updates are included.
 - **Your originals are never modified.** Every restore writes a new file.
-- **No gaming PC?** The [cloud studio](https://phoenixlabs.space/studio) runs the same engine on rented GPUs, priced per clip, with the price shown before you pay.
+- **No gaming PC?** The [cloud studio](https://getphoenixlabs.com/studio) runs the same engine on rented GPUs, priced per clip, with the price shown before you pay.
 
-Related: [How to restore old video](https://phoenixlabs.space/restore-old-video) · [Restoring VHS tapes at home](https://phoenixlabs.space/vhs-restoration-software) · [Making old phone video look better](https://phoenixlabs.space/old-phone-video) · [Upscaling 240p and 360p video](https://phoenixlabs.space/upscale-low-resolution-video) · [AI upscaling on an AMD Radeon](https://phoenixlabs.space/ai-video-upscaling-amd-gpu) · [Topaz Video AI alternative](https://phoenixlabs.space/topaz-video-ai-alternative)
+## Questions
+
+### How do I use Phoenix Upscaler?
+
+Install it, drag your video onto the window, choose how much detail (Best is the default), and press Start restoration. Phoenix reads the resolution, frame rate and whether the footage is interlaced, and picks the settings for it. Your original file is never changed; every restore writes a new file.
+
+### Should I choose Best or Balanced?
+
+Best, unless the video is long or you are in a hurry. Best rebuilds the whole picture at full size, which is what makes a restore look clean and sharp. Balanced is faster; Best takes one and a half to three times as long.
+
+### What PC do I need for Phoenix Upscaler?
+
+A Windows 10/11 or Linux PC. On Windows, any modern graphics card with 4 GB of video memory handles the Enhanced mode with no setup. The deepest mode, Generative, needs an NVIDIA card with 8 GB or more, or on AMD an RX 7800 XT, RX 7900 or RX 9000 series card. On Linux, an AMD or NVIDIA card with 8 GB or more. Without a suitable card, Cloud Restore does the work on our GPUs.
+
+### Is there a free trial, and what does it cost?
+
+The free trial restores 60-second clips with a watermark, so you can see your own footage before paying. Generative needs a licence. Phoenix Upscaler is $129 once, with no subscription, no per-clip charge, no export limit, and updates included.
+
+### Does Phoenix Upscaler upload my video?
+
+No. Restoration happens on your own graphics card. Phoenix contacts the internet only to check for and download updates and to validate your licence.
+
+Related: [How to restore old video](https://getphoenixlabs.com/restore-old-video) · [Restoring VHS tapes at home](https://getphoenixlabs.com/vhs-restoration-software) · [Making old phone video look better](https://getphoenixlabs.com/old-phone-video) · [Upscaling 240p and 360p video](https://getphoenixlabs.com/upscale-low-resolution-video) · [AI upscaling on an AMD Radeon](https://getphoenixlabs.com/ai-video-upscaling-amd-gpu) · [Topaz Video AI alternative](https://getphoenixlabs.com/topaz-video-ai-alternative)
 
 ## Try it on something that matters to you
 
 The trial runs on 60-second clips, so pick the video you most want back and see what happens to it.
 
-[Download Phoenix](https://phoenixlabs.space/#download)
+[Download Phoenix](https://getphoenixlabs.com/#download)

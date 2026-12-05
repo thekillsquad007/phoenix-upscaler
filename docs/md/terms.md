@@ -1,12 +1,12 @@
 ---
 title: "Terms of Service | Phoenix Labs"
 description: "Terms of service for Phoenix Labs' desktop apps and cloud services, including Phoenix Upscaler, Cloud Restore and Phoenix Motion."
-url: https://phoenixlabs.space/terms
+url: https://getphoenixlabs.com/terms
 ---
 
 # Terms of Service
 
-Last updated 8 November 2026. By buying or using Phoenix Upscaler, Phoenix Cloud Studio or Phoenix Motion (“the products”), you agree to these terms with Phoenix Labs (“we”, “us”).
+Last updated 27 November 2026. By buying or using Phoenix Upscaler, Phoenix Cloud Studio or Phoenix Motion (“the products”), you agree to these terms with Phoenix Labs (“we”, “us”).
 
 ## Desktop licence
 
@@ -28,7 +28,7 @@ Your balance is tied to a private wallet key rather than an account. Anyone with
 
 ### Paying with USDC
 
-You can add to your balance with USDC on the Base network, from the Phoenix Motion app or through the API. These payments are made directly to Phoenix Labs, not through Lemon Squeezy, and are credited at 1 USDC to US$1 once we have confirmed the transfer on the network. Blockchain transfers can’t be reversed, so check the amount before you approve one. Unused balance you added in USDC can be refunded in USDC to the address it came from. Balance added by card is only ever refunded to that card: we don’t exchange, sell or pay out cryptocurrency, and a balance can’t be used to turn one into the other. You are responsible for your own wallet and its keys.
+You can add to your balance with USDC on the Base network, from the Phoenix Motion app or through the API. These payments are made directly to Phoenix Labs, not through our Merchant of Record, and are credited at 1 USDC to US$1 once we have confirmed the transfer on the network. Blockchain transfers can’t be reversed, so check the amount before you approve one. Unused balance you added in USDC can be refunded in USDC to the address it came from. Balance added by card is only ever refunded to that card: we don’t exchange, sell or pay out cryptocurrency, and a balance can’t be used to turn one into the other. You are responsible for your own wallet and its keys.
 
 ### Agent keys and the API
 
@@ -61,11 +61,11 @@ Lightricks' [acceptable use policy](https://static.lightricks.com/legal/ltx-acce
 
 ## Payments and tax
 
-All purchases are sold and fulfilled by Lemon Squeezy, our Merchant of Record. Lemon Squeezy handles the transaction, invoicing, and any applicable taxes, and its terms also apply to the sale.
+Card purchases are sold and fulfilled by Creem (creem.io), our Merchant of Record. Creem handles the transaction, invoicing, and any applicable taxes, and its terms also apply to the sale. Purchases made before 25 November 2026 were sold by Lemon Squeezy, our previous Merchant of Record.
 
 ## Acceptable use
 
-Don’t use the products to break the law, infringe others’ rights, or attempt to disrupt, reverse-engineer for redistribution, or resell the service. You may not use any Phoenix Labs product to make sexual, nude or sexually suggestive content, anything involving a minor in a sexual way, or deepfakes of real people without their consent. The full rules are in our [Acceptable Use Policy](https://phoenixlabs.space/acceptable-use). We may suspend access that violates these terms.
+Don’t use the products to break the law, infringe others’ rights, or attempt to disrupt, reverse-engineer for redistribution, or resell the service. You may not use any Phoenix Labs product to make sexual, nude or sexually suggestive content, anything involving a minor in a sexual way, or deepfakes of real people without their consent. The full rules are in our [Acceptable Use Policy](https://getphoenixlabs.com/acceptable-use). We may suspend access that violates these terms.
 
 ## No warranty
 
@@ -83,4 +83,4 @@ We may update these terms; material changes will be posted here with a new date.
 
 [support@phoenixlabs.space](mailto:support@phoenixlabs.space)
 
-[← Back to Phoenix Labs](https://phoenixlabs.space/)
+[← Back to Phoenix Labs](https://getphoenixlabs.com/)

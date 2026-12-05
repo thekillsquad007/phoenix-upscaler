@@ -1,10 +1,10 @@
 ---
 title: "Phoenix Local AI: private AI chat that runs on your phone"
 description: "Chat with AI models that run on your Android phone, offline, with no account. Or connect your own Ollama, LM Studio or OpenRouter. $9.99 once."
-url: https://phoenixlabs.space/local-ai
+url: https://getphoenixlabs.com/local-ai
 ---
 
-![](https://phoenixlabs.space/assets/brand/products/local-ai-mark-96.png)
+![](https://getphoenixlabs.com/assets/brand/products/local-ai-mark-96.png)
 
 # A private AI chat that lives on your phone.
 
@@ -12,11 +12,11 @@ Phoenix Local AI runs open models like Gemma, Qwen and Phi on your Android phone
 
 Got a PC running Ollama or LM Studio, or an OpenRouter key? Add it and chat with bigger models from the same app.
 
-[Download free for 7 days](https://phoenixlabs.space/local-ai#download) [$9.99 once](https://phoenixlabs.space/local-ai#price)
+[Download free for 7 days](https://getphoenixlabs.com/local-ai#download) [$9.99 once](https://getphoenixlabs.com/local-ai#price)
 
 Android 8.0 or later. Not on Google Play: you install it straight from this page.
 
- ![Phoenix Local AI's new chat screen: 'Ask anything. It stays on this phone.' with the on-device model picker at the top](https://phoenixlabs.space/assets/site/local-ai-chat.webp)
+ ![Phoenix Local AI's new chat screen: 'Ask anything. It stays on this phone.' with the on-device model picker at the top](https://getphoenixlabs.com/assets/site/local-ai-chat.webp)
 
 **Runs offline.** The model is on the phone, so chats work with no signal.
 
@@ -80,7 +80,7 @@ When you pick a model, it downloads from Hugging Face once. After that it runs w
 
 ### A licence check
 
-About once a week the app confirms your key with Lemon Squeezy. Being offline never locks you out.
+About once a week the app confirms your key with our licence server. Being offline never locks you out.
 
 ### Servers you add
 
@@ -101,9 +101,9 @@ $9.99 once
 - One key works on up to 3 phones.
 - No subscription, no account.
 
-[Buy Phoenix Local AI](https://phoenixlabss.lemonsqueezy.com/checkout/buy/f88124b8-0f39-4e1f-bbd1-dbb295cfd063)
+[Buy Phoenix Local AI](https://api.phoenixlabs.space/buy/local-ai)
 
-**Try it free for 7 days first**, everything unlocked and no card needed. Your licence key arrives by email; paste it into the app's Licence screen. Not right for you? [Full refund within 14 days](https://phoenixlabs.space/refund). Billed and handled by Lemon Squeezy.
+**Try it free for 7 days first**, everything unlocked and no card needed. Your licence key arrives by email; paste it into the app's Licence screen. Not right for you? [Full refund within 14 days](https://getphoenixlabs.com/refund). Billed and handled by Creem.
 
 ### Why it costs once
 
@@ -153,10 +153,10 @@ Not yet. Phoenix Local AI is Android only for now.
 
 ### What does the app send over the internet?
 
-Three things, and only these: model downloads from Hugging Face when you pick a model, a licence check with Lemon Squeezy about once a week, and your messages to a server or provider only if you added one. There are no analytics and no account.
+Three things, and only these: model downloads from Hugging Face when you pick a model, a licence check with our own licence server about once a week, and your messages to a server or provider only if you added one. There are no analytics and no account.
 
 ## Your own AI, in your pocket
 
-[Download free for 7 days](https://phoenixlabs.space/local-ai#download)
+[Download free for 7 days](https://getphoenixlabs.com/local-ai#download)
 
 Model names such as Gemma, Qwen and Phi belong to their makers. Phoenix Labs is independent and not affiliated with or endorsed by them.

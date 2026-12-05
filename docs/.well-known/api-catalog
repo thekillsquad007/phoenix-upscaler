@@ -10,7 +10,7 @@
       ],
       "service-doc": [
         {
-          "href": "https://phoenixlabs.space/developers",
+          "href": "https://getphoenixlabs.com/developers",
           "type": "text/html"
         }
       ],
@@ -25,13 +25,13 @@
       "anchor": "https://api.phoenixlabs.space/mcp",
       "service-desc": [
         {
-          "href": "https://phoenixlabs.space/.well-known/mcp/server-card.json",
+          "href": "https://getphoenixlabs.com/.well-known/mcp/server-card.json",
           "type": "application/json"
         }
       ],
       "service-doc": [
         {
-          "href": "https://phoenixlabs.space/developers",
+          "href": "https://getphoenixlabs.com/developers",
           "type": "text/html"
         }
       ]

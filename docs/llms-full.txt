@@ -1,30 +1,30 @@
-# Phoenix Labs: full text of phoenixlabs.space
+# Phoenix Labs: full text of getphoenixlabs.com
 
-> Every public page of phoenixlabs.space as Markdown, in one file. The short version, with links, is https://phoenixlabs.space/llms.txt. Phoenix Labs is the video software company at phoenixlabs.space (Phoenix Upscaler, Cloud Restore, Phoenix Motion, Phoenix Editor), not the video game studio of the same name.
+> Every public page of getphoenixlabs.com as Markdown, in one file. The short version, with links, is https://getphoenixlabs.com/llms.txt. Phoenix Labs is the video software company at getphoenixlabs.com (Phoenix Upscaler, Cloud Restore, Phoenix Motion, Phoenix Editor), not the video game studio of the same name.
 
 ---
-title: "Phoenix Labs: restore old video and turn images into video"
-description: "Restore and upscale old video on your PC or in the cloud, turn still images into clips with sound, and cut long streams into Shorts. No subscriptions."
-url: https://phoenixlabs.space/
+title: "Old Video Restoration & AI Video Upscaler for PC | Phoenix Labs"
+description: "Restore old videos and upscale to HD or 4K: VHS, DVD, home movies, old phone clips. AI video upscaler for NVIDIA and AMD PCs, $129 once, or online."
+url: https://getphoenixlabs.com/
 ---
 
-![](https://phoenixlabs.space/assets/site/hero-reel.webp)
+![](https://getphoenixlabs.com/assets/site/hero-reel.webp)
 
-Phoenix Labs
+Old video restoration & AI video upscaler
 
-# Video, brought *back to life.*
+# Restore old videos. *Bring them back to life.*
 
-Restore footage the years have been hard on. Turn a still into a moving clip with sound. Cut a four-hour stream down to the moments worth watching. On your own PC, or in our cloud where you pay only for what you make.
+VHS tapes, DVDs, home movies, film scans and blurry phone videos from 2012, cleaned up and upscaled to HD or 4K. Phoenix removes noise, fixes interlacing and rebuilds the detail that compression threw away. Run it on your own PC for $129 once, or restore a clip online and pay only for that clip.
 
-[See the tools](https://phoenixlabs.space/#products) [Make a clip, from $0.59](https://phoenixlabs.space/motion-app)
+[Get the video upscaler](https://getphoenixlabs.com/upscaler) [Restore a video online](https://getphoenixlabs.com/studio)
 
- [**![](https://phoenixlabs.space/assets/brand/products/upscaler-mark-64.png)Phoenix Upscaler**Restore and upscale old video on your own GPU.$129 once](https://phoenixlabs.space/upscaler) [**![](https://phoenixlabs.space/assets/brand/products/upscaler-mark-64.png)Cloud Restore**The same restoration, no gaming PC needed.From $2.99 a clip](https://phoenixlabs.space/studio) [**![](https://phoenixlabs.space/assets/brand/products/motion-mark-64.png)Phoenix Motion**Any image into a 5-second clip, in the browser or on your PC.From $0.59 a clip, or $49 desktop](https://phoenixlabs.space/motion) [**![](https://phoenixlabs.space/assets/brand/products/editor-mark-64.png)Phoenix Editor**Streams cut down, Shorts made for you.$99, a year of updates](https://phoenixlabs.space/editor) [**![](https://phoenixlabs.space/assets/brand/products/local-ai-mark-64.png)Phoenix Local AI**A private AI chat that runs on your phone.$9.99 once](https://phoenixlabs.space/local-ai)
+ [**![](https://getphoenixlabs.com/assets/brand/products/upscaler-mark-64.png)Phoenix Upscaler**Restore and upscale old video on your own GPU.$129 once](https://getphoenixlabs.com/upscaler) [**![](https://getphoenixlabs.com/assets/brand/products/upscaler-mark-64.png)Cloud Restore**The same restoration, no gaming PC needed.From $2.99 a clip](https://getphoenixlabs.com/studio) [**![](https://getphoenixlabs.com/assets/brand/products/motion-mark-64.png)Phoenix Motion**Any image into a 5-second clip, in the browser or on your PC.From $0.59 a clip, or $49 desktop](https://getphoenixlabs.com/motion) [**![](https://getphoenixlabs.com/assets/brand/products/editor-mark-64.png)Phoenix Editor**Streams cut down, Shorts made for you.$99, a year of updates](https://getphoenixlabs.com/editor) [**![](https://getphoenixlabs.com/assets/brand/products/local-ai-mark-64.png)Phoenix Local AI**A private AI chat that runs on your phone.$9.99 once](https://getphoenixlabs.com/local-ai)
 
 The tools
 
-## Tools that do the tedious part for you.
+## Video restoration, upscaling and AI video tools
 
-Four of them take on the jobs video people used to lose whole evenings to: some run on your own machine and are yours to keep, some run in our cloud with the price in dollars before anything starts. The newest is a private AI chat that lives on your phone.
+Phoenix Upscaler restores and upscales old video on your own graphics card. Cloud Restore does the same job online, from any computer or phone. Phoenix Motion turns a photo into a short video with sound, Phoenix Editor cuts long streams into Shorts, and Phoenix Local AI is a private AI chat for Android.
 
 ### Phoenix Upscaler
 
@@ -32,11 +32,11 @@ Windows & Linux
 
 Tapes, DVDs, film scans, and phone clips from 2012 that look like a postage stamp now. Strips the noise, fixes combed motion, and rebuilds the detail compression threw away. On your own graphics card; nothing uploads.
 
-$129 once, every update included[Explore](https://phoenixlabs.space/upscaler)
+$129 once, every update included[Explore](https://getphoenixlabs.com/upscaler)
 
-![A farmhouse from a 1950s colour film, restored: crisp boards, clean sky](https://phoenixlabs.space/assets/site/cloud-after.webp)
+![A farmhouse from a 1950s colour film, restored: crisp boards, clean sky](https://getphoenixlabs.com/assets/site/cloud-after.webp)
 
-![The same frame as it was: soft, noisy and small](https://phoenixlabs.space/assets/site/cloud-before.webp)
+![The same frame as it was: soft, noisy and small](https://getphoenixlabs.com/assets/site/cloud-before.webp)
 
 ### Cloud Restore
 
@@ -44,17 +44,17 @@ Browser or desktop
 
 The same restoration, run on our datacenter GPUs. Works from a Mac, a laptop or a phone. Upload a clip, see the exact price, pay for that one job, download the result. A job that fails is refunded.
 
-From $2.99 a clip[Explore](https://phoenixlabs.space/studio)
+From $2.99 a clip[Explore](https://getphoenixlabs.com/studio)
 
 ### Phoenix Motion
 
 Browser or desktop
 
-Drop in an image, say what should happen, and get five seconds of video back with sound made in the same pass. Logos, concept art, product shots, portraits. Or make a seamless loop where only the part you name moves. Making a lot of clips? [Motion desktop](https://phoenixlabs.space/motion-desktop) runs on your own 8 GB graphics card, unlimited, $49 for two years.
+Drop in an image, say what should happen, and get five seconds of video back with sound made in the same pass. Logos, concept art, product shots, portraits. Or make a seamless loop where only the part you name moves. Making a lot of clips? [Motion desktop](https://getphoenixlabs.com/motion-desktop) runs on your own 8 GB graphics card, unlimited, $49 for two years.
 
-From $0.59 a clip[Explore](https://phoenixlabs.space/motion)
+From $0.59 a clip[Explore](https://getphoenixlabs.com/motion)
 
-![Phoenix Editor's review screen: the detected cuts and Shorts candidates beside the video](https://phoenixlabs.space/assets/site/editor-review.webp)
+![Phoenix Editor's review screen: the detected cuts and Shorts candidates beside the video](https://getphoenixlabs.com/assets/site/editor-review.webp)
 
 ### Phoenix Editor
 
@@ -62,9 +62,9 @@ Windows & Linux
 
 Give it a VOD or a Let's Play. It cuts the dead air and filler words, finds the moments worth clipping, and turns them into captioned vertical Shorts. You check every cut before anything renders.
 
-$99 with a year of updates[Explore](https://phoenixlabs.space/editor)
+$99 with a year of updates[Explore](https://getphoenixlabs.com/editor)
 
-![Phoenix Local AI's new chat screen: 'Ask anything. It stays on this phone.'](https://phoenixlabs.space/assets/site/local-ai-chat.webp)
+![Phoenix Local AI's new chat screen: 'Ask anything. It stays on this phone.'](https://getphoenixlabs.com/assets/site/local-ai-chat.webp)
 
 ### Phoenix Local AI
 
@@ -72,23 +72,89 @@ Android
 
 A private AI chat that runs open models like Gemma, Qwen and Phi on your phone itself. No account, no upload, and it keeps working in airplane mode. Got a PC running Ollama or LM Studio, or an OpenRouter key? Add it and chat with bigger models from the same app.
 
-$9.99 once, 7 days free[Explore](https://phoenixlabs.space/local-ai)
+$9.99 once, 7 days free[Explore](https://getphoenixlabs.com/local-ai)
 
 Upscaler & Cloud Restore
 
-## The detail was in there. It just needed finding.
+## AI video enhancement that finds the lost detail
 
 A frame from a 1952 home movie, restored with Phoenix Enhanced. Drag across it. Skin, hair and the painted boards behind her come back from under the noise, without the waxy look of a filter that just smooths everything.
 
 Phoenix rebuilds what compression and tape destroyed. It won't invent what was never recorded.
 
-[Restore on your PC](https://phoenixlabs.space/upscaler) [Or in the cloud](https://phoenixlabs.space/studio)
+[Restore on your PC](https://getphoenixlabs.com/upscaler) [Or in the cloud](https://getphoenixlabs.com/studio)
 
 Footage: *Texas Farm Family* (1952), public domain, via the Prelinger Archives.
 
+What it restores
+
+## Restore old videos of any kind
+
+Most old footage has the same few problems: it's small, it's noisy, it's interlaced, or it's been squashed by compression. Phoenix fixes each one, then upscales the result to 1080p or 4K so it looks right on a modern TV or phone.
+
+Tapes
+
+### VHS restoration software
+
+Digitised VHS, VHS-C, Hi8, Video8 and MiniDV captures. Phoenix removes tape noise and chroma smear, deinterlaces the combed motion and upscales to HD. [VHS restoration guide](https://getphoenixlabs.com/vhs-restoration-software)
+
+Discs
+
+### Upscale DVD to HD and 4K
+
+DVDs are 480 or 576 lines and look soft on a big screen. Phoenix cleans the MPEG-2 blocking and upscales them to 1080p or 4K. [How to upscale a DVD](https://getphoenixlabs.com/upscale-dvd-to-hd)
+
+Phones
+
+### Fix blurry old phone videos
+
+Clips from early smartphones and flip phones, 240p and 480p uploads, old YouTube and Facebook downloads. Vertical videos come out in full vertical HD. [Old phone video guide](https://getphoenixlabs.com/old-phone-video)
+
+Film
+
+### Home movies and film scans
+
+8mm, Super 8 and 16mm scans and old family films. Grain and dust are calmed, faces stay the same people, and black-and-white stays black-and-white. [How to restore old video](https://getphoenixlabs.com/restore-old-video)
+
+Low-res
+
+### Upscale low resolution video
+
+Turn 240p, 360p and 480p video into sharp 1080p or 4K. The AI video upscaler rebuilds edges and texture instead of just stretching pixels. [Upscale low-res video](https://getphoenixlabs.com/upscale-low-resolution-video)
+
+Interlaced
+
+### Deinterlace video
+
+The comb-like lines on moving objects in old TV recordings and camcorder footage, removed properly so motion stays smooth. [Deinterlacing guide](https://getphoenixlabs.com/deinterlace-video)
+
+Phoenix Upscaler
+
+## An AI video upscaler for Windows and Linux
+
+GPU
+
+### Runs on NVIDIA and AMD graphics cards
+
+Phoenix uses your own GPU, so your footage never leaves your computer. It works on NVIDIA cards and, unlike most upscalers, on AMD Radeon cards too. [AI upscaling on AMD](https://getphoenixlabs.com/ai-video-upscaling-amd-gpu) · [Linux video upscaler](https://getphoenixlabs.com/linux-video-upscaler)
+
+$129
+
+### A Topaz Video AI alternative you buy once
+
+Topaz Video is now a yearly subscription. Phoenix Upscaler is $129 once, with every update included, and a free trial on 60-second clips. [Phoenix vs Topaz Video AI](https://getphoenixlabs.com/topaz-video-ai-alternative)
+
+Online
+
+### Restore video online, no GPU needed
+
+On a Mac, a laptop or a phone? Upload to Cloud Restore, see the exact price before you pay, and download the restored video. From $2.99 a clip. [Cloud Restore](https://getphoenixlabs.com/studio)
+
+[Try the upscaler free](https://getphoenixlabs.com/upscaler#download) [Read the upscaler guide](https://getphoenixlabs.com/upscaler-guide)
+
 Phoenix Motion
 
-## A still, a sentence, five seconds of motion.
+## Turn a photo into a video with AI
 
 Every clip below started as one image and the prompt under it, and every one is the first take. Unmute them: the wind and the birdsong came out of the same pass as the picture.
 
@@ -98,11 +164,11 @@ Every clip below started as one image and the prompt under it, and every one is 
 
 Loop: “The logo stays still. Only embers drift upward.” It ends where it starts.
 
-[Make a clip](https://phoenixlabs.space/motion-app) [How Motion works](https://phoenixlabs.space/motion)
+[Make a clip](https://getphoenixlabs.com/motion-app) [How Motion works](https://getphoenixlabs.com/motion)
 
 Phoenix Editor
 
-## Cut the dead air. Keep the moments.
+## Automatic video editing for streams and Shorts
 
 Phoenix Editor listens to your recording, marks every silence and filler word, and scores the stretches worth clipping. Then it reframes them for vertical and burns in captions.
 
@@ -111,19 +177,19 @@ Phoenix Editor listens to your recording, marks every silence and filler word, a
 - Runs on your own AMD or NVIDIA card. Nothing uploads.
 - Seven-day free trial, every feature unlocked.
 
-[See Phoenix Editor](https://phoenixlabs.space/editor)
+[See Phoenix Editor](https://getphoenixlabs.com/editor)
 
-![Phoenix Editor's review step: the video with its detected cuts and Shorts candidates listed beside it](https://phoenixlabs.space/assets/site/editor-review.webp)
+![Phoenix Editor's review step: the video with its detected cuts and Shorts candidates listed beside it](https://getphoenixlabs.com/assets/site/editor-review.webp)
 
 How we work
 
-## Straight prices. Your footage stays yours.
+## No subscription. Your footage stays yours.
 
 Own it
 
 ### Desktop apps you keep
 
-The Upscaler is $129 once, with every update. Editor is $99 with a year of updates, and keeps working if you never renew. No monthly rent.
+The Upscaler is $129 once, with every update. Editor is $99 once, with a year of updates, and keeps working after that. No monthly rent.
 
 Pay per use
 
@@ -139,7 +205,23 @@ The desktop apps never upload anything. Cloud files are used for your job only a
 
 Questions
 
-## The things people ask first
+## Video restoration questions
+
+### What is the best software to restore old videos?
+
+For old family footage, look for software that does more than sharpen: it should remove noise, deinterlace tape footage and rebuild detail without making faces look waxy. Phoenix Upscaler does all of that on your own PC for $129 once, and Cloud Restore does the same online if you don't have a strong graphics card.
+
+### How do I upscale a video to 1080p or 4K?
+
+Open the video in Phoenix Upscaler, pick 1080p or 4K and a quality level, and start the restore. It cleans the footage first and then upscales it, so you get real detail instead of a stretched, blurry picture. MP4, MOV, MKV and AVI files all work.
+
+### Can AI really enhance old video quality?
+
+Yes. AI video enhancement models learn what real detail looks like, so they can rebuild edges, skin and texture that compression and tape wore away. Phoenix keeps the result faithful to the original: the same faces, the same colours, nothing invented.
+
+### Is there a free trial?
+
+Yes. The free download restores clips up to 60 seconds with a small watermark, so you can see the result on your own footage before you buy.
 
 ### What does Phoenix Labs make?
 
@@ -147,7 +229,7 @@ Four video tools and an Android app. Phoenix Upscaler restores and upscales old 
 
 ### Is anything a subscription?
 
-No. The Upscaler is $129 once, with every update included. Editor is $99 with a year of updates and keeps working after that year; renewing at $49 a year only brings new features. Cloud Restore and Motion are paid per clip in dollars, with no credits and no monthly plan.
+No. The Upscaler is $129 once, with every update included. Editor is $99 once, with a year of updates, and keeps working after that year. Cloud Restore and Motion are paid per clip in dollars, with no credits and no monthly plan.
 
 ### Upscaler or Cloud Restore: which one do I need?
 
@@ -163,21 +245,21 @@ Not with the desktop apps: the Upscaler and Editor do all their work on your own
 
 ### Can an AI assistant use Phoenix for me?
 
-Yes. Cloud Restore and Phoenix Motion work with AI assistants such as Claude, ChatGPT and Cursor, through our MCP server and API. Add Phoenix to the assistant, approve it once with a spending limit, and it pays from your balance, never past that limit. [How to set it up](https://phoenixlabs.space/developers).
+Yes. Cloud Restore and Phoenix Motion work with AI assistants such as Claude, ChatGPT and Cursor, through our MCP server and API. Add Phoenix to the assistant, approve it once with a spending limit, and it pays from your balance, never past that limit. [How to set it up](https://getphoenixlabs.com/developers).
 
 ## Start with the one you need.
 
 The Upscaler and Editor both have free trials, and a Motion clip costs less than a coffee.
 
-[Try the Upscaler free](https://phoenixlabs.space/upscaler#download) [Make a Motion clip](https://phoenixlabs.space/motion-app) [Try Editor free](https://phoenixlabs.space/editor#download)
+[Try the Upscaler free](https://getphoenixlabs.com/upscaler#download) [Make a Motion clip](https://getphoenixlabs.com/motion-app) [Try Editor free](https://getphoenixlabs.com/editor#download)
 
 ---
 title: "Phoenix Upscaler: the AI video upscaler you pay for once"
 description: "Restore and upscale old video on your own PC: tapes, DVDs, film scans and old phone clips. Removes noise, fixes interlacing, rebuilds detail. $129 once."
-url: https://phoenixlabs.space/upscaler
+url: https://getphoenixlabs.com/upscaler
 ---
 
-![](https://phoenixlabs.space/assets/brand/products/upscaler-mark-96.png)
+![](https://getphoenixlabs.com/assets/brand/products/upscaler-mark-96.png)
 
 Phoenix Upscaler
 
@@ -187,7 +269,7 @@ Tapes, DVDs, film scans, and the phone videos you shot in 2012 that looked fine 
 
 It runs on your own computer. The footage never leaves it.
 
-[Get Phoenix, $129](https://phoenixlabs.space/upscaler#price) [Watch a before & after](https://phoenixlabs.space/upscaler#proof)
+[Get Phoenix, $129](https://getphoenixlabs.com/upscaler#price) [Watch a before & after](https://getphoenixlabs.com/upscaler#proof)
 
 One payment. Every update included. Try it free on 60-second clips first.
 
@@ -197,7 +279,7 @@ Drag across it. A 1952 home movie, restored with Phoenix Enhanced.
 
 **No subscription.** Pay once, keep it.
 
-**Runs on your own GPU.** NVIDIA or AMD. No gaming PC? Use the [cloud studio](https://phoenixlabs.space/studio).
+**Runs on your own GPU.** NVIDIA or AMD. No gaming PC? Use the [cloud studio](https://getphoenixlabs.com/studio).
 
 ## Watch it restore a home movie
 
@@ -225,7 +307,7 @@ VHS, Hi8, MiniDV, wedding DVDs. Interlaced, noisy, colour-bled. Deinterlacing an
 
 Old uploads, gameplay captures, screen recordings, webcam footage. Anything that was fine on a 2012 monitor and is not fine on a 4K television.
 
-What it will not do is invent a picture that was never recorded. Footage that is genuinely out of focus stays out of focus. Phoenix rebuilds detail that compression and tape destroyed, which is a different problem and a solvable one. [See the full guide](https://phoenixlabs.space/upscaler-guide).
+What it will not do is invent a picture that was never recorded. Footage that is genuinely out of focus stays out of focus. Phoenix rebuilds detail that compression and tape destroyed, which is a different problem and a solvable one. [See the full guide](https://getphoenixlabs.com/upscaler-guide).
 
 ## Two ways to run it
 
@@ -237,7 +319,7 @@ For gaming PC owners
 
 Install it, drag in your footage, and restore as much as you like: forever, with no per-clip cost. Everything runs on your own graphics card, so nothing ever leaves your computer. Best if you've got a backlog to get through, or you just don't want your footage touching the internet.
 
-[Get the desktop app](https://phoenixlabs.space/upscaler#price)
+[Get the desktop app](https://getphoenixlabs.com/upscaler#price)
 
 For everyone else
 
@@ -245,7 +327,7 @@ For everyone else
 
 Works from a Mac, a laptop, a Chromebook, even a phone — no gaming PC, no install. Upload a clip, see the exact price in dollars before you pay, and download the result. Datacenter GPUs mean the heaviest detail-rebuilding modes run here without a 16 GB card of your own. Best for an occasional clip or if you don't own a gaming PC.
 
-[Open the cloud studio](https://phoenixlabs.space/studio)
+[Open the cloud studio](https://getphoenixlabs.com/studio)
 
 ## The same clip, twice
 
@@ -255,13 +337,13 @@ Straight off the film
 
 After Phoenix Enhanced
 
-![Restored frame from a 1952 home movie, sharp and clean](https://phoenixlabs.space/assets/demo/enh_a_3.webp)
+![Restored frame from a 1952 home movie, sharp and clean](https://getphoenixlabs.com/assets/demo/enh_a_3.webp)
 
-![Original frame from the same 1952 film, soft and faded](https://phoenixlabs.space/assets/demo/enh_b_3.webp)
+![Original frame from the same 1952 film, soft and faded](https://getphoenixlabs.com/assets/demo/enh_b_3.webp)
 
-![Restored frame from a 1952 home movie, sharp and clean](https://phoenixlabs.space/assets/demo/enh_a_13.webp)
+![Restored frame from a 1952 home movie, sharp and clean](https://getphoenixlabs.com/assets/demo/enh_a_13.webp)
 
-![Original frame from the same 1952 film, soft and faded](https://phoenixlabs.space/assets/demo/enh_b_13.webp)
+![Original frame from the same 1952 film, soft and faded](https://getphoenixlabs.com/assets/demo/enh_b_13.webp)
 
 Footage: *Texas Farm Family* (1952), public domain, via the Prelinger Archives. Restored with Phoenix Enhanced.
 
@@ -273,13 +355,13 @@ Straight off the film
 
 After Phoenix Enhanced
 
-![Restored frame from a 1938 home movie, sharp and clean](https://phoenixlabs.space/assets/demo/enh38_a_1_crop.webp)
+![Restored frame from a 1938 home movie, sharp and clean](https://getphoenixlabs.com/assets/demo/enh38_a_1_crop.webp)
 
-![Original frame from the same 1938 film, soft and faded](https://phoenixlabs.space/assets/demo/enh38_b_1_fresh.webp)
+![Original frame from the same 1938 film, soft and faded](https://getphoenixlabs.com/assets/demo/enh38_b_1_fresh.webp)
 
-![Restored frame from a 1938 home movie, sharp and clean](https://phoenixlabs.space/assets/demo/enh38_a_2_crop.webp)
+![Restored frame from a 1938 home movie, sharp and clean](https://getphoenixlabs.com/assets/demo/enh38_a_2_crop.webp)
 
-![Original frame from the same 1938 film, soft and faded](https://phoenixlabs.space/assets/demo/enh38_b_2_fresh.webp)
+![Original frame from the same 1938 film, soft and faded](https://getphoenixlabs.com/assets/demo/enh38_b_2_fresh.webp)
 
 Footage: *Ivan Besse collection, Britton, South Dakota* (1938–39), public domain, via the Prelinger Archives. Restored with Phoenix Enhanced.
 
@@ -319,9 +401,9 @@ $129once
 - Install on 3 of your own computers.
 - Works offline once activated.
 
-[Buy Phoenix, $129](https://phoenixlabs.space/upscaler#download) [Or try it free first](https://phoenixlabs.space/upscaler#download)
+[Buy Phoenix, $129](https://getphoenixlabs.com/upscaler#download) [Or try it free first](https://getphoenixlabs.com/upscaler#download)
 
-Card payment handled by Lemon Squeezy. Your key arrives by email immediately.
+Card payment handled by Creem. Your key arrives by email immediately.
 
 ### Restoring footage for clients?
 
@@ -352,13 +434,13 @@ Phoenix leans on the GPU for the actual restoration work, so what matters most i
 | OS | Windows 10/11 (64-bit) or Linux | |
 | Storage | Free space roughly equal to your source footage, plus about 25 GB for Generative | |
 
-On Windows, Enhanced runs on any modern graphics card. Generative, the deepest detail reconstruction, needs an 8 GB+ NVIDIA card on Windows, or on AMD an RX 7800 XT, RX 7900 or RX 9000 series card, and an 8 GB+ AMD (RX 6000 or newer) or NVIDIA card on Linux, after a one-time setup the app runs for you. Below that, or on a Mac? The [cloud studio](https://phoenixlabs.space/studio) does the same restoration on our GPUs with no hardware requirements at all. More on Radeon cards in [AI video upscaling on AMD](https://phoenixlabs.space/ai-video-upscaling-amd-gpu).
+On Windows, Enhanced runs on any modern graphics card. Generative, the deepest detail reconstruction, needs an 8 GB+ NVIDIA card on Windows, or on AMD an RX 7800 XT, RX 7900 or RX 9000 series card, and an 8 GB+ AMD (RX 6000 or newer) or NVIDIA card on Linux, after a one-time setup the app runs for you. Below that, or on a Mac? The [cloud studio](https://getphoenixlabs.com/studio) does the same restoration on our GPUs with no hardware requirements at all. More on Radeon cards in [AI video upscaling on AMD](https://getphoenixlabs.com/ai-video-upscaling-amd-gpu).
 
 ## Don't have a gaming PC?
 
-No install, no waiting on a download — [the cloud studio](https://phoenixlabs.space/studio) does the same restoration on our GPUs. Upload, see the exact price, pay for that one clip.
+No install, no waiting on a download — [the cloud studio](https://getphoenixlabs.com/studio) does the same restoration on our GPUs. Upload, see the exact price, pay for that one clip.
 
-[Upload a clip now](https://phoenixlabs.space/studio-app)
+[Upload a clip now](https://getphoenixlabs.com/studio-app)
 
 ## Questions
 
@@ -400,15 +482,15 @@ Depends on your source. Most VHS is 4:3, so a 4K pass lands around 2880×2160 �
 
 ## Give your old footage a second life
 
-[Get Phoenix, $129](https://phoenixlabs.space/upscaler#price)
+[Get Phoenix, $129](https://getphoenixlabs.com/upscaler#price)
 
 ---
 title: "Phoenix Cloud Restore: restore old video online, pay per clip"
 description: "Restore old video online with no gaming PC and no install. Upload a clip, see the price in dollars, pay for that one job, download it. From $2.99."
-url: https://phoenixlabs.space/studio
+url: https://getphoenixlabs.com/studio
 ---
 
-![](https://phoenixlabs.space/assets/brand/products/upscaler-mark-96.png)
+![](https://getphoenixlabs.com/assets/brand/products/upscaler-mark-96.png)
 
 # No gaming PC? Restore it in the cloud.
 
@@ -416,13 +498,13 @@ Phoenix Cloud Restore cleans up and upscales old video on our datacenter GPUs, s
 
 No account. No subscription. No credits. A failed job is refunded.
 
-[Upload a clip](https://phoenixlabs.space/studio-app) [Prefer to run it locally? $129 desktop app](https://phoenixlabs.space/upscaler#price)
+[Upload a clip](https://getphoenixlabs.com/studio-app) [Prefer to run it locally? $129 desktop app](https://getphoenixlabs.com/upscaler#price)
 
 Your file is used only for the job, then deleted automatically.
 
-![A restored face, sharp and detailed, in color](https://phoenixlabs.space/assets/demo/enhanced_after.webp)
+![A restored face, sharp and detailed, in color](https://getphoenixlabs.com/assets/demo/enhanced_after.webp)
 
-![The same face before restoration, soft and faded](https://phoenixlabs.space/assets/demo/enhanced_before.webp)
+![The same face before restoration, soft and faded](https://getphoenixlabs.com/assets/demo/enhanced_before.webp)
 
 Phoenix Enhanced — the diffusion-based mode, run on our GPUs.
 
@@ -431,6 +513,16 @@ Phoenix Enhanced — the diffusion-based mode, run on our GPUs.
 **No account.** Just your email for the receipt.
 
 **Refunded if it fails.** You only pay for a good result.
+
+## Old photos too
+
+Drop in a scan of an old print and the same AI rebuilds its fine detail. You get a PNG back at about twice the size, in the photo's own shape, for a flat $1.49.
+
+![The restored photo of a young newsboy: freckles, the weave of his cap and the stitching on his braces are sharp](https://getphoenixlabs.com/assets/demo/photo_after.webp)
+
+![The same photo before restoration, a small scan enlarged and soft](https://getphoenixlabs.com/assets/demo/photo_before.webp)
+
+Lewis Hine, Young newsie, St. Louis, 1910 (public domain). Before: a 372 × 480 copy, simply enlarged. After: one Cloud Restore photo job, $1.49.
 
 ## See a restore, start to finish
 
@@ -444,7 +536,7 @@ It plays from YouTube when you press it. [Watch on YouTube](https://youtu.be/Thq
 
 ### Upload
 
-Drop in a photo or old video clip and pick a quality level.
+Drop in an old video clip and pick a quality level, or drop in a photo.
 
 2
 
@@ -460,38 +552,39 @@ Get the restored file. Your upload is deleted automatically right after.
 
 ## What it costs
 
-You always see the exact dollar total in the studio before you pay — it scales with the clip's length and the quality you choose. There are no credits and nothing recurring.
+You always see the exact dollar total in the studio before you pay — it scales with the clip's length and the quality you choose, and a photo is one flat price. There are no credits and nothing recurring.
 
 Cloud restore
 
-from $2.99per job
+from $1.49per job
 
 - **Standard** — denoise, deinterlace, upscale 2×. From $2.99.
-- **Enhanced** — adds AI detail reconstruction on top, for badly degraded footage where Standard still looks soft. From $5.99.
-- **Studio Max** — the same restore as Enhanced, delivered at up to 4K for editing or big screens. From $5.99.
+- **Enhanced** — adds AI detail reconstruction on top, for badly degraded footage where Standard still looks soft. From $4.99.
+- **Studio Max** — the same restore as Enhanced, delivered at up to 4K for editing or big screens. From $4.99.
+- **Photos** — the same AI on one old photo, back as a PNG at about twice the size. A flat $1.49.
 - Exact total shown before payment. Failed jobs refunded.
 
-[Open the studio](https://phoenixlabs.space/studio-app)
+[Open the studio](https://getphoenixlabs.com/studio-app)
 
-Card payments handled by Lemon Squeezy. Tax handled for you.
+Card payments handled by Creem. Tax handled for you.
 
 ### Desktop vs cloud
 
-The [$129 desktop app](https://phoenixlabs.space/upscaler#price) is the best value if you have a gaming GPU (NVIDIA or AMD) and a lot of footage — one payment, unlimited local restores, nothing leaves your PC. The cloud studio is for everyone else, or for a one-off job you'd rather not install anything for.
+The [$129 desktop app](https://getphoenixlabs.com/upscaler#price) is the best value if you have a gaming GPU (NVIDIA or AMD) and a lot of footage — one payment, unlimited local restores, nothing leaves your PC. The cloud studio is for everyone else, or for a one-off job you'd rather not install anything for.
 
 ### Your privacy
 
-A cloud job uploads your file only to process it. The source and the result are removed automatically after you download — see our [privacy policy](https://phoenixlabs.space/privacy).
+A cloud job uploads your file only to process it. The source and the result are removed automatically after you download — see our [privacy policy](https://getphoenixlabs.com/privacy).
 
 ## Questions
 
 ### How much does a cloud restore cost?
 
-You see the exact price in dollars before you pay. It depends on how long the clip is and the mode you pick: Standard starts at $2.99, Enhanced and Studio Max at $5.99. There are no credits and nothing recurring.
+You see the exact price in dollars before you pay. It depends on how long the clip is and the mode you pick: Standard starts at $2.99, Enhanced and Studio Max at $4.99. A photo is a flat $1.49. There are no credits and nothing recurring.
 
 ### How long can a clip be?
 
-Uploads can be up to 2 GB. Standard restores clips up to 30 minutes long; Enhanced and Studio Max take up to 6 minutes per clip for now, a little less for very high resolution or frame rates. Split longer videos into parts.
+Uploads can be up to 2 GB. Standard restores clips up to 30 minutes long; Enhanced and Studio Max take up to 10 minutes per clip for now, a little less for very high resolution or frame rates. Split longer videos into parts.
 
 ### What happens to my file?
 
@@ -507,23 +600,23 @@ No. Just an email address, for the receipt and so you can come back to the downl
 
 ### Can it restore old photos too?
 
-Yes. Drop in a photo instead of a clip and it's priced and restored the same way.
+Yes. Drop in a photo instead of a clip. It's a flat $1.49 a photo, and you get a PNG back at about twice the size, in the photo's own shape.
 
 ### Can an AI assistant restore videos for me?
 
-Yes. Connect it to our MCP server and approve it with a spending limit (it shares the balance you use in Phoenix Motion), and it can run restores paid from your balance. Or it can start a restore and hand you the checkout link. [How it works](https://phoenixlabs.space/developers).
+Yes. Connect it to our MCP server and approve it with a spending limit (it shares the balance you use in Phoenix Motion), and it can run restores paid from your balance. Or it can start a restore and hand you the checkout link. [How it works](https://getphoenixlabs.com/developers).
 
 ## Try one clip
 
-[Open the cloud studio](https://phoenixlabs.space/studio-app)
+[Open the cloud studio](https://getphoenixlabs.com/studio-app)
 
 ---
 title: "Phoenix Motion: image to video AI with sound, from $0.59"
 description: "Upload an image, say what should happen, and get a five-second video with sound. Logos, art, product shots, portraits and loops. From $0.59 a clip."
-url: https://phoenixlabs.space/motion
+url: https://getphoenixlabs.com/motion
 ---
 
-![](https://phoenixlabs.space/assets/brand/products/motion-mark-96.png)
+![](https://getphoenixlabs.com/assets/brand/products/motion-mark-96.png)
 
 Phoenix Motion · image to video
 
@@ -531,9 +624,9 @@ Phoenix Motion · image to video
 
 Phoenix Motion turns a still image into a five-second video, sound included. Drop in a picture and say what should happen. Logos, concept art, product shots, portraits, paintings, screenshots. If it's a still, it can move.
 
-[Make a clip](https://phoenixlabs.space/motion-app) [Run it on your own PC](https://phoenixlabs.space/motion-desktop)
+[Make a clip](https://getphoenixlabs.com/motion-app) [Run it on your own PC](https://getphoenixlabs.com/motion-desktop)
 
-In your browser from $0.59 a clip, paid from a balance. No subscription, no watermark. Or [Motion desktop](https://phoenixlabs.space/motion-desktop): unlimited clips on an 8 GB NVIDIA or AMD card, $49 for two years, free trial.
+In your browser from $0.59 a clip, paid from a balance. No subscription, no watermark. Or [Motion desktop](https://getphoenixlabs.com/motion-desktop): unlimited clips on an 8 GB NVIDIA or AMD card, $49 for two years, free trial.
 
 Our own logo, one prompt, first take. Unmute it: the fire is part of the clip.
 
@@ -561,7 +654,7 @@ Each of these started as a single still and the prompt under it. No editing afte
 
 **Loop:** “The phoenix logo stays completely still. Only glowing embers drift slowly upward around it and its edges shimmer with heat.” Everything else holds still, and the clip ends where it starts.
 
-Stills: the Phoenix Labs logo, and frames from *Color Harmony* and *Texas Farm Family* (public domain, Prelinger Archives). Animating family photos? Read [how to animate an old photo](https://phoenixlabs.space/animate-old-photos) first.
+Stills: the Phoenix Labs logo, and frames from *Color Harmony* and *Texas Farm Family* (public domain, Prelinger Archives). Animating family photos? Read [how to animate an old photo](https://getphoenixlabs.com/animate-old-photos) first.
 
 ## How it works
 
@@ -597,9 +690,9 @@ Per 5-second clip
 - A failed or refused clip costs nothing. The price goes straight back.
 - No subscription, no watermark, no account to make.
 
-[Make a clip](https://phoenixlabs.space/motion-app)
+[Make a clip](https://getphoenixlabs.com/motion-app)
 
-Card payments handled by Lemon Squeezy. Tax handled for you.
+Card payments handled by Creem. Tax handled for you.
 
 ### Why a balance and not a charge per clip
 
@@ -611,7 +704,7 @@ Your balance lives behind a private wallet key that your browser keeps. Every to
 
 ### Making lots of clips? Run it on your own PC
 
-[Phoenix Motion desktop](https://phoenixlabs.space/motion-desktop) makes clips on your own graphics card, 8 GB NVIDIA or AMD, with no per-clip price and nothing uploaded. Slower than here and no sound yet, but unlimited. $49 for two years, with a free trial.
+[Phoenix Motion desktop](https://getphoenixlabs.com/motion-desktop) makes clips on your own graphics card, 8 GB NVIDIA or AMD, with no per-clip price and nothing uploaded. Slower than here and no sound yet, but unlimited. $49 for two years, with a free trial.
 
 ## What you can make
 
@@ -653,19 +746,19 @@ A private code that stands for your balance, so there's no account or password. 
 
 ### Can an AI assistant make clips for me?
 
-Yes. Add our MCP server to your assistant and approve it once with a spending limit (or make it an agent key in the app, under your balance), and it can make clips from your balance up to that limit. [Setup for Claude, ChatGPT, Cursor and others](https://phoenixlabs.space/developers).
+Yes. Add our MCP server to your assistant and approve it once with a spending limit (or make it an agent key in the app, under your balance), and it can make clips from your balance up to that limit. [Setup for Claude, ChatGPT, Cursor and others](https://getphoenixlabs.com/developers).
 
 ## Pick an image. Make it move.
 
-[Make a clip](https://phoenixlabs.space/motion-app)
+[Make a clip](https://getphoenixlabs.com/motion-app)
 
 ---
 title: "Phoenix Motion desktop: image to video on your own GPU"
 description: "Make image-to-video clips on your own PC: 8 GB NVIDIA and AMD Radeon cards, unlimited clips, HD finish, nothing uploaded. Free trial, then $49 for two years."
-url: https://phoenixlabs.space/motion-desktop
+url: https://getphoenixlabs.com/motion-desktop
 ---
 
-![](https://phoenixlabs.space/assets/brand/products/motion-mark-96.png)
+![](https://getphoenixlabs.com/assets/brand/products/motion-mark-96.png)
 
 Phoenix Motion desktop · image to video on your PC
 
@@ -673,7 +766,7 @@ Phoenix Motion desktop · image to video on your PC
 
 Drop in a still, say what should happen, and your PC makes a five-second clip. It runs on the card most people already have: 8 GB, NVIDIA or AMD. No cloud, no per-clip price, and nothing leaves your computer. Queue up a batch before bed and wake up to a folder of takes.
 
-[Download the free trial](https://api.phoenixlabs.space/download/motion-desktop) [$49 for two years](https://phoenixlabs.space/motion-desktop#price)
+[Download the free trial](https://api.phoenixlabs.space/download/motion-desktop) [$49 for two years](https://getphoenixlabs.com/motion-desktop#price)
 
 Windows 10 and 11, 64-bit. The trial makes unlimited 480p clips with a small mark in the corner.
 
@@ -709,7 +802,7 @@ Images and clips never leave your PC. The app only goes online to download its e
 
 Desktop engine, HD finish, first take: “Slow cinematic push-in toward the house. Wind moves through the dry grass.”
 
-    ![The same frame, left as the model makes it and scaled up, right after the HD finish: the roofline, chimney and antenna are crisper](https://phoenixlabs.space/assets/motion-desktop/hd-finish.jpg)
+    ![The same frame, left as the model makes it and scaled up, right after the HD finish: the roofline, chimney and antenna are crisper](https://getphoenixlabs.com/assets/motion-desktop/hd-finish.jpg)
 
 A close crop of that clip. Left: the model's 480p frame scaled up to 1080p. Right: the same frame with the HD finish.
 
@@ -724,7 +817,7 @@ A close crop of that clip. Left: the model's 480p frame scaled up to 1080p. Righ
 | System | Windows 10 or 11, 64-bit |
 | Not yet | GTX and RTX 20-series, Radeon RX 7600 and RX 6000, Intel Arc, macOS, Linux |
 
-A five-second clip takes about eight minutes on a Radeon RX 7800 XT, HD finish included. 720p clips need a card with 12 GB or more. The app checks your card when it opens and tells you plainly if it can't run it. If yours isn't on the list, [Phoenix Motion online](https://phoenixlabs.space/motion) makes clips on our GPUs, from $0.59 each, with sound. How a 14B model fits on an 8 GB card: [our engineering notes](https://phoenixlabs.space/wan-2-2-8gb-gpu).
+A five-second clip takes about eight minutes on a Radeon RX 7800 XT, HD finish included. 720p clips need a card with 12 GB or more. The app checks your card when it opens and tells you plainly if it can't run it. If yours isn't on the list, [Phoenix Motion online](https://getphoenixlabs.com/motion) makes clips on our GPUs, from $0.59 each, with sound. How a 14B model fits on an 8 GB card: [our engineering notes](https://getphoenixlabs.com/wan-2-2-8gb-gpu).
 
 ## How it works
 
@@ -758,9 +851,9 @@ $49for two years
 - HD finish and batches, of course.
 - Every update and model improvement in those two years.
 
-[Buy, $49 for two years](https://api.phoenixlabs.space/buy/motion-desktop) [Or try it free first](https://phoenixlabs.space/motion-desktop#download)
+[Buy, $49 for two years](https://api.phoenixlabs.space/buy/motion-desktop) [Or try it free first](https://getphoenixlabs.com/motion-desktop#download)
 
-Card payment handled by Lemon Squeezy. Your key arrives by email straight away; paste it into the app's Settings.
+Card payment handled by Creem. Your key arrives by email straight away; paste it into the app's Settings.
 
 ### Try it first
 
@@ -768,7 +861,7 @@ The free trial isn't time-limited. It makes as many 480p clips as you like with 
 
 ### Desktop or online?
 
-The desktop app is for making a lot of clips without watching a balance. [Phoenix Motion online](https://phoenixlabs.space/motion) is faster (under a minute a clip), adds sound, and needs no graphics card, at $0.59 to $0.99 a clip. Plenty of people use both.
+The desktop app is for making a lot of clips without watching a balance. [Phoenix Motion online](https://getphoenixlabs.com/motion) is faster (under a minute a clip), adds sound, and needs no graphics card, at $0.59 to $0.99 a clip. Plenty of people use both.
 
 ### After two years
 
@@ -796,7 +889,7 @@ No. Your images and clips stay on your PC. The app goes online to download its e
 
 ### Do desktop clips have sound?
 
-Not yet. The desktop engine makes the picture only. [Phoenix Motion online](https://phoenixlabs.space/motion) makes sound in the same pass.
+Not yet. The desktop engine makes the picture only. [Phoenix Motion online](https://getphoenixlabs.com/motion) makes sound in the same pass.
 
 ### What can I make?
 
@@ -825,22 +918,22 @@ Image-to-video models sometimes drift or fade in the middle of a take, even at f
 ---
 title: "Phoenix Editor: automatic video editing for streamers"
 description: "Phoenix Editor cuts dead air and filler words from long recordings and turns the best moments into captioned Shorts, on your own GPU. $99 with updates."
-url: https://phoenixlabs.space/editor
+url: https://getphoenixlabs.com/editor
 ---
 
-![](https://phoenixlabs.space/assets/brand/products/editor-mark-96.png)
+![](https://getphoenixlabs.com/assets/brand/products/editor-mark-96.png)
 
 # Stop editing your VODs by hand.
 
 Phoenix Editor watches your Let's Play or stream recording, cuts the dead air and filler words, and turns your best moments into captioned, vertically-cropped Shorts automatically.
 
-Reacting to someone else's video? The [Reactor template](https://phoenixlabs.space/editor#reactor) composites your cam over their footage, cuts your own dead air, and ducks their audio under your commentary — no manual timeline work.
+Reacting to someone else's video? The [Reactor template](https://getphoenixlabs.com/editor#reactor) composites your cam over their footage, cuts your own dead air, and ducks their audio under your commentary — no manual timeline work.
 
-[Get Phoenix Editor, $99](https://phoenixlabs.space/editor#price) [See what it does](https://phoenixlabs.space/editor#features)
+[Get Phoenix Editor, $99](https://getphoenixlabs.com/editor#price) [See what it does](https://getphoenixlabs.com/editor#features)
 
 Available now for Windows and Linux. GPU-accelerated on AMD and NVIDIA.
 
- ![Phoenix Editor's review screen: video preview, waveform timeline with detected cuts and Shorts highlights, and a checklist of what will render](https://phoenixlabs.space/assets/demo/editor_review_ui.webp)
+ ![Phoenix Editor's review screen: video preview, waveform timeline with detected cuts and Shorts highlights, and a checklist of what will render](https://getphoenixlabs.com/assets/demo/editor_review_ui.webp)
 
 Real detection, before you render — see every cut and Shorts candidate on the timeline first.
 
@@ -895,11 +988,11 @@ $99 first year
 
 **Try it free for 7 days first** — every feature unlocked, exports with no watermark, no card needed. After that it keeps working; exports just carry a small mark until you buy.
 
-$99 covers a full year of updates, then renews at $49/year to keep new features coming. Cancel anytime — you keep using the version you have, full quality, no watermark, no expiry. Billed and handled by Lemon Squeezy.
+$99 once, with a full year of updates included. Nothing renews: you keep using it, full quality, no watermark, no expiry. Billed and handled by Creem.
 
 ### Not a subscription trap
 
-It runs on your own GPU, so you're not paying for our hosting or compute — $99 unlocks everything and includes a year of new detection models and templates (Reactor was the first). If you cancel, Phoenix Editor keeps working exactly as it is: full quality, no watermark, forever. Renewing at $49/year just keeps new features coming.
+It runs on your own GPU, so you're not paying for our hosting or compute — $99 unlocks everything and includes a year of new detection models and templates (Reactor was the first). Nothing renews: Phoenix Editor keeps working exactly as it is, full quality, no watermark, forever.
 
 ### Same house rules
 
@@ -909,7 +1002,7 @@ Detection, transcription and rendering all happen on your own GPU. Your footage 
 
 [**Windows**10 and 11, 64-bit](https://github.com/thekillsquad007/phoenix-editor-releases/releases/latest)   [**Linux**.deb and .rpm, 64-bit](https://github.com/thekillsquad007/phoenix-editor-releases/releases/latest)  **macOS**Coming later
 
-The download is the full app. The first 7 days are a free trial with every feature unlocked and no watermark, so you can put a real VOD through it before deciding. New to it? Start with the [setup and first edit guide](https://phoenixlabs.space/editor-guide).
+The download is the full app. The first 7 days are a free trial with every feature unlocked and no watermark, so you can put a real VOD through it before deciding. New to it? Start with the [setup and first edit guide](https://getphoenixlabs.com/editor-guide).
 
 ### What it needs
 
@@ -936,7 +1029,7 @@ Yes. The first 7 days are a full free trial — every feature unlocked and expor
 
 ### Is this a subscription?
 
-It's a $99 one-time payment that includes a full year of updates. It renews at $49/year after that if you want to keep getting new features — cancel anytime and keep using the version you have, full quality, no watermark, no expiry.
+It's a $99 one-time payment that includes a full year of updates. After that it keeps working exactly as it is: full quality, no watermark, no expiry.
 
 ### Does my footage get uploaded anywhere?
 
@@ -957,10 +1050,10 @@ Windows 10 and 11, and Linux (.deb and .rpm packages). A macOS version is planne
 ---
 title: "Phoenix Local AI: private AI chat that runs on your phone"
 description: "Chat with AI models that run on your Android phone, offline, with no account. Or connect your own Ollama, LM Studio or OpenRouter. $9.99 once."
-url: https://phoenixlabs.space/local-ai
+url: https://getphoenixlabs.com/local-ai
 ---
 
-![](https://phoenixlabs.space/assets/brand/products/local-ai-mark-96.png)
+![](https://getphoenixlabs.com/assets/brand/products/local-ai-mark-96.png)
 
 # A private AI chat that lives on your phone.
 
@@ -968,11 +1061,11 @@ Phoenix Local AI runs open models like Gemma, Qwen and Phi on your Android phone
 
 Got a PC running Ollama or LM Studio, or an OpenRouter key? Add it and chat with bigger models from the same app.
 
-[Download free for 7 days](https://phoenixlabs.space/local-ai#download) [$9.99 once](https://phoenixlabs.space/local-ai#price)
+[Download free for 7 days](https://getphoenixlabs.com/local-ai#download) [$9.99 once](https://getphoenixlabs.com/local-ai#price)
 
 Android 8.0 or later. Not on Google Play: you install it straight from this page.
 
- ![Phoenix Local AI's new chat screen: 'Ask anything. It stays on this phone.' with the on-device model picker at the top](https://phoenixlabs.space/assets/site/local-ai-chat.webp)
+ ![Phoenix Local AI's new chat screen: 'Ask anything. It stays on this phone.' with the on-device model picker at the top](https://getphoenixlabs.com/assets/site/local-ai-chat.webp)
 
 **Runs offline.** The model is on the phone, so chats work with no signal.
 
@@ -1036,7 +1129,7 @@ When you pick a model, it downloads from Hugging Face once. After that it runs w
 
 ### A licence check
 
-About once a week the app confirms your key with Lemon Squeezy. Being offline never locks you out.
+About once a week the app confirms your key with our licence server. Being offline never locks you out.
 
 ### Servers you add
 
@@ -1057,9 +1150,9 @@ $9.99 once
 - One key works on up to 3 phones.
 - No subscription, no account.
 
-[Buy Phoenix Local AI](https://phoenixlabss.lemonsqueezy.com/checkout/buy/f88124b8-0f39-4e1f-bbd1-dbb295cfd063)
+[Buy Phoenix Local AI](https://api.phoenixlabs.space/buy/local-ai)
 
-**Try it free for 7 days first**, everything unlocked and no card needed. Your licence key arrives by email; paste it into the app's Licence screen. Not right for you? [Full refund within 14 days](https://phoenixlabs.space/refund). Billed and handled by Lemon Squeezy.
+**Try it free for 7 days first**, everything unlocked and no card needed. Your licence key arrives by email; paste it into the app's Licence screen. Not right for you? [Full refund within 14 days](https://getphoenixlabs.com/refund). Billed and handled by Creem.
 
 ### Why it costs once
 
@@ -1109,18 +1202,18 @@ Not yet. Phoenix Local AI is Android only for now.
 
 ### What does the app send over the internet?
 
-Three things, and only these: model downloads from Hugging Face when you pick a model, a licence check with Lemon Squeezy about once a week, and your messages to a server or provider only if you added one. There are no analytics and no account.
+Three things, and only these: model downloads from Hugging Face when you pick a model, a licence check with our own licence server about once a week, and your messages to a server or provider only if you added one. There are no analytics and no account.
 
 ## Your own AI, in your pocket
 
-[Download free for 7 days](https://phoenixlabs.space/local-ai#download)
+[Download free for 7 days](https://getphoenixlabs.com/local-ai#download)
 
 Model names such as Gemma, Qwen and Phi belong to their makers. Phoenix Labs is independent and not affiliated with or endorsed by them.
 
 ---
 title: "How to restore old video: tapes, DVDs, film and phone clips"
 description: "How to restore old video from tapes, DVDs, film scans or an old phone: work out what's wrong, fix it in the right order, and know what restoration can't do."
-url: https://phoenixlabs.space/restore-old-video
+url: https://getphoenixlabs.com/restore-old-video
 ---
 
 Guide
@@ -1129,7 +1222,7 @@ Guide
 
 Tapes, DVDs, film scans and the phone clips you shot ten years ago all go soft in different ways. Fix the damage in the right order and they can look good on a modern screen. Fix it in the wrong order and you mostly get sharper noise.
 
-Updated 28 September 2026
+Updated 26 November 2026
 
 ## First, work out what's actually wrong
 
@@ -1152,11 +1245,11 @@ Most old footage has two or three of these at once, and each needs a different f
 
 ## Old phone video
 
-Phone clips from the early 2010s are the most common thing people want fixed, and often the most rewarding, because the subject is usually someone you know. They're progressive, so there's nothing to deinterlace, but they're small, compressed hard, and noisy anywhere the light was poor. Hunt down the original file if you can: the copy in your chat history or on a social site has been squeezed at least once more. The [old phone video guide](https://phoenixlabs.space/old-phone-video) covers where originals hide and what to expect.
+Phone clips from the early 2010s are the most common thing people want fixed, and often the most rewarding, because the subject is usually someone you know. They're progressive, so there's nothing to deinterlace, but they're small, compressed hard, and noisy anywhere the light was poor. Hunt down the original file if you can: the copy in your chat history or on a social site has been squeezed at least once more. The [old phone video guide](https://getphoenixlabs.com/old-phone-video) covers where originals hide and what to expect.
 
 ## Tapes: VHS, Hi8, MiniDV
 
-Tape needs deinterlacing and noise removal before anything else, and the capture matters as much as the restore. The [VHS restoration guide](https://phoenixlabs.space/vhs-restoration-software) covers capturing and checking a tape before you commit hours to it.
+Tape needs deinterlacing and noise removal before anything else, and the capture matters as much as the restore. The [VHS restoration guide](https://getphoenixlabs.com/vhs-restoration-software) covers capturing and checking a tape before you commit hours to it.
 
 ## Film scans
 
@@ -1172,7 +1265,7 @@ It can't recover detail the camera never recorded. A shot that was out of focus 
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://phoenixlabs.space/upscaler) does steps two to six for you. It reads the footage, deinterlaces when it needs to, and picks its own settings for the source. It runs on your own PC for $129 once, and the free download restores 60-second clips so you can try your own footage first. No gaming PC? [Cloud Restore](https://phoenixlabs.space/studio) does the same restoration on our GPUs, from $2.99 a clip.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) does steps two to six for you. It reads the footage, deinterlaces when it needs to, and picks its own settings for the source. It runs on your own PC for $129 once, and the free download restores 60-second clips so you can try your own footage first. No gaming PC? [Cloud Restore](https://getphoenixlabs.com/studio) does the same restoration on our GPUs, from $2.99 a clip.
 
 ## Questions
 
@@ -1192,18 +1285,34 @@ Lightly, if at all. Current restoration models are trained on noisy footage and 
 
 Yes. Phoenix Upscaler does all its work on your own computer, and once activated it doesn't need an internet connection.
 
-Related: [Deinterlacing video](https://phoenixlabs.space/deinterlace-video) · [Upscaling a DVD to HD](https://phoenixlabs.space/upscale-dvd-to-hd) · [Restoring VHS tapes at home](https://phoenixlabs.space/vhs-restoration-software) · [Making old phone video look better](https://phoenixlabs.space/old-phone-video) · [Upscaling 240p and 360p video](https://phoenixlabs.space/upscale-low-resolution-video) · [Topaz Video AI alternative](https://phoenixlabs.space/topaz-video-ai-alternative) · [AI upscaling on an AMD Radeon](https://phoenixlabs.space/ai-video-upscaling-amd-gpu) · [Phoenix Upscaler guide](https://phoenixlabs.space/upscaler-guide)
+### What is the best software to restore old video?
+
+It depends on what you want to pay and how much you want to tinker. Phoenix Upscaler runs on your own Windows or Linux PC for $129 once and picks its settings for you. Topaz Video is the best-known alternative, on Windows and Mac, and is sold only as a subscription, $299 a year. If you're happy with scripts, free tools such as QTGMC for deinterlacing and Video2X for upscaling do a lot, with more setup.
+
+### Are there free ways to restore old video?
+
+Yes, with some setup. QTGMC deinterlaces tape and DVD footage well, and Video2X upscales with open models. Phoenix Upscaler's free download restores 60-second clips with a small watermark, which is enough to test your own footage before paying for anything.
+
+### What PC do I need to restore old video with Phoenix?
+
+A Windows 10/11 or Linux PC. On Windows, any modern graphics card with 4 GB of video memory handles the standard and Enhanced modes. The deepest mode, Generative, needs an NVIDIA card with 8 GB or more, or on AMD an RX 7800 XT, RX 7900 or RX 9000 series card. On Linux, an AMD or NVIDIA card with 8 GB or more. Without a suitable card, Cloud Restore does the work on our GPUs.
+
+### How long does it take to restore old video?
+
+It depends on your graphics card and the mode. Time a 30-second test and multiply: a one-hour tape is 120 of those. You can also restore just the sections you care about rather than every minute.
+
+Related: [Deinterlacing video](https://getphoenixlabs.com/deinterlace-video) · [Upscaling a DVD to HD](https://getphoenixlabs.com/upscale-dvd-to-hd) · [Restoring VHS tapes at home](https://getphoenixlabs.com/vhs-restoration-software) · [Making old phone video look better](https://getphoenixlabs.com/old-phone-video) · [Upscaling 240p and 360p video](https://getphoenixlabs.com/upscale-low-resolution-video) · [Topaz Video AI alternative](https://getphoenixlabs.com/topaz-video-ai-alternative) · [AI upscaling on an AMD Radeon](https://getphoenixlabs.com/ai-video-upscaling-amd-gpu) · [Phoenix Upscaler guide](https://getphoenixlabs.com/upscaler-guide)
 
 ## Try it on your own footage
 
 The free download restores 60-second clips with a small watermark. Pick a short section with a face in it and judge the result yourself.
 
-[Download Phoenix](https://phoenixlabs.space/upscaler#download)
+[Download Phoenix](https://getphoenixlabs.com/upscaler#download)
 
 ---
 title: "VHS restoration software: how to restore old tapes at home"
 description: "How to restore VHS tapes at home: capture them well, then deinterlace, clean and upscale on your own PC. What software can fix, and what it can't."
-url: https://phoenixlabs.space/vhs-restoration-software
+url: https://getphoenixlabs.com/vhs-restoration-software
 ---
 
 VHS restoration software
@@ -1212,7 +1321,7 @@ VHS restoration software
 
 Restoring a tape has two halves. First you capture it, playing it into a computer as cleanly as your VCR allows. Then restoration software fixes what the tape did to the picture: it deinterlaces, removes tape noise and rebuilds detail at a size that suits a modern screen. Phoenix Upscaler does the second half on your own Windows or Linux PC, for $129 once, and the tape never leaves your computer.
 
-Updated 28 September 2026
+Updated 26 November 2026
 
 ## What's wrong with the picture, and where it gets fixed
 
@@ -1257,7 +1366,7 @@ Old tapes hold things you may not want online: private conversations, addresses,
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://phoenixlabs.space/upscaler) reads each capture, deinterlaces it, cleans up the tape noise and picks its own settings for the source. It opens MP4, MOV, MKV and AVI files, runs on Windows and Linux for $129 once with every update included, and the free download restores 60-second clips so you can test your own tape first. No suitable PC? [Cloud Restore](https://phoenixlabs.space/studio) runs the same restoration on our GPUs, from $2.99 a clip.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) reads each capture, deinterlaces it, cleans up the tape noise and picks its own settings for the source. It opens MP4, MOV, MKV and AVI files, runs on Windows and Linux for $129 once with every update included, and the free download restores 60-second clips so you can test your own tape first. No suitable PC? [Cloud Restore](https://getphoenixlabs.com/studio) runs the same restoration on our GPUs, from $2.99 a clip.
 
 ## Questions
 
@@ -1285,18 +1394,30 @@ It depends on your graphics card and the mode. Time a 30-second test and multipl
 
 No. Phoenix Upscaler works entirely on your own computer and doesn't need an internet connection once it's activated. Cloud Restore is there if you'd rather not use your own PC.
 
-Related: [Deinterlacing video](https://phoenixlabs.space/deinterlace-video) · [Upscaling a DVD to HD](https://phoenixlabs.space/upscale-dvd-to-hd) · [How to restore old video](https://phoenixlabs.space/restore-old-video) · [Making old phone video look better](https://phoenixlabs.space/old-phone-video) · [Upscaling 240p and 360p video](https://phoenixlabs.space/upscale-low-resolution-video) · [Topaz Video AI alternative](https://phoenixlabs.space/topaz-video-ai-alternative) · [AI upscaling on an AMD Radeon](https://phoenixlabs.space/ai-video-upscaling-amd-gpu) · [Phoenix Upscaler guide](https://phoenixlabs.space/upscaler-guide)
+### What resolution is a VHS tape?
+
+About 240 lines of real picture detail, roughly the equivalent of 320x240, even though captures are saved at 720x480 (NTSC) or 720x576 (PAL). Upscaling makes the picture bigger and cleaner, but it can't bring back detail the tape never recorded.
+
+### What do I need to capture a VHS tape?
+
+A VCR in good condition with clean heads, a USB capture device with an S-Video or composite input, and capture software that saves a lossless or high-bitrate file at the tape's own size, 720x480 for NTSC or 720x576 for PAL. Leave the file interlaced and restore it afterwards.
+
+### What PC do I need to restore VHS tapes with Phoenix?
+
+A Windows 10/11 or Linux PC. On Windows, any modern graphics card with 4 GB of video memory handles the standard and Enhanced modes. The deepest mode, Generative, needs an NVIDIA card with 8 GB or more, or on AMD an RX 7800 XT, RX 7900 or RX 9000 series card. On Linux, an AMD or NVIDIA card with 8 GB or more. Without a suitable card, Cloud Restore does the work on our GPUs.
+
+Related: [Deinterlacing video](https://getphoenixlabs.com/deinterlace-video) · [Upscaling a DVD to HD](https://getphoenixlabs.com/upscale-dvd-to-hd) · [How to restore old video](https://getphoenixlabs.com/restore-old-video) · [Making old phone video look better](https://getphoenixlabs.com/old-phone-video) · [Upscaling 240p and 360p video](https://getphoenixlabs.com/upscale-low-resolution-video) · [Topaz Video AI alternative](https://getphoenixlabs.com/topaz-video-ai-alternative) · [AI upscaling on an AMD Radeon](https://getphoenixlabs.com/ai-video-upscaling-amd-gpu) · [Phoenix Upscaler guide](https://getphoenixlabs.com/upscaler-guide)
 
 ## Try it on your own tape
 
 The free download restores 60-second clips with a small watermark. Restore a stretch with a face in it, then decide.
 
-[Download Phoenix](https://phoenixlabs.space/upscaler#download)
+[Download Phoenix](https://getphoenixlabs.com/upscaler#download)
 
 ---
 title: "How to make old phone videos look better | Phoenix Upscaler"
 description: "Old phone clips look soft, blocky and noisy on today's screens. Find the best copy, fix the compression, upscale once, and know what can't be saved."
-url: https://phoenixlabs.space/old-phone-video
+url: https://getphoenixlabs.com/old-phone-video
 ---
 
 Old phone video
@@ -1348,7 +1469,7 @@ It can clean up compression blocks, noise and softness, and give you a steady pi
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://phoenixlabs.space/upscaler) handles the restoring and upscaling for you: it reads each clip, deinterlaces only when it needs to, and picks its own settings for the source. It runs on your own Windows or Linux PC for $129 once, nothing uploads, and the free download restores 60-second clips so you can try your own footage first. On a Mac, or straight from your phone's browser, [Cloud Restore](https://phoenixlabs.space/studio) does the same restoration on our GPUs, from $2.99 a clip.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) handles the restoring and upscaling for you: it reads each clip, deinterlaces only when it needs to, and picks its own settings for the source. It runs on your own Windows or Linux PC for $129 once, nothing uploads, and the free download restores 60-second clips so you can try your own footage first. On a Mac, or straight from your phone's browser, [Cloud Restore](https://getphoenixlabs.com/studio) does the same restoration on our GPUs, from $2.99 a clip.
 
 ## Questions
 
@@ -1366,7 +1487,7 @@ Messaging apps compress videos again to save data, on top of the compression the
 
 ### Can I improve an old video on my phone?
 
-Phone editing apps can brighten a clip and sharpen it a little, but that sharpens the damage too. Real restoration needs a strong graphics card, which is why [Cloud Restore](https://phoenixlabs.space/studio) runs it on ours: open it in your phone's browser, upload the clip and pay for that one job.
+Phone editing apps can brighten a clip and sharpen it a little, but that sharpens the damage too. Real restoration needs a strong graphics card, which is why [Cloud Restore](https://getphoenixlabs.com/studio) runs it on ours: open it in your phone's browser, upload the clip and pay for that one job.
 
 ### Is there a free way to restore old phone videos?
 
@@ -1376,18 +1497,18 @@ Phoenix Upscaler's free download restores 60-second clips with a small watermark
 
 No. It gets you a clean, stable picture of what the old phone recorded, at a size that suits a modern screen. Anything promising to turn a 2010 clip into new-phone footage is inventing the difference.
 
-Related: [Deinterlacing video](https://phoenixlabs.space/deinterlace-video) · [Upscaling 240p and 360p video](https://phoenixlabs.space/upscale-low-resolution-video) · [How to restore old video](https://phoenixlabs.space/restore-old-video) · [Restoring VHS tapes at home](https://phoenixlabs.space/vhs-restoration-software) · [AI upscaling on an AMD Radeon](https://phoenixlabs.space/ai-video-upscaling-amd-gpu) · [Topaz Video AI alternative](https://phoenixlabs.space/topaz-video-ai-alternative) · [Phoenix Upscaler guide](https://phoenixlabs.space/upscaler-guide)
+Related: [Deinterlacing video](https://getphoenixlabs.com/deinterlace-video) · [Upscaling 240p and 360p video](https://getphoenixlabs.com/upscale-low-resolution-video) · [How to restore old video](https://getphoenixlabs.com/restore-old-video) · [Restoring VHS tapes at home](https://getphoenixlabs.com/vhs-restoration-software) · [AI upscaling on an AMD Radeon](https://getphoenixlabs.com/ai-video-upscaling-amd-gpu) · [Topaz Video AI alternative](https://getphoenixlabs.com/topaz-video-ai-alternative) · [Phoenix Upscaler guide](https://getphoenixlabs.com/upscaler-guide)
 
 ## Try it on one of your clips
 
 The free download restores 60-second clips with a small watermark. Pick one with a face in it and judge the result yourself.
 
-[Download Phoenix](https://phoenixlabs.space/upscaler#download)
+[Download Phoenix](https://getphoenixlabs.com/upscaler#download)
 
 ---
 title: "Topaz Video AI alternative: $129 once, no subscription"
 description: "Topaz Video is now subscription-only at $299 a year. Phoenix Upscaler restores and upscales old video on your own PC for $129 once, updates included."
-url: https://phoenixlabs.space/topaz-video-ai-alternative
+url: https://getphoenixlabs.com/topaz-video-ai-alternative
 ---
 
 Topaz alternative
@@ -1396,7 +1517,7 @@ Topaz alternative
 
 Topaz Video is a good tool. Since 2025 it's only sold as a subscription, and since September 2026 Topaz Labs has belonged to Adobe. If what you mostly need is to rescue old footage rather than finish commercial work, Phoenix Upscaler does that job on your own PC for $129, once, with every update included.
 
-Updated 8 November 2026
+Updated 26 November 2026
 
 ## Side by side
 
@@ -1411,13 +1532,17 @@ Updated 8 November 2026
 
 Topaz prices from topazlabs.com, checked September 2026. Their Topaz Studio bundle, with their photo apps, is $399 a year. Adobe announced no price changes when its purchase of Topaz closed.
 
+## What PC you need for Phoenix
+
+On Windows, the standard and Enhanced modes run on any modern graphics card with 4 GB of video memory (NVIDIA, AMD or Intel) and 8 GB of RAM. The deepest detail mode, Generative, needs an NVIDIA card with 8 GB or more, or on AMD an RX 7800 XT, RX 7900 or RX 9000 series card, plus 32 GB of RAM. On Linux, use an AMD or NVIDIA card with 8 GB or more. No suitable card, or on a Mac? [Cloud Restore](https://getphoenixlabs.com/studio) does the same work on our GPUs and needs no hardware at all. Full list on the [Phoenix Upscaler page](https://getphoenixlabs.com/upscaler).
+
 ## When Phoenix is the better pick
 
 - You'd rather own the software than rent it.
 - Your footage is old: VHS or camcorder tape, DVDs, 8mm scans, phone clips from the 2010s, old uploads.
 - You're on Linux.
 - You want the restore to stay faithful to what was filmed, not invent a new face.
-- You don't own a gaming PC and just want a few clips done: [Cloud Restore](https://phoenixlabs.space/studio) runs the same restoration on our GPUs and charges per clip.
+- You don't own a gaming PC and just want a few clips done: [Cloud Restore](https://getphoenixlabs.com/studio) runs the same restoration on our GPUs and charges per clip.
 
 ## When Topaz is the better pick
 
@@ -1445,6 +1570,10 @@ Yes. Adobe completed its purchase of Topaz Labs on 23 September 2026. Adobe says
 
 No. It's $129 once, every future update is included, and you can install it on up to three of your own computers.
 
+### What PC do I need for Phoenix Upscaler?
+
+A Windows 10/11 or Linux PC. On Windows, any modern graphics card with 4 GB of video memory is enough for the standard and Enhanced modes. The deepest mode, Generative, needs an NVIDIA card with 8 GB or more, or on AMD an RX 7800 XT, RX 7900 or RX 9000 series card. On Linux, an AMD or NVIDIA card with 8 GB or more. Without a suitable card, Cloud Restore does the work on our GPUs.
+
 ### Does Phoenix run on a Mac?
 
 Not yet. On a Mac, use Cloud Restore: upload a clip, see the price in dollars, pay for that one clip, and download the result.
@@ -1453,18 +1582,18 @@ Not yet. On a Mac, use Cloud Restore: upload a clip, see the price in dollars, p
 
 On old, low-resolution footage, judge it on your own clip. The free download is there so you can compare the two side by side before paying anything. Phoenix aims for a clean, faithful picture rather than invented detail.
 
-Related: [AI video upscaling on Linux](https://phoenixlabs.space/linux-video-upscaler) · [Upscaling a DVD to HD](https://phoenixlabs.space/upscale-dvd-to-hd) · [How to restore old video](https://phoenixlabs.space/restore-old-video) · [Restoring VHS tapes at home](https://phoenixlabs.space/vhs-restoration-software) · [Making old phone video look better](https://phoenixlabs.space/old-phone-video) · [AI upscaling on an AMD Radeon](https://phoenixlabs.space/ai-video-upscaling-amd-gpu) · [Upscaling 240p and 360p video](https://phoenixlabs.space/upscale-low-resolution-video) · [Phoenix Upscaler guide](https://phoenixlabs.space/upscaler-guide)
+Related: [AI video upscaling on Linux](https://getphoenixlabs.com/linux-video-upscaler) · [Upscaling a DVD to HD](https://getphoenixlabs.com/upscale-dvd-to-hd) · [How to restore old video](https://getphoenixlabs.com/restore-old-video) · [Restoring VHS tapes at home](https://getphoenixlabs.com/vhs-restoration-software) · [Making old phone video look better](https://getphoenixlabs.com/old-phone-video) · [AI upscaling on an AMD Radeon](https://getphoenixlabs.com/ai-video-upscaling-amd-gpu) · [Upscaling 240p and 360p video](https://getphoenixlabs.com/upscale-low-resolution-video) · [Phoenix Upscaler guide](https://getphoenixlabs.com/upscaler-guide)
 
 ## Compare on your own clip
 
 The right test is your footage. Restore a minute of it for free and decide from what you see.
 
-[Download Phoenix](https://phoenixlabs.space/upscaler#download)
+[Download Phoenix](https://getphoenixlabs.com/upscaler#download)
 
 ---
 title: "Phoenix for AI agents: MCP server, API and agent keys"
 description: "Let Claude, ChatGPT, Cursor or your own code restore old video and make clips with Phoenix, paid from a balance you control with a capped agent key."
-url: https://phoenixlabs.space/developers
+url: https://getphoenixlabs.com/developers
 ---
 
 For AI agents and developers
@@ -1494,13 +1623,13 @@ https://api.phoenixlabs.space/mcp
 
 1. **Add it as a connector** (in Claude or ChatGPT, a custom connector in settings) and click *Connect*.
 2. **Approve it on Phoenix.** A Phoenix page opens showing which app is asking and where it will send you back to. Set a spending limit, say $10, and click *Allow*. If this browser has no Phoenix balance yet, the page makes one.
-3. **Add money when you need to**, in [Phoenix Motion](https://phoenixlabs.space/motion-app) or from a top-up link the assistant gives you.
+3. **Add money when you need to**, in [Phoenix Motion](https://getphoenixlabs.com/motion-app) or from a top-up link the assistant gives you.
 
 The connection shows up in Phoenix Motion under your balance, then *Agent keys*, marked as a connected app. Revoke it there to disconnect the app at once.
 
 ## Or use an agent key
 
-For apps and scripts that don't sign in: click your balance in [Phoenix Motion](https://phoenixlabs.space/motion-app), then *Agent keys*, set a limit, and copy the `pak_…` key it shows (you see it only once). Then connect with one of these.
+For apps and scripts that don't sign in: click your balance in [Phoenix Motion](https://getphoenixlabs.com/motion-app), then *Agent keys*, set a limit, and copy the `pak_…` key it shows (you see it only once). Then connect with one of these.
 
 ### Claude Code
 
@@ -1573,7 +1702,7 @@ Assistants that hold their own crypto wallet can add money to the balance themse
 
 - **Over MCP:** call `top_up_with_usdc`. It answers with the payment terms; sign the USDC transfer and call it again with the payment in `_meta["x402/payment"]`.
 - **Over HTTP:** `POST /wallet/topup/crypto` with `{"amount_cents": 500}` answers `402` with the terms in the `PAYMENT-REQUIRED` header. Send the same request again with the signed payment in `PAYMENT-SIGNATURE`. Any x402 client library does this for you.
-- **In the browser:** people can pay the same way from *Add balance* in [Phoenix Motion](https://phoenixlabs.space/motion-app), with MetaMask, Coinbase Wallet or Rabby.
+- **In the browser:** people can pay the same way from *Add balance* in [Phoenix Motion](https://getphoenixlabs.com/motion-app), with MetaMask, Coinbase Wallet or Rabby.
 
 We credit a payment only after reading the transfer back from the Base network ourselves. USDC payments go straight to Phoenix Labs, not through our card processor, and unused USDC balance is refunded in USDC to the address that paid.
 
@@ -1642,19 +1771,19 @@ Not yet. Phoenix Upscaler and Phoenix Editor run on your own computer; the API c
 
 Add a few dollars of balance, set a limit you're comfortable with, and connect your assistant.
 
-[Open Phoenix Motion](https://phoenixlabs.space/motion-app)
+[Open Phoenix Motion](https://getphoenixlabs.com/motion-app)
 
 ---
 title: "Phoenix Upscaler guide: setup, quality modes and fixes"
 description: "How to use Phoenix Upscaler: install it, pick the right mode for your footage, set up Generative, and fix the problems people actually run into."
-url: https://phoenixlabs.space/upscaler-guide
+url: https://getphoenixlabs.com/upscaler-guide
 ---
 
 # How to use Phoenix Upscaler
 
 Everything from installing it to getting a finished file, plus the problems people actually run into and what to do about each one. Your first restore takes about five minutes of attention.
 
-[Get the installer](https://phoenixlabs.space/#download) [Skip to troubleshooting](https://phoenixlabs.space/upscaler-guide#troubleshooting)
+[Get the installer](https://getphoenixlabs.com/#download) [Skip to troubleshooting](https://getphoenixlabs.com/upscaler-guide#troubleshooting)
 
 ## What Phoenix can work with
 
@@ -1673,7 +1802,7 @@ What it cannot do is invent a picture that was never recorded. A clip that is ge
 
 ## 1. Install it
 
-Download the installer from the [download section](https://phoenixlabs.space/#download) and run it. It installs for your user account, so it never asks for an administrator password.
+Download the installer from the [download section](https://getphoenixlabs.com/#download) and run it. It installs for your user account, so it never asks for an administrator password.
 
 Windows will show a blue “Windows protected your PC” box the first time. That appears for any installer without a paid code signing certificate. Click **More info**, then **Run anyway**.
 
@@ -1709,8 +1838,8 @@ Neural video restoration using paired frames, so motion stays consistent instead
 
 With Generative, the main screen asks one question, how much detail:
 
-- **Balanced** is the recommended choice. Clean, natural detail on any footage.
-- **Best** adds a little more detail on fast-moving footage and takes about 20% longer. On a PC with a 16 GB AMD card and 24 GB of memory or more, Best works at a bigger size instead: more detail, and one and a half to three times as long as Balanced. On a still close-up it is no better than Balanced.
+- **Best** is the default and the recommended choice. The AI rebuilds the whole picture at full size, so restores come out clean and sharp.
+- **Balanced** is faster and suits long videos. Best takes one and a half to three times as long.
 
 Phoenix will never quietly give you a lesser result than the one you chose. If Generative is not set up, it says so and tells you what to do. If your PC has no graphics card Phoenix can use, it tells you that too, and points you to the cloud studio instead of producing a restore that isn't worth keeping.
 
@@ -1718,7 +1847,7 @@ Phoenix will never quietly give you a lesser result than the one you chose. If G
 
 Generative is the only engine with an extra step, because it needs a several-gigabyte model and a GPU compute stack built for your specific graphics card.
 
-Click **Install Generative** in the app and leave it. It downloads the model and sets up everything it needs. That is about 15 GB, so it takes 30 to 90 minutes depending on your connection, and it needs roughly 25 GB free. This happens once. When it finishes, the Balanced and Best choices appear and you can start.
+Click **Install Generative** in the app and leave it. It downloads the model and sets up everything it needs. That is about 15 GB, so it takes 30 to 90 minutes depending on your connection, and it needs roughly 25 GB free. This happens once. When it finishes, the Best and Balanced choices appear and you can start.
 
 On a PC with a 16 GB AMD card and 24 GB of memory or more, it then downloads a newer AI model too, another 7 GB that needs about 8 GB more free space. Generative works while that runs. If you set up Generative before version 0.11, choose Generative and click **Get the newer AI model (7 GB)**.
 
@@ -1765,7 +1894,7 @@ The app shows the reason under the Install button, and it is almost always one o
 
 ### “This PC doesn't have a graphics card Phoenix can use”
 
-Phoenix only restores with engines that make a real difference, and those need a graphics card. Without one, the [cloud studio](https://phoenixlabs.space/studio) runs the same restoration on our GPUs, priced per clip.
+Phoenix only restores with engines that make a real difference, and those need a graphics card. Without one, the [cloud studio](https://getphoenixlabs.com/studio) runs the same restoration on our GPUs, priced per clip.
 
 ### The job ran out of memory
 
@@ -1793,31 +1922,53 @@ A long restore writes large intermediates. Phoenix cleans them when a job finish
 - **The trial restores 60-second clips** with a watermark, so you can see exactly what your own footage looks like before paying. Generative needs a licence.
 - **One payment, $129.** No subscription, no per-clip charge, no export limit. Updates are included.
 - **Your originals are never modified.** Every restore writes a new file.
-- **No gaming PC?** The [cloud studio](https://phoenixlabs.space/studio) runs the same engine on rented GPUs, priced per clip, with the price shown before you pay.
+- **No gaming PC?** The [cloud studio](https://getphoenixlabs.com/studio) runs the same engine on rented GPUs, priced per clip, with the price shown before you pay.
 
-Related: [How to restore old video](https://phoenixlabs.space/restore-old-video) · [Restoring VHS tapes at home](https://phoenixlabs.space/vhs-restoration-software) · [Making old phone video look better](https://phoenixlabs.space/old-phone-video) · [Upscaling 240p and 360p video](https://phoenixlabs.space/upscale-low-resolution-video) · [AI upscaling on an AMD Radeon](https://phoenixlabs.space/ai-video-upscaling-amd-gpu) · [Topaz Video AI alternative](https://phoenixlabs.space/topaz-video-ai-alternative)
+## Questions
+
+### How do I use Phoenix Upscaler?
+
+Install it, drag your video onto the window, choose how much detail (Best is the default), and press Start restoration. Phoenix reads the resolution, frame rate and whether the footage is interlaced, and picks the settings for it. Your original file is never changed; every restore writes a new file.
+
+### Should I choose Best or Balanced?
+
+Best, unless the video is long or you are in a hurry. Best rebuilds the whole picture at full size, which is what makes a restore look clean and sharp. Balanced is faster; Best takes one and a half to three times as long.
+
+### What PC do I need for Phoenix Upscaler?
+
+A Windows 10/11 or Linux PC. On Windows, any modern graphics card with 4 GB of video memory handles the Enhanced mode with no setup. The deepest mode, Generative, needs an NVIDIA card with 8 GB or more, or on AMD an RX 7800 XT, RX 7900 or RX 9000 series card. On Linux, an AMD or NVIDIA card with 8 GB or more. Without a suitable card, Cloud Restore does the work on our GPUs.
+
+### Is there a free trial, and what does it cost?
+
+The free trial restores 60-second clips with a watermark, so you can see your own footage before paying. Generative needs a licence. Phoenix Upscaler is $129 once, with no subscription, no per-clip charge, no export limit, and updates included.
+
+### Does Phoenix Upscaler upload my video?
+
+No. Restoration happens on your own graphics card. Phoenix contacts the internet only to check for and download updates and to validate your licence.
+
+Related: [How to restore old video](https://getphoenixlabs.com/restore-old-video) · [Restoring VHS tapes at home](https://getphoenixlabs.com/vhs-restoration-software) · [Making old phone video look better](https://getphoenixlabs.com/old-phone-video) · [Upscaling 240p and 360p video](https://getphoenixlabs.com/upscale-low-resolution-video) · [AI upscaling on an AMD Radeon](https://getphoenixlabs.com/ai-video-upscaling-amd-gpu) · [Topaz Video AI alternative](https://getphoenixlabs.com/topaz-video-ai-alternative)
 
 ## Try it on something that matters to you
 
 The trial runs on 60-second clips, so pick the video you most want back and see what happens to it.
 
-[Download Phoenix](https://phoenixlabs.space/#download)
+[Download Phoenix](https://getphoenixlabs.com/#download)
 
 ---
 title: "Phoenix Editor guide: setup and your first edit"
 description: "How to set up Phoenix Editor and make your first edit: install it, drop in a VOD, review the cuts it found, and export a long edit plus captioned Shorts."
-url: https://phoenixlabs.space/editor-guide
+url: https://getphoenixlabs.com/editor-guide
 ---
 
 # Setup and your first edit
 
 Start to finish, from installing Phoenix Editor to exporting a finished long-form cut and a set of captioned Shorts. About ten minutes of your attention, plus however long your recording takes to process.
 
-[Get the installer](https://phoenixlabs.space/editor#download)
+[Get the installer](https://getphoenixlabs.com/editor#download)
 
 ## 1. Install it
 
-Download the installer from the [download section](https://phoenixlabs.space/editor#download) and run it. Phoenix Editor installs for your user account, so it does not ask for an administrator password.
+Download the installer from the [download section](https://getphoenixlabs.com/editor#download) and run it. Phoenix Editor installs for your user account, so it does not ask for an administrator password.
 
 Windows will probably show a blue “Windows protected your PC” box the first time. That appears for any installer without a paid code signing certificate, not because anything is wrong with the file. Click **More info**, then **Run anyway**.
 
@@ -1888,12 +2039,12 @@ Phoenix keeps working files next to your exports so a re-render does not have to
 
 ## Ready to try it on a real VOD?
 
-[Download Phoenix Editor](https://phoenixlabs.space/editor#download)
+[Download Phoenix Editor](https://getphoenixlabs.com/editor#download)
 
 ---
 title: "About Phoenix Labs: why Phoenix exists"
 description: "Phoenix Labs was started by a computer science graduate from a family that never had money to spare, after a paid video restoration barely changed a thing."
-url: https://phoenixlabs.space/about
+url: https://getphoenixlabs.com/about
 ---
 
 About Phoenix Labs
@@ -1926,9 +2077,9 @@ A lot of what people bring to Phoenix is the only recording of a moment that mat
 
 ## How that shaped Phoenix
 
-- **Pay once.** [Phoenix Upscaler](https://phoenixlabs.space/upscaler) is $129, one time, with every future update. No subscription and no credits.
+- **Pay once.** [Phoenix Upscaler](https://getphoenixlabs.com/upscaler) is $129, one time, with every future update. No subscription and no credits.
 - **Use the computer you already have.** It runs on NVIDIA and AMD graphics cards, on Windows and Linux. Getting AMD right took a lot of work, because not everyone owns the card the tutorials assume.
-- **No suitable computer? Pay per clip.** [Cloud Restore](https://phoenixlabs.space/studio) runs the same restoration on our GPUs. You see the price in dollars before you pay, and a job that fails is refunded.
+- **No suitable computer? Pay per clip.** [Cloud Restore](https://getphoenixlabs.com/studio) runs the same restoration on our GPUs. You see the price in dollars before you pay, and a job that fails is refunded.
 - **Your footage is yours.** The desktop app never uploads anything. Cloud uploads are deleted automatically and never used to train a model.
 
 ## Why there's no name here
@@ -1939,12 +2090,12 @@ The founder, Phoenix Labs
 
 ## Phoenix Labs today
 
-- [Phoenix Upscaler](https://phoenixlabs.space/upscaler): restore and upscale old video on your own PC, $129 once.
-- [Phoenix Cloud Restore](https://phoenixlabs.space/studio): the same restoration on our GPUs, from $2.99 a clip.
-- [Phoenix Motion](https://phoenixlabs.space/motion): turn a still image into a five-second video with sound, from $0.59 a clip.
-- [Phoenix Editor](https://phoenixlabs.space/editor): cut long streams and recordings into edits and captioned Shorts, $99 with a year of updates.
+- [Phoenix Upscaler](https://getphoenixlabs.com/upscaler): restore and upscale old video on your own PC, $129 once.
+- [Phoenix Cloud Restore](https://getphoenixlabs.com/studio): the same restoration on our GPUs, from $2.99 a clip.
+- [Phoenix Motion](https://getphoenixlabs.com/motion): turn a still image into a five-second video with sound, from $0.59 a clip.
+- [Phoenix Editor](https://getphoenixlabs.com/editor): cut long streams and recordings into edits and captioned Shorts, $99 with a year of updates.
 
-Payments are handled by Lemon Squeezy, our Merchant of Record. Support: [support@phoenixlabs.space](mailto:support@phoenixlabs.space).
+Payments are handled by Creem, our Merchant of Record. Support: [support@phoenixlabs.space](mailto:support@phoenixlabs.space).
 
 ## Questions
 
@@ -1954,11 +2105,11 @@ Phoenix Labs, a small independent software company started by a computer science
 
 ### Is Phoenix Labs the video game studio?
 
-No. The video game studio of the same name is a different company. This Phoenix Labs makes video software and lives at phoenixlabs.space.
+No. The video game studio of the same name is a different company. This Phoenix Labs makes video software and lives at getphoenixlabs.com.
 
 ### Is it safe to buy from Phoenix Labs?
 
-Checkout, tax and receipts are handled by Lemon Squeezy, our Merchant of Record, so your card details never reach us. The Upscaler and Editor both have free trials, and the Upscaler can be refunded within 14 days.
+Checkout, tax and receipts are handled by Creem, our Merchant of Record, so your card details never reach us. The Upscaler and Editor both have free trials, and the Upscaler can be refunded within 14 days.
 
 ### How do I contact Phoenix Labs?
 
@@ -1968,12 +2119,12 @@ Email [support@phoenixlabs.space](mailto:support@phoenixlabs.space). If it's abo
 
 The free download restores 60-second clips with a small watermark, so you can judge Phoenix on the video you care about before paying anything.
 
-[Download Phoenix](https://phoenixlabs.space/upscaler#download)
+[Download Phoenix](https://getphoenixlabs.com/upscaler#download)
 
 ---
 title: "Privacy Policy | Phoenix Labs"
 description: "Phoenix Labs privacy policy: what the desktop apps and cloud services collect, how uploaded files are handled, and how long anything is kept."
-url: https://phoenixlabs.space/privacy
+url: https://getphoenixlabs.com/privacy
 ---
 
 # Privacy Policy
@@ -1986,13 +2137,13 @@ The desktop app processes your video entirely on your own computer — your foot
 
 ## Desktop app
 
-Restoration runs locally; your video files are never uploaded. To activate a licence, the app sends your licence key and a device identifier to our payment provider, Lemon Squeezy, to confirm the purchase and count activations. It does not send your files, their contents, or their filenames.
+Restoration runs locally; your video files are never uploaded. To activate a licence, the app sends your licence key and a device identifier to our own licence server (api.phoenixlabs.space) to confirm the purchase and count activations. The first time a key bought through Creem is used, our server also confirms it with Creem. It does not send your files, their contents, or their filenames.
 
 ## Cloud studio
 
 - **Your email** — collected so we can attach a receipt to the job and let you return to it. We do not send marketing email.
 - **Your uploaded file** — stored only to run the restore and to let you download the result, then deleted automatically (typically within 48 hours). We do not view, share, or use it to train models.
-- **Payment details** — entered directly with Lemon Squeezy, our Merchant of Record. We never see or store your card details.
+- **Payment details** — entered directly with Creem, our Merchant of Record. We never see or store your card details.
 
 ## Phoenix Motion
 
@@ -2001,14 +2152,14 @@ Restoration runs locally; your video files are never uploaded. To activate a lic
 - **USDC payments**: your wallet address and the transaction are public on the Base blockchain. We keep them with the top-up so we can match refunds and answer support questions.
 - **Connected apps**: when you approve an app with “Connect Phoenix”, we store the app’s name and the addresses it asked to be sent back to, and one-way hashes of the tokens it holds. It never sees your wallet key or email.
 - **Agent keys**: we store a one-way hash of each key, the name you gave it, its limit, what it has spent and when it was last used, so you can see and revoke them.
-- **Your wallet key**: kept in your browser. We store only a one-way hash of it. Your top-up receipt from Lemon Squeezy includes a link carrying the key, so you can reopen your balance from your email.
-- **Your email**: given to Lemon Squeezy for the receipt when you top up, and kept with your balance so we can help if you contact us. We do not send marketing email.
+- **Your wallet key**: kept in your browser. We store only a one-way hash of it. Your top-up receipt includes a link carrying the key, so you can reopen your balance from your email.
+- **Your email**: given to Creem for the receipt when you top up, and kept with your balance so we can help if you contact us. We do not send marketing email.
 
 ## Phoenix Local AI
 
 - **Your chats**: stored only on your phone. With an on-device model they are never sent anywhere. If you add your own server or a cloud provider such as OpenRouter, your messages go from your phone straight to that service, under its own privacy policy; they do not pass through us.
 - **Models**: downloaded from Hugging Face when you pick one, so Hugging Face sees that download request.
-- **Your licence key**: sent to Lemon Squeezy with your phone's maker and model name to activate it, and checked about once a week after that. Nothing else about you or your chats is sent.
+- **Your licence key**: sent to our licence server with your phone's maker and model name to activate it, and checked about once a week after that. Nothing else about you or your chats is sent.
 - **Updates**: the version downloaded from our website asks GitHub for the latest version number about once a day, and downloads the update from GitHub if you choose to install it. Like any web request, this shows GitHub your IP address; nothing about you or your chats is sent. You can turn the check off in Settings. Store versions are updated by the store instead.
 - **Reporting a reply**: if you report an AI reply as offensive or harmful, the app sends us that one reply, the reason you picked and any note you wrote, so we can review it and choose safer models. Nothing else from your chats is sent. We keep a one-way hash of your IP address with the report, only to stop one connection flooding us with reports.
 - **Google Play version**: if you unlock the app with a Google Play purchase, Google handles the payment under its own privacy policy. The app asks the Play Store on your phone whether you own the unlock; we don't receive your payment or account details.
@@ -2016,17 +2167,21 @@ Restoration runs locally; your video files are never uploaded. To activate a lic
 
 ## Payments
 
-Purchases (the desktop licences, Phoenix Local AI, each cloud job, and Phoenix Motion top-ups) are processed by [Lemon Squeezy](https://www.lemonsqueezy.com/privacy), which acts as the Merchant of Record and handles billing, tax, and card data under its own privacy policy.
+Purchases (the desktop licences, Phoenix Local AI, each cloud job, and Phoenix Motion top-ups) are processed by [Creem](https://www.creem.io/privacy), which acts as the Merchant of Record and handles billing, tax, and card data under its own privacy policy.
 
 ## Analytics
 
 We may use privacy-preserving, cookie-free website analytics (aggregate page counts only) to understand traffic. This does not identify you or track you across other sites.
 
+## Newsletter
+
+If you subscribe in the site footer, we keep your email address, the date and your country (from your connection) so we can send the newsletter, about once a month. We don't share it with anyone. Every email has a one-click unsubscribe link, or email support@phoenixlabs.space and we'll remove you.
+
 ## Affiliate links
 
 If you arrive through a partner's link (an address ending in `?via=` and a code), your browser keeps that code in local storage for 60 days, and it is passed to checkout if you buy Phoenix Upscaler. We then tell our affiliate platform, Klibon, about that purchase only: the code, the amount before tax, an order and customer number, and your email address, which Klibon stores as a hash and uses to stop people referring themselves. Purchases that didn't come through a partner's link are never sent. Clearing your browser's site data removes the code.
 
-Partners in our main [affiliate program](https://phoenixlabs.space/affiliates) use links ending in `?aff=`. Only when you arrive through one of those (or came through one earlier) does the page load Lemon Squeezy's affiliate script. It records the visit with Lemon Squeezy so the partner is credited, sets a cookie called `ls_aff_ref`, and uses a browser fingerprint to recognise the same visit; [Lemon Squeezy's privacy policy](https://www.lemonsqueezy.com/privacy) covers that data. Visitors who didn't come through such a link never load it.
+Partners in our [affiliate program](https://getphoenixlabs.com/affiliates) use links with their own code. When you arrive through one, the page keeps that code in your browser for 60 days and sends it with a purchase so the partner is credited. No third-party script is loaded and no cookie is set.
 
 Some pages have a walkthrough video hosted on YouTube. The page shows our own picture of it and contacts YouTube only when you press play; from then on, [Google's privacy policy](https://policies.google.com/privacy) covers that video.
 
@@ -2038,17 +2193,17 @@ You can ask us to delete any cloud job data we still hold, or ask what we hold a
 
 Questions about this policy: [support@phoenixlabs.space](mailto:support@phoenixlabs.space).
 
-[← Back to Phoenix Labs](https://phoenixlabs.space/)
+[← Back to Phoenix Labs](https://getphoenixlabs.com/)
 
 ---
 title: "Terms of Service | Phoenix Labs"
 description: "Terms of service for Phoenix Labs' desktop apps and cloud services, including Phoenix Upscaler, Cloud Restore and Phoenix Motion."
-url: https://phoenixlabs.space/terms
+url: https://getphoenixlabs.com/terms
 ---
 
 # Terms of Service
 
-Last updated 8 November 2026. By buying or using Phoenix Upscaler, Phoenix Cloud Studio or Phoenix Motion (“the products”), you agree to these terms with Phoenix Labs (“we”, “us”).
+Last updated 27 November 2026. By buying or using Phoenix Upscaler, Phoenix Cloud Studio or Phoenix Motion (“the products”), you agree to these terms with Phoenix Labs (“we”, “us”).
 
 ## Desktop licence
 
@@ -2070,7 +2225,7 @@ Your balance is tied to a private wallet key rather than an account. Anyone with
 
 ### Paying with USDC
 
-You can add to your balance with USDC on the Base network, from the Phoenix Motion app or through the API. These payments are made directly to Phoenix Labs, not through Lemon Squeezy, and are credited at 1 USDC to US$1 once we have confirmed the transfer on the network. Blockchain transfers can’t be reversed, so check the amount before you approve one. Unused balance you added in USDC can be refunded in USDC to the address it came from. Balance added by card is only ever refunded to that card: we don’t exchange, sell or pay out cryptocurrency, and a balance can’t be used to turn one into the other. You are responsible for your own wallet and its keys.
+You can add to your balance with USDC on the Base network, from the Phoenix Motion app or through the API. These payments are made directly to Phoenix Labs, not through our Merchant of Record, and are credited at 1 USDC to US$1 once we have confirmed the transfer on the network. Blockchain transfers can’t be reversed, so check the amount before you approve one. Unused balance you added in USDC can be refunded in USDC to the address it came from. Balance added by card is only ever refunded to that card: we don’t exchange, sell or pay out cryptocurrency, and a balance can’t be used to turn one into the other. You are responsible for your own wallet and its keys.
 
 ### Agent keys and the API
 
@@ -2103,11 +2258,11 @@ Lightricks' [acceptable use policy](https://static.lightricks.com/legal/ltx-acce
 
 ## Payments and tax
 
-All purchases are sold and fulfilled by Lemon Squeezy, our Merchant of Record. Lemon Squeezy handles the transaction, invoicing, and any applicable taxes, and its terms also apply to the sale.
+Card purchases are sold and fulfilled by Creem (creem.io), our Merchant of Record. Creem handles the transaction, invoicing, and any applicable taxes, and its terms also apply to the sale. Purchases made before 25 November 2026 were sold by Lemon Squeezy, our previous Merchant of Record.
 
 ## Acceptable use
 
-Don’t use the products to break the law, infringe others’ rights, or attempt to disrupt, reverse-engineer for redistribution, or resell the service. You may not use any Phoenix Labs product to make sexual, nude or sexually suggestive content, anything involving a minor in a sexual way, or deepfakes of real people without their consent. The full rules are in our [Acceptable Use Policy](https://phoenixlabs.space/acceptable-use). We may suspend access that violates these terms.
+Don’t use the products to break the law, infringe others’ rights, or attempt to disrupt, reverse-engineer for redistribution, or resell the service. You may not use any Phoenix Labs product to make sexual, nude or sexually suggestive content, anything involving a minor in a sexual way, or deepfakes of real people without their consent. The full rules are in our [Acceptable Use Policy](https://getphoenixlabs.com/acceptable-use). We may suspend access that violates these terms.
 
 ## No warranty
 
@@ -2125,12 +2280,12 @@ We may update these terms; material changes will be posted here with a new date.
 
 [support@phoenixlabs.space](mailto:support@phoenixlabs.space)
 
-[← Back to Phoenix Labs](https://phoenixlabs.space/)
+[← Back to Phoenix Labs](https://getphoenixlabs.com/)
 
 ---
 title: "Affiliate Program | Phoenix Labs"
-description: "Earn 35% of every Phoenix Upscaler sale you send us, $45 on a $129 licence. Instant approval, 60-day tracking, paid out by Lemon Squeezy."
-url: https://phoenixlabs.space/affiliates
+description: "Earn 35% of every Phoenix Upscaler sale you send us, $45 on a $129 licence. Quick approval, 60-day tracking, paid out through Creem."
+url: https://getphoenixlabs.com/affiliates
 ---
 
 Affiliates
@@ -2139,9 +2294,9 @@ Affiliates
 
 Phoenix Upscaler restores old video on the buyer's own PC for $129, once. There's no subscription to talk anyone into, and it's an easy thing to show: a before and after sells it in ten seconds. You get $45 for every licence sold through your link.
 
-Last updated 9 November 2026.
+Last updated 27 November 2026.
 
-[Join the program](https://phoenixlabss.lemonsqueezy.com/affiliates)
+[Join the program](https://affiliates.creem.io/join/phoenixlabs)
 
 ## What you earn
 
@@ -2149,16 +2304,16 @@ Last updated 9 November 2026.
 | --- | --- | --- |
 | Phoenix Upscaler | $129 once | 35%, about $45 |
 | Phoenix Upscaler Business | $299 once | 30%, about $90 |
-| Phoenix Editor | $99 first year, then $49 a year | 25% of the first payment |
+| Phoenix Editor | $99 once | 25% of the first payment |
 
 Commission is worked out on the price before sales tax.
 
 ## How it works
 
-- **Sign up on Lemon Squeezy.** They're our payment provider and run the program. Approval is instant and you get your own link straight away.
-- **Share the link.** It adds `?aff=` and your code to a phoenixlabs.space address. You can put that on the end of any page here, so you can link to the guide that fits your video, not just the home page.
+- **Join on Creem.** They're our payment provider and run the program. Apply with the button above; we approve real channels and sites quickly, and you get your own link once you're in.
+- **Share the link.** It sends people to the Phoenix Upscaler page and remembers that they came from you.
 - **Get credit for 60 days.** If someone clicks your link and buys within 60 days, the sale is yours. If they clicked someone else's link after yours, it goes to the last one.
-- **Get paid by Lemon Squeezy.** Your balance and every sale are in your affiliate dashboard, and Lemon Squeezy pays you directly once you pass $10.
+- **Get paid through Creem.** Your balance and every sale are in your affiliate dashboard, and Creem pays you directly.
 
 ## Who it fits
 
@@ -2180,7 +2335,7 @@ The biggest group of buyers isn't tape collectors. It's people with blurry phone
 
 Please don't promise more than it does. It makes old video much clearer, but it won't turn a 240p clip into true 4K, and buyers who were promised that ask for refunds.
 
-For footage, use any before and after on [the Upscaler page](https://phoenixlabs.space/upscaler), or email us for vertical before-and-after clips made for Shorts, Reels and TikTok.
+For footage, use any before and after on [the Upscaler page](https://getphoenixlabs.com/upscaler), or email us for vertical before-and-after clips made for Shorts, Reels and TikTok.
 
 ## Rules
 
@@ -2207,7 +2362,7 @@ No. Self-referrals are removed. If you want a licence for yourself, just buy it 
 
 ### Do purchases made inside the app count?
 
-Only purchases on phoenixlabs.space are tracked. Send people to the website, not straight to the download.
+Only purchases on getphoenixlabs.com are tracked. Send people to the website, not straight to the download.
 
 ### Is Cloud Restore or Phoenix Motion included?
 
@@ -2215,27 +2370,27 @@ Not yet. Those are paid per job, and the program covers the desktop licences abo
 
 ## Start sharing
 
-Sign up takes a minute. Questions, or want clips for a video? [support@phoenixlabs.space](mailto:support@phoenixlabs.space)
+Applying takes a minute. Questions, or want clips for a video? [support@phoenixlabs.space](mailto:support@phoenixlabs.space)
 
-[Join the program](https://phoenixlabss.lemonsqueezy.com/affiliates)
+[Join the program](https://affiliates.creem.io/join/phoenixlabs)
 
 ---
 title: "Refund Policy | Phoenix Labs"
 description: "Phoenix Labs refund policy: a 14-day refund on the desktop app, and automatic refunds for cloud jobs that fail."
-url: https://phoenixlabs.space/refund
+url: https://getphoenixlabs.com/refund
 ---
 
 # Refund Policy
 
-Last updated 21 November 2026.
+Last updated 27 November 2026.
 
 ## Phoenix Upscaler ($129, Business $299)
 
 If Phoenix Upscaler doesn’t work for you, email us within **14 days** of purchase for a full refund. This covers the personal and the Business licence. There’s a free trial on short clips so you can confirm it runs on your machine before buying, but we’ll still honour the 14-day window if something goes wrong.
 
-## Phoenix Editor ($99, then optional $49 a year)
+## Phoenix Editor ($99)
 
-If Phoenix Editor doesn’t work for you, email us within **14 days** of purchase for a full refund. The same 14 days apply to each yearly renewal. You can turn renewal off at any time and keep using the version you have.
+If Phoenix Editor doesn’t work for you, email us within **14 days** of purchase for a full refund.
 
 ## Phoenix Motion desktop ($49 for two years)
 
@@ -2260,14 +2415,14 @@ If Phoenix Local AI doesn’t work for you, email us within **14 days** of purch
 
 ## How to request a refund
 
-Email [support@phoenixlabs.space](mailto:support@phoenixlabs.space) with your purchase receipt or the email you used. Purchases are processed by Lemon Squeezy (our Merchant of Record), and refunds are issued through it to your original payment method.
+Email [support@phoenixlabs.space](mailto:support@phoenixlabs.space) with your purchase receipt or the email you used. Purchases are processed by Creem, our Merchant of Record, and refunds are issued through it to your original payment method. For purchases made before 25 November 2026 through Lemon Squeezy, email us and we will sort out the refund.
 
-[← Back to Phoenix Labs](https://phoenixlabs.space/)
+[← Back to Phoenix Labs](https://getphoenixlabs.com/)
 
 ---
 title: "How to animate an old photo | Phoenix Motion"
 description: "Bring an old photo to life without losing the person in it: start from a good scan, ask for one small movement, keep the camera still, and make a few takes."
-url: https://phoenixlabs.space/animate-old-photos
+url: https://getphoenixlabs.com/animate-old-photos
 ---
 
 Old photos
@@ -2321,7 +2476,7 @@ A little ambient sound, like wind, birdsong or a room's quiet, makes a clip feel
 
 ## Doing it with Phoenix
 
-[Phoenix Motion](https://phoenixlabs.space/motion) runs in your browser: drop in the photo, describe the movement, and a five-second clip with sound comes back in about a minute, from $0.59 at 480p or $0.99 at 720p. If you have a graphics card with 8 GB of memory, NVIDIA or AMD, [Phoenix Motion desktop](https://phoenixlabs.space/motion-desktop) makes clips on your own PC with no price per clip, and its free trial has no time limit. If the photo came off an old video, [Phoenix Upscaler](https://phoenixlabs.space/upscaler) can restore the footage itself.
+[Phoenix Motion](https://getphoenixlabs.com/motion) runs in your browser: drop in the photo, describe the movement, and a five-second clip with sound comes back in about a minute, from $0.59 at 480p or $0.99 at 720p. If you have a graphics card with 8 GB of memory, NVIDIA or AMD, [Phoenix Motion desktop](https://getphoenixlabs.com/motion-desktop) makes clips on your own PC with no price per clip, and its free trial has no time limit. If the photo came off an old video, [Phoenix Upscaler](https://getphoenixlabs.com/upscaler) can restore the footage itself.
 
 ## Questions
 
@@ -2345,18 +2500,18 @@ If you have a graphics card with 8 GB of memory, the Phoenix Motion desktop app 
 
 Clips you make with Phoenix Motion are yours to use, commercially too, with no watermark on paid clips. You still need the right to use the original photo, which matters for pictures taken by a professional studio.
 
-Related: [Phoenix Motion](https://phoenixlabs.space/motion) · [Motion desktop](https://phoenixlabs.space/motion-desktop) · [Wan 2.2 on an 8 GB GPU](https://phoenixlabs.space/wan-2-2-8gb-gpu) · [How to restore old video](https://phoenixlabs.space/restore-old-video) · [Making old phone video look better](https://phoenixlabs.space/old-phone-video)
+Related: [Phoenix Motion](https://getphoenixlabs.com/motion) · [Motion desktop](https://getphoenixlabs.com/motion-desktop) · [Wan 2.2 on an 8 GB GPU](https://getphoenixlabs.com/wan-2-2-8gb-gpu) · [How to restore old video](https://getphoenixlabs.com/restore-old-video) · [Making old phone video look better](https://getphoenixlabs.com/old-phone-video)
 
 ## Try it on one of your photos
 
 Drop in a scan, describe one small movement, and see the first take in about a minute.
 
-[Make a clip](https://phoenixlabs.space/motion-app)
+[Make a clip](https://getphoenixlabs.com/motion-app)
 
 ---
 title: "Wan 2.2 image-to-video on an 8 GB GPU, AMD too | Phoenix Labs"
 description: "How we fit Wan 2.2's 14B image-to-video model into 4.2 GB of VRAM on 8 GB cards, Radeons on native Windows ROCm included: int4 weights streamed per block."
-url: https://phoenixlabs.space/wan-2-2-8gb-gpu
+url: https://getphoenixlabs.com/wan-2-2-8gb-gpu
 ---
 
 Engineering notes
@@ -2367,7 +2522,7 @@ Wan 2.2's 14B image-to-video model normally wants a 24 GB card. We run it in 4.2
 
 Updated 1 October 2026
 
-These are the notes behind [Phoenix Motion desktop](https://phoenixlabs.space/motion-desktop), our image-to-video app. It's a paid product, but nothing below depends on it, and we'd rather the numbers were out there. Everything was measured on one machine: a Radeon RX 7800 XT (16 GB, gfx1101) capped at 8 GB with `torch.cuda.set_per_process_memory_fraction`, a Ryzen 9 5900X and 32 GB of RAM, on AMD's ROCm 7.2.1 Windows wheels (torch 2.9.1) with diffusers 0.40.0.
+These are the notes behind [Phoenix Motion desktop](https://getphoenixlabs.com/motion-desktop), our image-to-video app. It's a paid product, but nothing below depends on it, and we'd rather the numbers were out there. Everything was measured on one machine: a Radeon RX 7800 XT (16 GB, gfx1101) capped at 8 GB with `torch.cuda.set_per_process_memory_fraction`, a Ryzen 9 5900X and 32 GB of RAM, on AMD's ROCm 7.2.1 Windows wheels (torch 2.9.1) with diffusers 0.40.0.
 
 ## The model
 
@@ -2425,18 +2580,18 @@ Wan's 480p output looks soft on a modern screen, so every clip can get an HD pas
 
 Wan 2.2 is an open model made by Alibaba’s Wan team. Phoenix Labs is independent and not affiliated with or endorsed by them; Phoenix Motion desktop is our own app that runs open models like it on your card.
 
-Related: [Motion desktop](https://phoenixlabs.space/motion-desktop) · [Animating an old photo](https://phoenixlabs.space/animate-old-photos) · [Phoenix Motion](https://phoenixlabs.space/motion) · [AI upscaling on an AMD Radeon](https://phoenixlabs.space/ai-video-upscaling-amd-gpu) · [Upscaling 240p and 360p video](https://phoenixlabs.space/upscale-low-resolution-video) · [How to restore old video](https://phoenixlabs.space/restore-old-video)
+Related: [Motion desktop](https://getphoenixlabs.com/motion-desktop) · [Animating an old photo](https://getphoenixlabs.com/animate-old-photos) · [Phoenix Motion](https://getphoenixlabs.com/motion) · [AI upscaling on an AMD Radeon](https://getphoenixlabs.com/ai-video-upscaling-amd-gpu) · [Upscaling 240p and 360p video](https://getphoenixlabs.com/upscale-low-resolution-video) · [How to restore old video](https://getphoenixlabs.com/restore-old-video)
 
 ## Try it on your own card
 
 Phoenix Motion desktop sets all of this up on first run, NVIDIA or AMD. The free trial has no time limit.
 
-[See Motion desktop](https://phoenixlabs.space/motion-desktop)
+[See Motion desktop](https://getphoenixlabs.com/motion-desktop)
 
 ---
 title: "Upscale 240p and 360p video without blocks | Phoenix Upscaler"
 description: "Upscaling a 240p or 360p clip often makes it look worse: the compression blocks get bigger. Here's why, and how to clean them up before you upscale."
-url: https://phoenixlabs.space/upscale-low-resolution-video
+url: https://getphoenixlabs.com/upscale-low-resolution-video
 ---
 
 Low-resolution video
@@ -2451,11 +2606,11 @@ Updated 8 November 2026
 
 We took a clean frame, saved it as a 320×240 clip compressed about as hard as an old upload, then blew it up to 1280×960 twice with the same resize and the same sharpening. Once straight, and once after an ffmpeg deblock pass. Drag the handle.
 
-![The 240p frame deblocked before upscaling: a soft but smooth face](https://phoenixlabs.space/assets/guides/lowres-clean.webp)
+![The 240p frame deblocked before upscaling: a soft but smooth face](https://getphoenixlabs.com/assets/guides/lowres-clean.webp)
 
-![The same 240p frame upscaled straight: the face is a grid of square tiles](https://phoenixlabs.space/assets/guides/lowres-naive.webp)
+![The same 240p frame upscaled straight: the face is a grid of square tiles](https://getphoenixlabs.com/assets/guides/lowres-naive.webp)
 
-Left: upscaled straight. Right: deblocked first. No AI in either one. This is only the clean-up step, so you can see what it does on its own. The [original 320×240 frame](https://phoenixlabs.space/assets/guides/lowres-source.jpg) is here too.
+Left: upscaled straight. Right: deblocked first. No AI in either one. This is only the clean-up step, so you can see what it does on its own. The [original 320×240 frame](https://getphoenixlabs.com/assets/guides/lowres-source.jpg) is here too.
 
 ## Why the blocks get bigger
 
@@ -2471,7 +2626,7 @@ Every re-upload and every trip through a messaging app compresses a clip again, 
 
 Old video comes in two kinds, and they need opposite treatment.
 
-- **Tape and DVD (480i or 576i).** VHS, Hi8 and MiniDV captures and DVDs are usually interlaced: anything that moves gets a striped, combed edge. They need deinterlacing and a light denoise. More on that in the [VHS guide](https://phoenixlabs.space/vhs-restoration-software).
+- **Tape and DVD (480i or 576i).** VHS, Hi8 and MiniDV captures and DVDs are usually interlaced: anything that moves gets a striped, combed edge. They need deinterlacing and a light denoise. More on that in the [VHS guide](https://getphoenixlabs.com/vhs-restoration-software).
 - **Internet and early phone video (288p or less, sometimes 360p).** These are usually progressive, so there's nothing to deinterlace, but they're crushed by compression. They need deblocking.
 
 The rule that matters: if it's 288 pixels tall or less, assume it's full of blocks, even if it looks fine at its own size. Deinterlacing one of these just throws away vertical detail you can't spare.
@@ -2522,7 +2677,7 @@ Cleaned up and upscaled, a 240p clip looks like a soft but clean video: real fac
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://phoenixlabs.space/upscaler) does this for you. It reads each clip, deinterlaces only when the clip is interlaced, and its restoration models are trained to repair compression damage rather than sharpen it. On clips 288 pixels tall or less, the Generative mode runs the same deblock pass shown above before the detail model sees the picture. It runs on your own Windows or Linux PC, NVIDIA or AMD, for $129 once. The free download restores 60-second clips with a small watermark, so try one of yours first.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) does this for you. It reads each clip, deinterlaces only when the clip is interlaced, and its restoration models are trained to repair compression damage rather than sharpen it. On clips 288 pixels tall or less, the Generative mode runs the same deblock pass shown above before the detail model sees the picture. It runs on your own Windows or Linux PC, NVIDIA or AMD, for $129 once. The free download restores 60-second clips with a small watermark, so try one of yours first.
 
 ## Questions
 
@@ -2546,18 +2701,18 @@ No. Deinterlacing fixes the striped, combed edges on moving things in tape and D
 
 Yes. The free command-line tool ffmpeg has the deblocking filters described on this page, and the commands are above. Phoenix Upscaler's free download also restores 60-second clips, with a small watermark, so you can compare.
 
-Related: [Deinterlacing video](https://phoenixlabs.space/deinterlace-video) · [Upscaling a DVD to HD](https://phoenixlabs.space/upscale-dvd-to-hd) · [Making old phone video look better](https://phoenixlabs.space/old-phone-video) · [Restoring VHS tapes at home](https://phoenixlabs.space/vhs-restoration-software) · [How to restore old video](https://phoenixlabs.space/restore-old-video) · [AI upscaling on an AMD Radeon](https://phoenixlabs.space/ai-video-upscaling-amd-gpu) · [Topaz Video AI alternative](https://phoenixlabs.space/topaz-video-ai-alternative) · [Phoenix Upscaler guide](https://phoenixlabs.space/upscaler-guide)
+Related: [Deinterlacing video](https://getphoenixlabs.com/deinterlace-video) · [Upscaling a DVD to HD](https://getphoenixlabs.com/upscale-dvd-to-hd) · [Making old phone video look better](https://getphoenixlabs.com/old-phone-video) · [Restoring VHS tapes at home](https://getphoenixlabs.com/vhs-restoration-software) · [How to restore old video](https://getphoenixlabs.com/restore-old-video) · [AI upscaling on an AMD Radeon](https://getphoenixlabs.com/ai-video-upscaling-amd-gpu) · [Topaz Video AI alternative](https://getphoenixlabs.com/topaz-video-ai-alternative) · [Phoenix Upscaler guide](https://getphoenixlabs.com/upscaler-guide)
 
 ## Try it on your own clip
 
 The free download restores 60-second clips with a small watermark. Pick the blockiest one you have and judge the result yourself.
 
-[Download Phoenix](https://phoenixlabs.space/upscaler#download)
+[Download Phoenix](https://getphoenixlabs.com/upscaler#download)
 
 ---
 title: "AI video upscaling on an AMD Radeon GPU | Phoenix Upscaler"
 description: "Most AI video upscalers assume an NVIDIA card. What works on a Radeon, which cards run diffusion upscaling, how fast it is, and what we had to fix."
-url: https://phoenixlabs.space/ai-video-upscaling-amd-gpu
+url: https://getphoenixlabs.com/ai-video-upscaling-amd-gpu
 ---
 
 AMD and Radeon
@@ -2580,7 +2735,7 @@ Updated 8 November 2026
 | Windows, any modern Radeon (4 GB or more) | Enhanced: neural video restoration through DirectML. No setup. |
 | Windows, RX 7800 XT, RX 7900 or RX 9000 series, Radeon PRO W7000, Ryzen AI Max | Generative too: diffusion detail, after a one-time setup that installs WSL2 and AMD's ROCm for WSL. 32 GB of system memory recommended. |
 | Linux, RX 6000 series or newer, 8 GB or more | Generative, with ROCm set up by the app. Nothing needs root. |
-| No usable graphics card | Phoenix says so and points you to [Cloud Restore](https://phoenixlabs.space/studio) instead of making a restore that isn't worth keeping. |
+| No usable graphics card | Phoenix says so and points you to [Cloud Restore](https://getphoenixlabs.com/studio) instead of making a restore that isn't worth keeping. |
 
 The Windows Generative list is the set of cards AMD supports for ROCm under WSL. It will grow as AMD adds cards.
 
@@ -2607,7 +2762,7 @@ Diffusion upscalers on their own tend to warp on fast motion: an edge drifts a f
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://phoenixlabs.space/upscaler) is a desktop app for restoring old video (tapes, DVDs, film scans, early phone clips) on Windows and Linux, NVIDIA or AMD, for $129 once with every update included. It picks the best engine your card supports. The [setup guide](https://phoenixlabs.space/upscaler-guide) explains exactly what the Generative install adds. The free download restores 60-second clips with a small watermark, so you can see what your Radeon does with your footage before paying. Generative mode comes with the licence.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) is a desktop app for restoring old video (tapes, DVDs, film scans, early phone clips) on Windows and Linux, NVIDIA or AMD, for $129 once with every update included. It picks the best engine your card supports. The [setup guide](https://getphoenixlabs.com/upscaler-guide) explains exactly what the Generative install adds. The free download restores 60-second clips with a small watermark, so you can see what your Radeon does with your footage before paying. Generative mode comes with the licence.
 
 ## Questions
 
@@ -2631,18 +2786,18 @@ On an RX 7800 XT, Phoenix's Generative mode takes about a minute of processing f
 
 Yes. Video2X uses Vulkan builds of Real-ESRGAN and similar models, which run on Radeon cards. It's free for any length if you're comfortable setting it up. Phoenix's free download restores 60-second clips with a small watermark.
 
-Related: [AI video upscaling on Linux](https://phoenixlabs.space/linux-video-upscaler) · [Upscaling 240p and 360p video](https://phoenixlabs.space/upscale-low-resolution-video) · [Wan 2.2 on an 8 GB GPU](https://phoenixlabs.space/wan-2-2-8gb-gpu) · [Phoenix Upscaler guide](https://phoenixlabs.space/upscaler-guide) · [How to restore old video](https://phoenixlabs.space/restore-old-video) · [Restoring VHS tapes at home](https://phoenixlabs.space/vhs-restoration-software) · [Making old phone video look better](https://phoenixlabs.space/old-phone-video)
+Related: [AI video upscaling on Linux](https://getphoenixlabs.com/linux-video-upscaler) · [Upscaling 240p and 360p video](https://getphoenixlabs.com/upscale-low-resolution-video) · [Wan 2.2 on an 8 GB GPU](https://getphoenixlabs.com/wan-2-2-8gb-gpu) · [Phoenix Upscaler guide](https://getphoenixlabs.com/upscaler-guide) · [How to restore old video](https://getphoenixlabs.com/restore-old-video) · [Restoring VHS tapes at home](https://getphoenixlabs.com/vhs-restoration-software) · [Making old phone video look better](https://getphoenixlabs.com/old-phone-video)
 
 ## See what your Radeon can do
 
 The free download restores 60-second clips with a small watermark. Generative mode comes with the licence.
 
-[Download Phoenix](https://phoenixlabs.space/upscaler#download)
+[Download Phoenix](https://getphoenixlabs.com/upscaler#download)
 
 ---
 title: "How to deinterlace video (and fix the lines) | Phoenix Upscaler"
 description: "Horizontal lines on anything that moves in old tape or DVD footage are interlacing. How to tell, which deinterlacer to use, and the free ffmpeg commands."
-url: https://phoenixlabs.space/deinterlace-video
+url: https://getphoenixlabs.com/deinterlace-video
 ---
 
 Deinterlacing
@@ -2749,7 +2904,7 @@ ffmpeg -i film_dvd.mkv -vf "fieldmatch,bwdif=deint=interlaced,decimate" \
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://phoenixlabs.space/upscaler) handles this step for you. It checks each clip, deinterlaces only when the clip is interlaced, and keeps the original frame rate. In Generative mode it also measures the combing with idet, so a capture that's wrongly labelled progressive still gets fixed and a real progressive file is left alone. Then it denoises and restores detail, in that order. It doesn't undo 3:2 pulldown, so run the inverse telecine command above on a film-sourced NTSC disc first. Phoenix runs on your own Windows or Linux PC, NVIDIA or AMD, for $129 once, and the free download restores 60-second clips with a small watermark.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) handles this step for you. It checks each clip, deinterlaces only when the clip is interlaced, and keeps the original frame rate. In Generative mode it also measures the combing with idet, so a capture that's wrongly labelled progressive still gets fixed and a real progressive file is left alone. Then it denoises and restores detail, in that order. It doesn't undo 3:2 pulldown, so run the inverse telecine command above on a film-sourced NTSC disc first. Phoenix runs on your own Windows or Linux PC, NVIDIA or AMD, for $129 once, and the free download restores 60-second clips with a small watermark.
 
 ## Questions
 
@@ -2773,18 +2928,18 @@ Yes, if the video wasn't interlaced. Running a deinterlacer on progressive video
 
 Yes. It deinterlaces only clips that are interlaced and keeps the original frame rate. Phoenix doesn't undo 3:2 pulldown, so run inverse telecine on a film-sourced NTSC DVD first.
 
-Related: [Restoring VHS tapes at home](https://phoenixlabs.space/vhs-restoration-software) · [Upscaling a DVD to HD](https://phoenixlabs.space/upscale-dvd-to-hd) · [How to restore old video](https://phoenixlabs.space/restore-old-video) · [Upscaling 240p and 360p video](https://phoenixlabs.space/upscale-low-resolution-video) · [AI video upscaling on Linux](https://phoenixlabs.space/linux-video-upscaler) · [Phoenix Upscaler guide](https://phoenixlabs.space/upscaler-guide)
+Related: [Restoring VHS tapes at home](https://getphoenixlabs.com/vhs-restoration-software) · [Upscaling a DVD to HD](https://getphoenixlabs.com/upscale-dvd-to-hd) · [How to restore old video](https://getphoenixlabs.com/restore-old-video) · [Upscaling 240p and 360p video](https://getphoenixlabs.com/upscale-low-resolution-video) · [AI video upscaling on Linux](https://getphoenixlabs.com/linux-video-upscaler) · [Phoenix Upscaler guide](https://getphoenixlabs.com/upscaler-guide)
 
 ## Try it on your own tape
 
 The free download restores 60-second clips with a small watermark. Pick a stretch with plenty of movement and judge the result yourself.
 
-[Download Phoenix](https://phoenixlabs.space/upscaler#download)
+[Download Phoenix](https://getphoenixlabs.com/upscaler#download)
 
 ---
 title: "How to upscale a DVD to HD (1080p) | Phoenix Upscaler"
 description: "Home DVDs look soft and blocky on a big TV. How to copy the video off the disc, fix its shape and interlacing, and upscale it to 1080p without new damage."
-url: https://phoenixlabs.space/upscale-dvd-to-hd
+url: https://getphoenixlabs.com/upscale-dvd-to-hd
 ---
 
 DVD
@@ -2819,7 +2974,7 @@ Resizing to square pixels before upscaling settles it for every tool that comes 
 
 Pause on something moving. Fine horizontal stripes on its edges mean the disc is interlaced. Home video needs a deinterlacer, and it has to run before anything else touches the picture.
 
-Discs of films and TV series from NTSC countries are different. They usually carry 24-frame film spread over 30-frame video in a 3:2 pattern, which needs inverse telecine, not deinterlacing. The [deinterlacing guide](https://phoenixlabs.space/deinterlace-video) explains both and has the commands.
+Discs of films and TV series from NTSC countries are different. They usually carry 24-frame film spread over 30-frame video in a 3:2 pattern, which needs inverse telecine, not deinterlacing. The [deinterlacing guide](https://getphoenixlabs.com/deinterlace-video) explains both and has the commands.
 
 ## 4. Upscale once, to 1080p
 
@@ -2865,7 +3020,7 @@ Done this way, a home DVD at 1080p looks like a clean, steady, slightly soft HD 
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://phoenixlabs.space/upscaler) takes the cleaned file from the steps above and does the rest. It checks for interlacing and only deinterlaces when it's there, and its restoration models are trained to repair compression damage rather than sharpen it. Generative mode rebuilds texture in faces and fabric, then finishes at up to 1080p. It runs on your own Windows or Linux PC, NVIDIA or AMD, for $129 once. It also reads the pixel shape the DVD declares and restores the picture at its proper 4:3 or 16:9 shape, so you can skip step 2. The free download restores 60-second clips with a small watermark, so try a chapter of yours before you buy.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) takes the cleaned file from the steps above and does the rest. It checks for interlacing and only deinterlaces when it's there, and its restoration models are trained to repair compression damage rather than sharpen it. Generative mode rebuilds texture in faces and fabric, then finishes at up to 1080p. It runs on your own Windows or Linux PC, NVIDIA or AMD, for $129 once. It also reads the pixel shape the DVD declares and restores the picture at its proper 4:3 or 16:9 shape, so you can skip step 2. The free download restores 60-second clips with a small watermark, so try a chapter of yours before you buy.
 
 ## Questions
 
@@ -2889,18 +3044,18 @@ Yes, an upscaling player or a modern TV resizes the picture as it plays. It's a 
 
 That depends on where you live, because most commercial movie discs are copy-protected and many countries forbid getting around it. Home DVDs, like camcorder discs and tape transfers you paid for, have no protection, and they're what this guide is for.
 
-Related: [Deinterlacing video](https://phoenixlabs.space/deinterlace-video) · [Restoring VHS tapes at home](https://phoenixlabs.space/vhs-restoration-software) · [How to restore old video](https://phoenixlabs.space/restore-old-video) · [Upscaling 240p and 360p video](https://phoenixlabs.space/upscale-low-resolution-video) · [Topaz Video AI alternative](https://phoenixlabs.space/topaz-video-ai-alternative) · [Phoenix Upscaler guide](https://phoenixlabs.space/upscaler-guide)
+Related: [Deinterlacing video](https://getphoenixlabs.com/deinterlace-video) · [Restoring VHS tapes at home](https://getphoenixlabs.com/vhs-restoration-software) · [How to restore old video](https://getphoenixlabs.com/restore-old-video) · [Upscaling 240p and 360p video](https://getphoenixlabs.com/upscale-low-resolution-video) · [Topaz Video AI alternative](https://getphoenixlabs.com/topaz-video-ai-alternative) · [Phoenix Upscaler guide](https://getphoenixlabs.com/upscaler-guide)
 
 ## Try it on one chapter
 
 The free download restores 60-second clips with a small watermark. Pick a scene with faces in it and judge the result yourself.
 
-[Download Phoenix](https://phoenixlabs.space/upscaler#download)
+[Download Phoenix](https://getphoenixlabs.com/upscaler#download)
 
 ---
 title: "AI video upscaler for Linux: your options | Phoenix Upscaler"
 description: "Topaz Video AI has no Linux version. The AI video upscalers that do run on Linux, free and paid, what each needs, and how they compare on old footage."
-url: https://phoenixlabs.space/linux-video-upscaler
+url: https://getphoenixlabs.com/linux-video-upscaler
 ---
 
 Linux
@@ -2932,7 +3087,7 @@ It works one frame at a time, with models trained mostly on still images and ani
 
 ## Phoenix Upscaler
 
-[Phoenix Upscaler](https://phoenixlabs.space/upscaler) ships as an AppImage. Its Linux version runs Generative mode: a video diffusion model that rebuilds texture in faces, fabric and hair instead of only sharpening edges, while a second, source-faithful pass keeps people looking like themselves. Before that it works out what each clip needs. It deinterlaces interlaced tape and DVD captures, and deblocks heavily compressed low-resolution clips before the detail model sees them. You pick a clip and a quality level, and it does the rest.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) ships as an AppImage. Its Linux version runs Generative mode: a video diffusion model that rebuilds texture in faces, fabric and hair instead of only sharpening edges, while a second, source-faithful pass keeps people looking like themselves. Before that it works out what each clip needs. It deinterlaces interlaced tape and DVD captures, and deblocks heavily compressed low-resolution clips before the detail model sees them. You pick a clip and a quality level, and it does the rest.
 
 - **Graphics card:** AMD Radeon RX 6000 series or newer, or NVIDIA, with 8 GB of video memory or more.
 - **Setup:** the first time, the app downloads its own Python environment, PyTorch (ROCm or CUDA) and the model, about 25 GB, in 30 to 90 minutes. Nothing needs root. If your account isn't allowed to use the GPU for compute yet, the app shows the one command that fixes it.
@@ -2973,7 +3128,7 @@ ffmpeg -i lowres.mp4 \
   -c:v libx264 -crf 12 -preset fast -c:a copy lowres_clean.mp4
 ```
 
-The [deinterlacing guide](https://phoenixlabs.space/deinterlace-video) and the [low-resolution guide](https://phoenixlabs.space/upscale-low-resolution-video) explain each filter.
+The [deinterlacing guide](https://getphoenixlabs.com/deinterlace-video) and the [low-resolution guide](https://getphoenixlabs.com/upscale-low-resolution-video) explain each filter.
 
 ## Getting the GPU working
 
@@ -3001,27 +3156,27 @@ It ships as an AppImage, so there's nothing to install system-wide. It's built a
 
 ### Does upscaling work on Linux without a graphics card?
 
-Only slowly. Plain resizing in ffmpeg works on any CPU, and some AI tools have CPU modes, but a minute of video can take hours. Phoenix's Linux version needs an AMD or NVIDIA card with 8 GB or more. Without one, [Phoenix Cloud Restore](https://phoenixlabs.space/studio) runs the same restoration in a browser.
+Only slowly. Plain resizing in ffmpeg works on any CPU, and some AI tools have CPU modes, but a minute of video can take hours. Phoenix's Linux version needs an AMD or NVIDIA card with 8 GB or more. Without one, [Phoenix Cloud Restore](https://getphoenixlabs.com/studio) runs the same restoration in a browser.
 
-Related: [AI upscaling on an AMD Radeon](https://phoenixlabs.space/ai-video-upscaling-amd-gpu) · [Topaz Video AI alternative](https://phoenixlabs.space/topaz-video-ai-alternative) · [Deinterlacing video](https://phoenixlabs.space/deinterlace-video) · [Upscaling a DVD to HD](https://phoenixlabs.space/upscale-dvd-to-hd) · [How to restore old video](https://phoenixlabs.space/restore-old-video) · [Phoenix Upscaler guide](https://phoenixlabs.space/upscaler-guide)
+Related: [AI upscaling on an AMD Radeon](https://getphoenixlabs.com/ai-video-upscaling-amd-gpu) · [Topaz Video AI alternative](https://getphoenixlabs.com/topaz-video-ai-alternative) · [Deinterlacing video](https://getphoenixlabs.com/deinterlace-video) · [Upscaling a DVD to HD](https://getphoenixlabs.com/upscale-dvd-to-hd) · [How to restore old video](https://getphoenixlabs.com/restore-old-video) · [Phoenix Upscaler guide](https://getphoenixlabs.com/upscaler-guide)
 
 ## Try it on your own machine
 
 Download the AppImage, run the free version on a 60-second clip, and see whether your card and distribution are happy before you spend anything.
 
-[Download Phoenix](https://phoenixlabs.space/upscaler#download)
+[Download Phoenix](https://getphoenixlabs.com/upscaler#download)
 
 ---
 title: "Acceptable Use Policy | Phoenix Labs"
 description: "What you can and can’t make with Phoenix Labs tools: no sexual content, nothing involving minors, no deepfakes."
-url: https://phoenixlabs.space/acceptable-use
+url: https://getphoenixlabs.com/acceptable-use
 ---
 
 # Acceptable Use Policy
 
 Last updated 21 November 2026.
 
-This policy covers everything Phoenix Labs makes: Phoenix Upscaler, Cloud Restore, Phoenix Motion (online and desktop), Phoenix Editor and Phoenix Local AI. It sits alongside our [Terms](https://phoenixlabs.space/terms).
+This policy covers everything Phoenix Labs makes: Phoenix Upscaler, Cloud Restore, Phoenix Motion (online and desktop), Phoenix Editor and Phoenix Local AI. It sits alongside our [Terms](https://getphoenixlabs.com/terms).
 
 ## Never allowed
 
@@ -3044,4 +3199,4 @@ Phoenix Motion clips are made by AI and are marked as AI-generated in their file
 
 To report content made with our tools, email [support@phoenixlabs.space](mailto:support@phoenixlabs.space). In Phoenix Local AI you can also use Report reply on any answer.
 
-[← Back to Phoenix Labs](https://phoenixlabs.space/)
+[← Back to Phoenix Labs](https://getphoenixlabs.com/)

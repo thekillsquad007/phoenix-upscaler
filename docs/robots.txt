@@ -6,4 +6,4 @@ Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Disallow: /studio-app
 
-Sitemap: https://phoenixlabs.space/sitemap.xml
+Sitemap: https://getphoenixlabs.com/sitemap.xml

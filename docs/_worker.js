@@ -52,8 +52,12 @@ export default {
     // The Pages project's own address served a second full copy of the site
     // until 2026-11-04; it redirects too. Per-deploy and branch previews
     // (<hash>.phoenix-labs.pages.dev) stay reachable for testing, unindexed.
-    if (url.hostname === "www.phoenixlabs.space" || url.hostname === "phoenix-labs.pages.dev") {
-      url.hostname = "phoenixlabs.space";
+    // Since 2026-12-04 the site lives on getphoenixlabs.com; the old .space
+    // pages redirect there (api.phoenixlabs.space is a separate Worker and
+    // stays). /.well-known stays served on the old host for domain checks.
+    const oldHost = url.hostname === "phoenixlabs.space" && !url.pathname.startsWith("/.well-known/");
+    if (oldHost || url.hostname === "www.phoenixlabs.space" || url.hostname === "www.getphoenixlabs.com" || url.hostname === "phoenix-labs.pages.dev") {
+      url.hostname = "getphoenixlabs.com";
       return Response.redirect(url.toString(), 301);
     }
     const preview = url.hostname.endsWith(".pages.dev");

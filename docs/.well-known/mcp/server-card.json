@@ -5,12 +5,12 @@
   "serverInfo": {
     "name": "phoenix-labs",
     "title": "Phoenix Labs",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "description": "Restore old video in the cloud and turn still images into five-second clips with sound, paid from a prepaid US dollar balance through agent keys with spending limits, by card or in USDC (x402).",
-    "websiteUrl": "https://phoenixlabs.space/developers",
+    "websiteUrl": "https://getphoenixlabs.com/developers",
     "icons": [
       {
-        "src": "https://phoenixlabs.space/assets/brand/phoenix-mark.png",
+        "src": "https://getphoenixlabs.com/assets/brand/phoenix-mark.png",
         "mimeType": "image/png",
         "sizes": [
           "512x512"
@@ -19,7 +19,7 @@
     ]
   },
   "description": "Restore old video in the cloud and turn still images into five-second clips with sound, paid from a prepaid US dollar balance through agent keys with spending limits, by card or in USDC (x402).",
-  "documentationUrl": "https://phoenixlabs.space/developers",
+  "documentationUrl": "https://getphoenixlabs.com/developers",
   "transport": {
     "type": "streamable-http",
     "endpoint": "/mcp",
@@ -36,10 +36,10 @@
       "oauth2",
       "bearer"
     ],
-    "description": "Sign in with OAuth (\"Connect Phoenix\": the user approves on phoenixlabs.space and sets a spending limit), or send an agent key (pak_…) as `Authorization: Bearer pak_…` or `?key=pak_…`.",
+    "description": "Sign in with OAuth (\"Connect Phoenix\": the user approves on getphoenixlabs.com and sets a spending limit), or send an agent key (pak_…) as `Authorization: Bearer pak_…` or `?key=pak_…`.",
     "protectedResourceMetadata": "https://api.phoenixlabs.space/.well-known/oauth-protected-resource/mcp"
   },
-  "instructions": "Phoenix Labs tools: restore old video in the cloud (Cloud Restore) and turn a still image into a five-second video clip with sound (Phoenix Motion).\n\nMoney: prices are real US dollars. Paid tools spend the Phoenix balance behind the agent key on this connection, never more than the key's limit. Tell the user what something costs (get_prices, quote_restore) before spending, unless they have already agreed to it. If the balance is short, create_top_up_link gives the user a checkout link to add more; an assistant with its own crypto wallet can instead add USDC on Base itself with top_up_with_usdc (x402). create_restore with pay_with \"checkout\" makes a restore the user pays for through a checkout link instead.\n\nFiles: for clips, pass image_url (a public JPEG, PNG or WebP link). Otherwise the create tool returns an upload_url: send the file there with HTTP PUT and the Content-Type it gives, then call the matching start tool. Poll the get tool every 10 seconds or so: clips usually finish in under a minute, restores take minutes. Download links last 24 hours.\n\nContent rule for clips: no sexual or nude content, and nothing sexual or suggestive involving a minor. Prompts that break it are refused before anything is charged.",
+  "instructions": "Phoenix Labs tools: restore old video or old photos in the cloud (Cloud Restore) and turn a still image into a five-second video clip with sound (Phoenix Motion).\n\nMoney: prices are real US dollars. Paid tools spend the Phoenix balance behind the agent key on this connection, never more than the key's limit. Tell the user what something costs (get_prices, quote_restore) before spending, unless they have already agreed to it. If the balance is short, create_top_up_link gives the user a checkout link to add more; an assistant with its own crypto wallet can instead add USDC on Base itself with top_up_with_usdc (x402). create_restore with pay_with \"checkout\" makes a restore the user pays for through a checkout link instead.\n\nFiles: for clips, pass image_url (a public JPEG, PNG or WebP link). Otherwise the create tool returns an upload_url: send the file there with HTTP PUT and the Content-Type it gives, then call the matching start tool. Poll the get tool every 10 seconds or so: clips usually finish in under a minute, restores take minutes. Download links last 24 hours.\n\nContent rule for clips: no sexual or nude content, and nothing sexual or suggestive involving a minor. Prompts that break it are refused before anything is charged.",
   "tools": [
     {
       "name": "get_prices",
@@ -59,23 +59,24 @@
     {
       "name": "quote_restore",
       "title": "Quote a restore",
-      "description": "Exact price in US dollars to restore one video clip in the cloud, from its length and resolution. Free, no key needed.",
+      "description": "Exact price in US dollars to restore one video clip in the cloud, from its length and resolution, or one old photo (quality 'photo', a flat price). Free, no key needed.",
       "inputSchema": {
         "type": "object",
         "properties": {
           "duration_seconds": {
             "type": "number",
-            "description": "Length of the clip in seconds."
+            "description": "Length of the clip in seconds. Not needed for quality 'photo'."
           },
           "quality": {
             "type": "string",
             "enum": [
               "standard",
               "enhanced",
-              "studio_max"
+              "studio_max",
+              "photo"
             ],
             "default": "enhanced",
-            "description": "standard: denoise, deinterlace, 2x upscale. enhanced: adds AI detail reconstruction, for badly degraded footage. studio_max: enhanced, delivered at up to 4K."
+            "description": "standard: denoise, deinterlace, 2x upscale. enhanced: adds AI detail reconstruction, for badly degraded footage. studio_max: enhanced, delivered at up to 4K. photo: one still photo (JPEG, PNG, TIFF or WebP, up to 40 megapixels) restored with the same AI and returned as a PNG at about twice the size, for one flat price; duration_seconds is not needed."
           },
           "width": {
             "type": "integer",
@@ -85,10 +86,7 @@
             "type": "integer",
             "description": "Frame height in pixels, if known (default: standard definition)."
           }
-        },
-        "required": [
-          "duration_seconds"
-        ]
+        }
       },
       "annotations": {
         "title": "Quote a restore",
@@ -100,21 +98,21 @@
     {
       "name": "create_restore",
       "title": "Create a restore",
-      "description": "Start a cloud restore of an old video (tape, DVD, film scan, old phone clip): denoise, deinterlace, rebuild detail and upscale. Returns an upload_url; PUT the video there, then call start_restore. With an agent key it is paid from the balance now (pay_with 'balance'), and refunded to the balance if it fails. With pay_with 'checkout' (or no key) the user pays through a checkout link that start_restore returns. Up to 2 GB; standard up to 30 minutes, enhanced and studio_max up to 6 minutes.",
+      "description": "Start a cloud restore of an old video (tape, DVD, film scan, old phone clip): denoise, deinterlace, rebuild detail and upscale. For an old photo, set quality 'photo' (flat price, PNG back, no duration needed). Returns an upload_url; PUT the video there, then call start_restore. With an agent key it is paid from the balance now (pay_with 'balance'), and refunded to the balance if it fails. With pay_with 'checkout' (or no key) the user pays through a checkout link that start_restore returns. Up to 2 GB; standard up to 30 minutes, enhanced and studio_max up to 10 minutes; photos up to 40 megapixels.",
       "inputSchema": {
         "type": "object",
         "properties": {
           "filename": {
             "type": "string",
-            "description": "The video's file name, e.g. wedding-1994.mp4."
+            "description": "The file name, e.g. wedding-1994.mp4 or grandma-1952.jpg."
           },
           "content_type": {
             "type": "string",
-            "description": "The video's MIME type, e.g. video/mp4."
+            "description": "The file's MIME type, e.g. video/mp4 or image/jpeg."
           },
           "duration_seconds": {
             "type": "number",
-            "description": "Length in seconds. The GPU checks it; a file much longer than declared is refused and refunded."
+            "description": "Length in seconds (videos only). The GPU checks it; a file much longer than declared is refused and refunded."
           },
           "width": {
             "type": "integer",
@@ -133,10 +131,11 @@
             "enum": [
               "standard",
               "enhanced",
-              "studio_max"
+              "studio_max",
+              "photo"
             ],
             "default": "enhanced",
-            "description": "standard: denoise, deinterlace, 2x upscale. enhanced: adds AI detail reconstruction, for badly degraded footage. studio_max: enhanced, delivered at up to 4K."
+            "description": "standard: denoise, deinterlace, 2x upscale. enhanced: adds AI detail reconstruction, for badly degraded footage. studio_max: enhanced, delivered at up to 4K. photo: one still photo (JPEG, PNG, TIFF or WebP, up to 40 megapixels) restored with the same AI and returned as a PNG at about twice the size, for one flat price; duration_seconds is not needed."
           },
           "pay_with": {
             "type": "string",
@@ -153,8 +152,7 @@
         },
         "required": [
           "filename",
-          "content_type",
-          "duration_seconds"
+          "content_type"
         ]
       },
       "annotations": {
@@ -192,7 +190,7 @@
     {
       "name": "get_restore",
       "title": "Check a restore",
-      "description": "Status of a restore. When status is 'done', download_url is the restored video (valid 24 hours).",
+      "description": "Status of a restore. When status is 'done', download_url is the restored video, or the restored PNG for a photo (valid 24 hours).",
       "inputSchema": {
         "type": "object",
         "properties": {

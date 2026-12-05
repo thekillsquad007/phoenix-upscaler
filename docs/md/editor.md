@@ -1,22 +1,22 @@
 ---
 title: "Phoenix Editor: automatic video editing for streamers"
 description: "Phoenix Editor cuts dead air and filler words from long recordings and turns the best moments into captioned Shorts, on your own GPU. $99 with updates."
-url: https://phoenixlabs.space/editor
+url: https://getphoenixlabs.com/editor
 ---
 
-![](https://phoenixlabs.space/assets/brand/products/editor-mark-96.png)
+![](https://getphoenixlabs.com/assets/brand/products/editor-mark-96.png)
 
 # Stop editing your VODs by hand.
 
 Phoenix Editor watches your Let's Play or stream recording, cuts the dead air and filler words, and turns your best moments into captioned, vertically-cropped Shorts automatically.
 
-Reacting to someone else's video? The [Reactor template](https://phoenixlabs.space/editor#reactor) composites your cam over their footage, cuts your own dead air, and ducks their audio under your commentary — no manual timeline work.
+Reacting to someone else's video? The [Reactor template](https://getphoenixlabs.com/editor#reactor) composites your cam over their footage, cuts your own dead air, and ducks their audio under your commentary — no manual timeline work.
 
-[Get Phoenix Editor, $99](https://phoenixlabs.space/editor#price) [See what it does](https://phoenixlabs.space/editor#features)
+[Get Phoenix Editor, $99](https://getphoenixlabs.com/editor#price) [See what it does](https://getphoenixlabs.com/editor#features)
 
 Available now for Windows and Linux. GPU-accelerated on AMD and NVIDIA.
 
- ![Phoenix Editor's review screen: video preview, waveform timeline with detected cuts and Shorts highlights, and a checklist of what will render](https://phoenixlabs.space/assets/demo/editor_review_ui.webp)
+ ![Phoenix Editor's review screen: video preview, waveform timeline with detected cuts and Shorts highlights, and a checklist of what will render](https://getphoenixlabs.com/assets/demo/editor_review_ui.webp)
 
 Real detection, before you render — see every cut and Shorts candidate on the timeline first.
 
@@ -71,11 +71,11 @@ $99 first year
 
 **Try it free for 7 days first** — every feature unlocked, exports with no watermark, no card needed. After that it keeps working; exports just carry a small mark until you buy.
 
-$99 covers a full year of updates, then renews at $49/year to keep new features coming. Cancel anytime — you keep using the version you have, full quality, no watermark, no expiry. Billed and handled by Lemon Squeezy.
+$99 once, with a full year of updates included. Nothing renews: you keep using it, full quality, no watermark, no expiry. Billed and handled by Creem.
 
 ### Not a subscription trap
 
-It runs on your own GPU, so you're not paying for our hosting or compute — $99 unlocks everything and includes a year of new detection models and templates (Reactor was the first). If you cancel, Phoenix Editor keeps working exactly as it is: full quality, no watermark, forever. Renewing at $49/year just keeps new features coming.
+It runs on your own GPU, so you're not paying for our hosting or compute — $99 unlocks everything and includes a year of new detection models and templates (Reactor was the first). Nothing renews: Phoenix Editor keeps working exactly as it is, full quality, no watermark, forever.
 
 ### Same house rules
 
@@ -85,7 +85,7 @@ Detection, transcription and rendering all happen on your own GPU. Your footage 
 
 [**Windows**10 and 11, 64-bit](https://github.com/thekillsquad007/phoenix-editor-releases/releases/latest)   [**Linux**.deb and .rpm, 64-bit](https://github.com/thekillsquad007/phoenix-editor-releases/releases/latest)  **macOS**Coming later
 
-The download is the full app. The first 7 days are a free trial with every feature unlocked and no watermark, so you can put a real VOD through it before deciding. New to it? Start with the [setup and first edit guide](https://phoenixlabs.space/editor-guide).
+The download is the full app. The first 7 days are a free trial with every feature unlocked and no watermark, so you can put a real VOD through it before deciding. New to it? Start with the [setup and first edit guide](https://getphoenixlabs.com/editor-guide).
 
 ### What it needs
 
@@ -112,7 +112,7 @@ Yes. The first 7 days are a full free trial — every feature unlocked and expor
 
 ### Is this a subscription?
 
-It's a $99 one-time payment that includes a full year of updates. It renews at $49/year after that if you want to keep getting new features — cancel anytime and keep using the version you have, full quality, no watermark, no expiry.
+It's a $99 one-time payment that includes a full year of updates. After that it keeps working exactly as it is: full quality, no watermark, no expiry.
 
 ### Does my footage get uploaded anywhere?
 

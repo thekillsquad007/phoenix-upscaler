@@ -1,14 +1,14 @@
 ---
 title: "Acceptable Use Policy | Phoenix Labs"
 description: "What you can and can’t make with Phoenix Labs tools: no sexual content, nothing involving minors, no deepfakes."
-url: https://phoenixlabs.space/acceptable-use
+url: https://getphoenixlabs.com/acceptable-use
 ---
 
 # Acceptable Use Policy
 
 Last updated 21 November 2026.
 
-This policy covers everything Phoenix Labs makes: Phoenix Upscaler, Cloud Restore, Phoenix Motion (online and desktop), Phoenix Editor and Phoenix Local AI. It sits alongside our [Terms](https://phoenixlabs.space/terms).
+This policy covers everything Phoenix Labs makes: Phoenix Upscaler, Cloud Restore, Phoenix Motion (online and desktop), Phoenix Editor and Phoenix Local AI. It sits alongside our [Terms](https://getphoenixlabs.com/terms).
 
 ## Never allowed
 
@@ -31,4 +31,4 @@ Phoenix Motion clips are made by AI and are marked as AI-generated in their file
 
 To report content made with our tools, email [support@phoenixlabs.space](mailto:support@phoenixlabs.space). In Phoenix Local AI you can also use Report reply on any answer.
 
-[← Back to Phoenix Labs](https://phoenixlabs.space/)
+[← Back to Phoenix Labs](https://getphoenixlabs.com/)

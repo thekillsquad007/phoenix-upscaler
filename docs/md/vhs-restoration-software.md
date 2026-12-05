@@ -1,7 +1,7 @@
 ---
 title: "VHS restoration software: how to restore old tapes at home"
 description: "How to restore VHS tapes at home: capture them well, then deinterlace, clean and upscale on your own PC. What software can fix, and what it can't."
-url: https://phoenixlabs.space/vhs-restoration-software
+url: https://getphoenixlabs.com/vhs-restoration-software
 ---
 
 VHS restoration software
@@ -10,7 +10,7 @@ VHS restoration software
 
 Restoring a tape has two halves. First you capture it, playing it into a computer as cleanly as your VCR allows. Then restoration software fixes what the tape did to the picture: it deinterlaces, removes tape noise and rebuilds detail at a size that suits a modern screen. Phoenix Upscaler does the second half on your own Windows or Linux PC, for $129 once, and the tape never leaves your computer.
 
-Updated 28 September 2026
+Updated 26 November 2026
 
 ## What's wrong with the picture, and where it gets fixed
 
@@ -55,7 +55,7 @@ Old tapes hold things you may not want online: private conversations, addresses,
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://phoenixlabs.space/upscaler) reads each capture, deinterlaces it, cleans up the tape noise and picks its own settings for the source. It opens MP4, MOV, MKV and AVI files, runs on Windows and Linux for $129 once with every update included, and the free download restores 60-second clips so you can test your own tape first. No suitable PC? [Cloud Restore](https://phoenixlabs.space/studio) runs the same restoration on our GPUs, from $2.99 a clip.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) reads each capture, deinterlaces it, cleans up the tape noise and picks its own settings for the source. It opens MP4, MOV, MKV and AVI files, runs on Windows and Linux for $129 once with every update included, and the free download restores 60-second clips so you can test your own tape first. No suitable PC? [Cloud Restore](https://getphoenixlabs.com/studio) runs the same restoration on our GPUs, from $2.99 a clip.
 
 ## Questions
 
@@ -83,10 +83,22 @@ It depends on your graphics card and the mode. Time a 30-second test and multipl
 
 No. Phoenix Upscaler works entirely on your own computer and doesn't need an internet connection once it's activated. Cloud Restore is there if you'd rather not use your own PC.
 
-Related: [Deinterlacing video](https://phoenixlabs.space/deinterlace-video) · [Upscaling a DVD to HD](https://phoenixlabs.space/upscale-dvd-to-hd) · [How to restore old video](https://phoenixlabs.space/restore-old-video) · [Making old phone video look better](https://phoenixlabs.space/old-phone-video) · [Upscaling 240p and 360p video](https://phoenixlabs.space/upscale-low-resolution-video) · [Topaz Video AI alternative](https://phoenixlabs.space/topaz-video-ai-alternative) · [AI upscaling on an AMD Radeon](https://phoenixlabs.space/ai-video-upscaling-amd-gpu) · [Phoenix Upscaler guide](https://phoenixlabs.space/upscaler-guide)
+### What resolution is a VHS tape?
+
+About 240 lines of real picture detail, roughly the equivalent of 320x240, even though captures are saved at 720x480 (NTSC) or 720x576 (PAL). Upscaling makes the picture bigger and cleaner, but it can't bring back detail the tape never recorded.
+
+### What do I need to capture a VHS tape?
+
+A VCR in good condition with clean heads, a USB capture device with an S-Video or composite input, and capture software that saves a lossless or high-bitrate file at the tape's own size, 720x480 for NTSC or 720x576 for PAL. Leave the file interlaced and restore it afterwards.
+
+### What PC do I need to restore VHS tapes with Phoenix?
+
+A Windows 10/11 or Linux PC. On Windows, any modern graphics card with 4 GB of video memory handles the standard and Enhanced modes. The deepest mode, Generative, needs an NVIDIA card with 8 GB or more, or on AMD an RX 7800 XT, RX 7900 or RX 9000 series card. On Linux, an AMD or NVIDIA card with 8 GB or more. Without a suitable card, Cloud Restore does the work on our GPUs.
+
+Related: [Deinterlacing video](https://getphoenixlabs.com/deinterlace-video) · [Upscaling a DVD to HD](https://getphoenixlabs.com/upscale-dvd-to-hd) · [How to restore old video](https://getphoenixlabs.com/restore-old-video) · [Making old phone video look better](https://getphoenixlabs.com/old-phone-video) · [Upscaling 240p and 360p video](https://getphoenixlabs.com/upscale-low-resolution-video) · [Topaz Video AI alternative](https://getphoenixlabs.com/topaz-video-ai-alternative) · [AI upscaling on an AMD Radeon](https://getphoenixlabs.com/ai-video-upscaling-amd-gpu) · [Phoenix Upscaler guide](https://getphoenixlabs.com/upscaler-guide)
 
 ## Try it on your own tape
 
 The free download restores 60-second clips with a small watermark. Restore a stretch with a face in it, then decide.
 
-[Download Phoenix](https://phoenixlabs.space/upscaler#download)
+[Download Phoenix](https://getphoenixlabs.com/upscaler#download)

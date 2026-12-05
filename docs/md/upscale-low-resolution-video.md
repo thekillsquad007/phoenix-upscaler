@@ -1,7 +1,7 @@
 ---
 title: "Upscale 240p and 360p video without blocks | Phoenix Upscaler"
 description: "Upscaling a 240p or 360p clip often makes it look worse: the compression blocks get bigger. Here's why, and how to clean them up before you upscale."
-url: https://phoenixlabs.space/upscale-low-resolution-video
+url: https://getphoenixlabs.com/upscale-low-resolution-video
 ---
 
 Low-resolution video
@@ -16,11 +16,11 @@ Updated 8 November 2026
 
 We took a clean frame, saved it as a 320×240 clip compressed about as hard as an old upload, then blew it up to 1280×960 twice with the same resize and the same sharpening. Once straight, and once after an ffmpeg deblock pass. Drag the handle.
 
-![The 240p frame deblocked before upscaling: a soft but smooth face](https://phoenixlabs.space/assets/guides/lowres-clean.webp)
+![The 240p frame deblocked before upscaling: a soft but smooth face](https://getphoenixlabs.com/assets/guides/lowres-clean.webp)
 
-![The same 240p frame upscaled straight: the face is a grid of square tiles](https://phoenixlabs.space/assets/guides/lowres-naive.webp)
+![The same 240p frame upscaled straight: the face is a grid of square tiles](https://getphoenixlabs.com/assets/guides/lowres-naive.webp)
 
-Left: upscaled straight. Right: deblocked first. No AI in either one. This is only the clean-up step, so you can see what it does on its own. The [original 320×240 frame](https://phoenixlabs.space/assets/guides/lowres-source.jpg) is here too.
+Left: upscaled straight. Right: deblocked first. No AI in either one. This is only the clean-up step, so you can see what it does on its own. The [original 320×240 frame](https://getphoenixlabs.com/assets/guides/lowres-source.jpg) is here too.
 
 ## Why the blocks get bigger
 
@@ -36,7 +36,7 @@ Every re-upload and every trip through a messaging app compresses a clip again, 
 
 Old video comes in two kinds, and they need opposite treatment.
 
-- **Tape and DVD (480i or 576i).** VHS, Hi8 and MiniDV captures and DVDs are usually interlaced: anything that moves gets a striped, combed edge. They need deinterlacing and a light denoise. More on that in the [VHS guide](https://phoenixlabs.space/vhs-restoration-software).
+- **Tape and DVD (480i or 576i).** VHS, Hi8 and MiniDV captures and DVDs are usually interlaced: anything that moves gets a striped, combed edge. They need deinterlacing and a light denoise. More on that in the [VHS guide](https://getphoenixlabs.com/vhs-restoration-software).
 - **Internet and early phone video (288p or less, sometimes 360p).** These are usually progressive, so there's nothing to deinterlace, but they're crushed by compression. They need deblocking.
 
 The rule that matters: if it's 288 pixels tall or less, assume it's full of blocks, even if it looks fine at its own size. Deinterlacing one of these just throws away vertical detail you can't spare.
@@ -87,7 +87,7 @@ Cleaned up and upscaled, a 240p clip looks like a soft but clean video: real fac
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://phoenixlabs.space/upscaler) does this for you. It reads each clip, deinterlaces only when the clip is interlaced, and its restoration models are trained to repair compression damage rather than sharpen it. On clips 288 pixels tall or less, the Generative mode runs the same deblock pass shown above before the detail model sees the picture. It runs on your own Windows or Linux PC, NVIDIA or AMD, for $129 once. The free download restores 60-second clips with a small watermark, so try one of yours first.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) does this for you. It reads each clip, deinterlaces only when the clip is interlaced, and its restoration models are trained to repair compression damage rather than sharpen it. On clips 288 pixels tall or less, the Generative mode runs the same deblock pass shown above before the detail model sees the picture. It runs on your own Windows or Linux PC, NVIDIA or AMD, for $129 once. The free download restores 60-second clips with a small watermark, so try one of yours first.
 
 ## Questions
 
@@ -111,10 +111,10 @@ No. Deinterlacing fixes the striped, combed edges on moving things in tape and D
 
 Yes. The free command-line tool ffmpeg has the deblocking filters described on this page, and the commands are above. Phoenix Upscaler's free download also restores 60-second clips, with a small watermark, so you can compare.
 
-Related: [Deinterlacing video](https://phoenixlabs.space/deinterlace-video) · [Upscaling a DVD to HD](https://phoenixlabs.space/upscale-dvd-to-hd) · [Making old phone video look better](https://phoenixlabs.space/old-phone-video) · [Restoring VHS tapes at home](https://phoenixlabs.space/vhs-restoration-software) · [How to restore old video](https://phoenixlabs.space/restore-old-video) · [AI upscaling on an AMD Radeon](https://phoenixlabs.space/ai-video-upscaling-amd-gpu) · [Topaz Video AI alternative](https://phoenixlabs.space/topaz-video-ai-alternative) · [Phoenix Upscaler guide](https://phoenixlabs.space/upscaler-guide)
+Related: [Deinterlacing video](https://getphoenixlabs.com/deinterlace-video) · [Upscaling a DVD to HD](https://getphoenixlabs.com/upscale-dvd-to-hd) · [Making old phone video look better](https://getphoenixlabs.com/old-phone-video) · [Restoring VHS tapes at home](https://getphoenixlabs.com/vhs-restoration-software) · [How to restore old video](https://getphoenixlabs.com/restore-old-video) · [AI upscaling on an AMD Radeon](https://getphoenixlabs.com/ai-video-upscaling-amd-gpu) · [Topaz Video AI alternative](https://getphoenixlabs.com/topaz-video-ai-alternative) · [Phoenix Upscaler guide](https://getphoenixlabs.com/upscaler-guide)
 
 ## Try it on your own clip
 
 The free download restores 60-second clips with a small watermark. Pick the blockiest one you have and judge the result yourself.
 
-[Download Phoenix](https://phoenixlabs.space/upscaler#download)
+[Download Phoenix](https://getphoenixlabs.com/upscaler#download)

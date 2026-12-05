@@ -66,6 +66,12 @@ async function api(path, { method = "GET", body } = {}) {
   return res.json();
 }
 
+// A photo is one flat-priced restore (server quality "photo"); the
+// Standard / Enhanced / Studio Max choice is for video.
+function serverQuality() {
+  return mediaKind === "image" ? "photo" : QUALITY_MAP[$("#quality").value] || "enhanced";
+}
+
 function fileDims() {
   return selectedWidth && selectedHeight ? { width: selectedWidth, height: selectedHeight } : {};
 }
@@ -103,6 +109,7 @@ let quoteTimer = null;
 function updatePrice() {
   const isVideo = mediaKind === "video";
   $("#durationField").classList.toggle("hidden", !isVideo || !selectedFile);
+  $("#qualityField").classList.toggle("hidden", !isVideo && Boolean(selectedFile));
   if (!selectedFile) {
     currentQuote = null;
     $("#priceAmount").textContent = "$0.00";
@@ -117,7 +124,7 @@ function updatePrice() {
 }
 
 async function fetchQuote() {
-  const quality = QUALITY_MAP[$("#quality").value] || "enhanced";
+  const quality = serverQuality();
   const durationSec = mediaKind === "video" ? Number($("#durationSec").value) || 30 : 0;
   try {
     const q = await api("/cloud/quote", { method: "POST", body: { quality, duration_sec: durationSec, ...fileDims() } });
@@ -125,7 +132,7 @@ async function fetchQuote() {
     $("#priceAmount").textContent = q.display || formatMoney((q.amount_cents || 0) / 100);
     const qLabel = { standard: "Standard", enhanced: "Enhanced", max: "Studio Max" }[$("#quality").value];
     $("#priceNote").textContent = mediaKind === "image"
-      ? `${qLabel} photo restore · charged only when the job succeeds`
+      ? "Photo restore · one flat price per photo, PNG back · charged only when the job succeeds"
       : `${qLabel} · ~${durationSec}s video · charged only when the job succeeds`;
     $("#payBtn").disabled = false;
   } catch (err) {
@@ -175,7 +182,7 @@ function setFile(file) {
 // ── Pay + run ──────────────────────────────────────────────────────────────
 async function startJob() {
   if (!selectedFile || !currentQuote || !session?.email) return;
-  const quality = QUALITY_MAP[$("#quality").value] || "enhanced";
+  const quality = serverQuality();
   const durationSec = mediaKind === "video" ? Number($("#durationSec").value) || 30 : 0;
 
   $("#payBtn").disabled = true;

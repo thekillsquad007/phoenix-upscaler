@@ -1,7 +1,7 @@
 ---
 title: "AI video upscaling on an AMD Radeon GPU | Phoenix Upscaler"
 description: "Most AI video upscalers assume an NVIDIA card. What works on a Radeon, which cards run diffusion upscaling, how fast it is, and what we had to fix."
-url: https://phoenixlabs.space/ai-video-upscaling-amd-gpu
+url: https://getphoenixlabs.com/ai-video-upscaling-amd-gpu
 ---
 
 AMD and Radeon
@@ -24,7 +24,7 @@ Updated 8 November 2026
 | Windows, any modern Radeon (4 GB or more) | Enhanced: neural video restoration through DirectML. No setup. |
 | Windows, RX 7800 XT, RX 7900 or RX 9000 series, Radeon PRO W7000, Ryzen AI Max | Generative too: diffusion detail, after a one-time setup that installs WSL2 and AMD's ROCm for WSL. 32 GB of system memory recommended. |
 | Linux, RX 6000 series or newer, 8 GB or more | Generative, with ROCm set up by the app. Nothing needs root. |
-| No usable graphics card | Phoenix says so and points you to [Cloud Restore](https://phoenixlabs.space/studio) instead of making a restore that isn't worth keeping. |
+| No usable graphics card | Phoenix says so and points you to [Cloud Restore](https://getphoenixlabs.com/studio) instead of making a restore that isn't worth keeping. |
 
 The Windows Generative list is the set of cards AMD supports for ROCm under WSL. It will grow as AMD adds cards.
 
@@ -51,7 +51,7 @@ Diffusion upscalers on their own tend to warp on fast motion: an edge drifts a f
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://phoenixlabs.space/upscaler) is a desktop app for restoring old video (tapes, DVDs, film scans, early phone clips) on Windows and Linux, NVIDIA or AMD, for $129 once with every update included. It picks the best engine your card supports. The [setup guide](https://phoenixlabs.space/upscaler-guide) explains exactly what the Generative install adds. The free download restores 60-second clips with a small watermark, so you can see what your Radeon does with your footage before paying. Generative mode comes with the licence.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) is a desktop app for restoring old video (tapes, DVDs, film scans, early phone clips) on Windows and Linux, NVIDIA or AMD, for $129 once with every update included. It picks the best engine your card supports. The [setup guide](https://getphoenixlabs.com/upscaler-guide) explains exactly what the Generative install adds. The free download restores 60-second clips with a small watermark, so you can see what your Radeon does with your footage before paying. Generative mode comes with the licence.
 
 ## Questions
 
@@ -75,10 +75,10 @@ On an RX 7800 XT, Phoenix's Generative mode takes about a minute of processing f
 
 Yes. Video2X uses Vulkan builds of Real-ESRGAN and similar models, which run on Radeon cards. It's free for any length if you're comfortable setting it up. Phoenix's free download restores 60-second clips with a small watermark.
 
-Related: [AI video upscaling on Linux](https://phoenixlabs.space/linux-video-upscaler) · [Upscaling 240p and 360p video](https://phoenixlabs.space/upscale-low-resolution-video) · [Wan 2.2 on an 8 GB GPU](https://phoenixlabs.space/wan-2-2-8gb-gpu) · [Phoenix Upscaler guide](https://phoenixlabs.space/upscaler-guide) · [How to restore old video](https://phoenixlabs.space/restore-old-video) · [Restoring VHS tapes at home](https://phoenixlabs.space/vhs-restoration-software) · [Making old phone video look better](https://phoenixlabs.space/old-phone-video)
+Related: [AI video upscaling on Linux](https://getphoenixlabs.com/linux-video-upscaler) · [Upscaling 240p and 360p video](https://getphoenixlabs.com/upscale-low-resolution-video) · [Wan 2.2 on an 8 GB GPU](https://getphoenixlabs.com/wan-2-2-8gb-gpu) · [Phoenix Upscaler guide](https://getphoenixlabs.com/upscaler-guide) · [How to restore old video](https://getphoenixlabs.com/restore-old-video) · [Restoring VHS tapes at home](https://getphoenixlabs.com/vhs-restoration-software) · [Making old phone video look better](https://getphoenixlabs.com/old-phone-video)
 
 ## See what your Radeon can do
 
 The free download restores 60-second clips with a small watermark. Generative mode comes with the licence.
 
-[Download Phoenix](https://phoenixlabs.space/upscaler#download)
+[Download Phoenix](https://getphoenixlabs.com/upscaler#download)

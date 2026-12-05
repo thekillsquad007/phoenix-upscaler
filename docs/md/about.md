@@ -1,7 +1,7 @@
 ---
 title: "About Phoenix Labs: why Phoenix exists"
 description: "Phoenix Labs was started by a computer science graduate from a family that never had money to spare, after a paid video restoration barely changed a thing."
-url: https://phoenixlabs.space/about
+url: https://getphoenixlabs.com/about
 ---
 
 About Phoenix Labs
@@ -34,9 +34,9 @@ A lot of what people bring to Phoenix is the only recording of a moment that mat
 
 ## How that shaped Phoenix
 
-- **Pay once.** [Phoenix Upscaler](https://phoenixlabs.space/upscaler) is $129, one time, with every future update. No subscription and no credits.
+- **Pay once.** [Phoenix Upscaler](https://getphoenixlabs.com/upscaler) is $129, one time, with every future update. No subscription and no credits.
 - **Use the computer you already have.** It runs on NVIDIA and AMD graphics cards, on Windows and Linux. Getting AMD right took a lot of work, because not everyone owns the card the tutorials assume.
-- **No suitable computer? Pay per clip.** [Cloud Restore](https://phoenixlabs.space/studio) runs the same restoration on our GPUs. You see the price in dollars before you pay, and a job that fails is refunded.
+- **No suitable computer? Pay per clip.** [Cloud Restore](https://getphoenixlabs.com/studio) runs the same restoration on our GPUs. You see the price in dollars before you pay, and a job that fails is refunded.
 - **Your footage is yours.** The desktop app never uploads anything. Cloud uploads are deleted automatically and never used to train a model.
 
 ## Why there's no name here
@@ -47,12 +47,12 @@ The founder, Phoenix Labs
 
 ## Phoenix Labs today
 
-- [Phoenix Upscaler](https://phoenixlabs.space/upscaler): restore and upscale old video on your own PC, $129 once.
-- [Phoenix Cloud Restore](https://phoenixlabs.space/studio): the same restoration on our GPUs, from $2.99 a clip.
-- [Phoenix Motion](https://phoenixlabs.space/motion): turn a still image into a five-second video with sound, from $0.59 a clip.
-- [Phoenix Editor](https://phoenixlabs.space/editor): cut long streams and recordings into edits and captioned Shorts, $99 with a year of updates.
+- [Phoenix Upscaler](https://getphoenixlabs.com/upscaler): restore and upscale old video on your own PC, $129 once.
+- [Phoenix Cloud Restore](https://getphoenixlabs.com/studio): the same restoration on our GPUs, from $2.99 a clip.
+- [Phoenix Motion](https://getphoenixlabs.com/motion): turn a still image into a five-second video with sound, from $0.59 a clip.
+- [Phoenix Editor](https://getphoenixlabs.com/editor): cut long streams and recordings into edits and captioned Shorts, $99 with a year of updates.
 
-Payments are handled by Lemon Squeezy, our Merchant of Record. Support: [support@phoenixlabs.space](mailto:support@phoenixlabs.space).
+Payments are handled by Creem, our Merchant of Record. Support: [support@phoenixlabs.space](mailto:support@phoenixlabs.space).
 
 ## Questions
 
@@ -62,11 +62,11 @@ Phoenix Labs, a small independent software company started by a computer science
 
 ### Is Phoenix Labs the video game studio?
 
-No. The video game studio of the same name is a different company. This Phoenix Labs makes video software and lives at phoenixlabs.space.
+No. The video game studio of the same name is a different company. This Phoenix Labs makes video software and lives at getphoenixlabs.com.
 
 ### Is it safe to buy from Phoenix Labs?
 
-Checkout, tax and receipts are handled by Lemon Squeezy, our Merchant of Record, so your card details never reach us. The Upscaler and Editor both have free trials, and the Upscaler can be refunded within 14 days.
+Checkout, tax and receipts are handled by Creem, our Merchant of Record, so your card details never reach us. The Upscaler and Editor both have free trials, and the Upscaler can be refunded within 14 days.
 
 ### How do I contact Phoenix Labs?
 
@@ -76,4 +76,4 @@ Email [support@phoenixlabs.space](mailto:support@phoenixlabs.space). If it's abo
 
 The free download restores 60-second clips with a small watermark, so you can judge Phoenix on the video you care about before paying anything.
 
-[Download Phoenix](https://phoenixlabs.space/upscaler#download)
+[Download Phoenix](https://getphoenixlabs.com/upscaler#download)

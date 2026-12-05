@@ -1,7 +1,7 @@
 ---
 title: "How to deinterlace video (and fix the lines) | Phoenix Upscaler"
 description: "Horizontal lines on anything that moves in old tape or DVD footage are interlacing. How to tell, which deinterlacer to use, and the free ffmpeg commands."
-url: https://phoenixlabs.space/deinterlace-video
+url: https://getphoenixlabs.com/deinterlace-video
 ---
 
 Deinterlacing
@@ -108,7 +108,7 @@ ffmpeg -i film_dvd.mkv -vf "fieldmatch,bwdif=deint=interlaced,decimate" \
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://phoenixlabs.space/upscaler) handles this step for you. It checks each clip, deinterlaces only when the clip is interlaced, and keeps the original frame rate. In Generative mode it also measures the combing with idet, so a capture that's wrongly labelled progressive still gets fixed and a real progressive file is left alone. Then it denoises and restores detail, in that order. It doesn't undo 3:2 pulldown, so run the inverse telecine command above on a film-sourced NTSC disc first. Phoenix runs on your own Windows or Linux PC, NVIDIA or AMD, for $129 once, and the free download restores 60-second clips with a small watermark.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) handles this step for you. It checks each clip, deinterlaces only when the clip is interlaced, and keeps the original frame rate. In Generative mode it also measures the combing with idet, so a capture that's wrongly labelled progressive still gets fixed and a real progressive file is left alone. Then it denoises and restores detail, in that order. It doesn't undo 3:2 pulldown, so run the inverse telecine command above on a film-sourced NTSC disc first. Phoenix runs on your own Windows or Linux PC, NVIDIA or AMD, for $129 once, and the free download restores 60-second clips with a small watermark.
 
 ## Questions
 
@@ -132,10 +132,10 @@ Yes, if the video wasn't interlaced. Running a deinterlacer on progressive video
 
 Yes. It deinterlaces only clips that are interlaced and keeps the original frame rate. Phoenix doesn't undo 3:2 pulldown, so run inverse telecine on a film-sourced NTSC DVD first.
 
-Related: [Restoring VHS tapes at home](https://phoenixlabs.space/vhs-restoration-software) · [Upscaling a DVD to HD](https://phoenixlabs.space/upscale-dvd-to-hd) · [How to restore old video](https://phoenixlabs.space/restore-old-video) · [Upscaling 240p and 360p video](https://phoenixlabs.space/upscale-low-resolution-video) · [AI video upscaling on Linux](https://phoenixlabs.space/linux-video-upscaler) · [Phoenix Upscaler guide](https://phoenixlabs.space/upscaler-guide)
+Related: [Restoring VHS tapes at home](https://getphoenixlabs.com/vhs-restoration-software) · [Upscaling a DVD to HD](https://getphoenixlabs.com/upscale-dvd-to-hd) · [How to restore old video](https://getphoenixlabs.com/restore-old-video) · [Upscaling 240p and 360p video](https://getphoenixlabs.com/upscale-low-resolution-video) · [AI video upscaling on Linux](https://getphoenixlabs.com/linux-video-upscaler) · [Phoenix Upscaler guide](https://getphoenixlabs.com/upscaler-guide)
 
 ## Try it on your own tape
 
 The free download restores 60-second clips with a small watermark. Pick a stretch with plenty of movement and judge the result yourself.
 
-[Download Phoenix](https://phoenixlabs.space/upscaler#download)
+[Download Phoenix](https://getphoenixlabs.com/upscaler#download)

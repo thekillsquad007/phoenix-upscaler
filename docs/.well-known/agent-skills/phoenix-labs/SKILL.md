@@ -16,9 +16,9 @@ Prices are real US dollars. Always tell the user what something costs before you
 
 - MCP server (Streamable HTTP): `https://api.phoenixlabs.space/mcp`
 - REST API: `https://api.phoenixlabs.space`, described at `https://api.phoenixlabs.space/openapi.json`
-- Human guide: `https://phoenixlabs.space/developers`
+- Human guide: `https://getphoenixlabs.com/developers`
 
-The MCP server needs sign-in. If your client supports MCP OAuth, connecting is one click: the user approves your app on https://phoenixlabs.space/connect and sets a spending limit. Otherwise ask the user for an **agent key** (`pak_…`), which they make in Phoenix Motion (https://phoenixlabs.space/motion-app.html: click the balance, then Agent keys) with a limit, and send it as `Authorization: Bearer pak_…` (or `?key=pak_…` on the MCP URL if the client only takes a URL). Never ask for the user's wallet key (`pmk_…`). Prices and quotes are free over the REST API without any key.
+The MCP server needs sign-in. If your client supports MCP OAuth, connecting is one click: the user approves your app on https://getphoenixlabs.com/connect and sets a spending limit. Otherwise ask the user for an **agent key** (`pak_…`), which they make in Phoenix Motion (https://getphoenixlabs.com/motion-app.html: click the balance, then Agent keys) with a limit, and send it as `Authorization: Bearer pak_…` (or `?key=pak_…` on the MCP URL if the client only takes a URL). Never ask for the user's wallet key (`pmk_…`). Prices and quotes are free over the REST API without any key.
 
 ## Make a clip (Phoenix Motion)
 
@@ -32,13 +32,13 @@ Good prompts are specific: "Slow push-in, wind moves through the trees, distant 
 
 ## Restore a video (Cloud Restore)
 
-1. Get the exact price with `quote_restore` (length in seconds, and the frame size if known). Standard starts at $2.99; Enhanced and Studio Max (Enhanced delivered at up to 4K) at $5.99.
+1. Get the exact price with `quote_restore` (length in seconds, and the frame size if known). Standard starts at $2.99; Enhanced and Studio Max (Enhanced delivered at up to 4K) at $4.99.
 2. Call `create_restore` with the file name, content type, duration and size. With an agent key it is paid from the balance now; with `pay_with: "checkout"` the user pays through a link instead.
 3. `PUT` the video to the returned `upload.url` with the given headers.
 4. Call `start_restore`. For a checkout job it returns `checkout_url` for the user to pay; the restore starts once they have.
 5. Poll `get_restore` until `status` is `done`, then give the user `download_url`.
 
-Limits: 2 GB per file; Standard up to 30 minutes, Enhanced and Studio Max up to 6 minutes per clip. The GPU checks the real length, so declare what the file really is.
+Limits: 2 GB per file; Standard up to 30 minutes, Enhanced and Studio Max up to 10 minutes per clip. The GPU checks the real length, so declare what the file really is.
 
 ## When money runs short
 

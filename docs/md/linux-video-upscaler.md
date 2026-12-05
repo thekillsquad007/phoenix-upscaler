@@ -1,7 +1,7 @@
 ---
 title: "AI video upscaler for Linux: your options | Phoenix Upscaler"
 description: "Topaz Video AI has no Linux version. The AI video upscalers that do run on Linux, free and paid, what each needs, and how they compare on old footage."
-url: https://phoenixlabs.space/linux-video-upscaler
+url: https://getphoenixlabs.com/linux-video-upscaler
 ---
 
 Linux
@@ -33,7 +33,7 @@ It works one frame at a time, with models trained mostly on still images and ani
 
 ## Phoenix Upscaler
 
-[Phoenix Upscaler](https://phoenixlabs.space/upscaler) ships as an AppImage. Its Linux version runs Generative mode: a video diffusion model that rebuilds texture in faces, fabric and hair instead of only sharpening edges, while a second, source-faithful pass keeps people looking like themselves. Before that it works out what each clip needs. It deinterlaces interlaced tape and DVD captures, and deblocks heavily compressed low-resolution clips before the detail model sees them. You pick a clip and a quality level, and it does the rest.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) ships as an AppImage. Its Linux version runs Generative mode: a video diffusion model that rebuilds texture in faces, fabric and hair instead of only sharpening edges, while a second, source-faithful pass keeps people looking like themselves. Before that it works out what each clip needs. It deinterlaces interlaced tape and DVD captures, and deblocks heavily compressed low-resolution clips before the detail model sees them. You pick a clip and a quality level, and it does the rest.
 
 - **Graphics card:** AMD Radeon RX 6000 series or newer, or NVIDIA, with 8 GB of video memory or more.
 - **Setup:** the first time, the app downloads its own Python environment, PyTorch (ROCm or CUDA) and the model, about 25 GB, in 30 to 90 minutes. Nothing needs root. If your account isn't allowed to use the GPU for compute yet, the app shows the one command that fixes it.
@@ -74,7 +74,7 @@ ffmpeg -i lowres.mp4 \
   -c:v libx264 -crf 12 -preset fast -c:a copy lowres_clean.mp4
 ```
 
-The [deinterlacing guide](https://phoenixlabs.space/deinterlace-video) and the [low-resolution guide](https://phoenixlabs.space/upscale-low-resolution-video) explain each filter.
+The [deinterlacing guide](https://getphoenixlabs.com/deinterlace-video) and the [low-resolution guide](https://getphoenixlabs.com/upscale-low-resolution-video) explain each filter.
 
 ## Getting the GPU working
 
@@ -102,12 +102,12 @@ It ships as an AppImage, so there's nothing to install system-wide. It's built a
 
 ### Does upscaling work on Linux without a graphics card?
 
-Only slowly. Plain resizing in ffmpeg works on any CPU, and some AI tools have CPU modes, but a minute of video can take hours. Phoenix's Linux version needs an AMD or NVIDIA card with 8 GB or more. Without one, [Phoenix Cloud Restore](https://phoenixlabs.space/studio) runs the same restoration in a browser.
+Only slowly. Plain resizing in ffmpeg works on any CPU, and some AI tools have CPU modes, but a minute of video can take hours. Phoenix's Linux version needs an AMD or NVIDIA card with 8 GB or more. Without one, [Phoenix Cloud Restore](https://getphoenixlabs.com/studio) runs the same restoration in a browser.
 
-Related: [AI upscaling on an AMD Radeon](https://phoenixlabs.space/ai-video-upscaling-amd-gpu) · [Topaz Video AI alternative](https://phoenixlabs.space/topaz-video-ai-alternative) · [Deinterlacing video](https://phoenixlabs.space/deinterlace-video) · [Upscaling a DVD to HD](https://phoenixlabs.space/upscale-dvd-to-hd) · [How to restore old video](https://phoenixlabs.space/restore-old-video) · [Phoenix Upscaler guide](https://phoenixlabs.space/upscaler-guide)
+Related: [AI upscaling on an AMD Radeon](https://getphoenixlabs.com/ai-video-upscaling-amd-gpu) · [Topaz Video AI alternative](https://getphoenixlabs.com/topaz-video-ai-alternative) · [Deinterlacing video](https://getphoenixlabs.com/deinterlace-video) · [Upscaling a DVD to HD](https://getphoenixlabs.com/upscale-dvd-to-hd) · [How to restore old video](https://getphoenixlabs.com/restore-old-video) · [Phoenix Upscaler guide](https://getphoenixlabs.com/upscaler-guide)
 
 ## Try it on your own machine
 
 Download the AppImage, run the free version on a 60-second clip, and see whether your card and distribution are happy before you spend anything.
 
-[Download Phoenix](https://phoenixlabs.space/upscaler#download)
+[Download Phoenix](https://getphoenixlabs.com/upscaler#download)

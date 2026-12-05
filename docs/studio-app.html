@@ -12,7 +12,7 @@
   <link rel="apple-touch-icon" href="assets/brand/products/upscaler-touch.png" />
   <meta name="theme-color" content="#0b0c0e" />
   <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=f0bb2559" />
+  <link rel="stylesheet" href="styles.css?v=f7167d79" />
   <link rel="stylesheet" href="studio-app.css?v=4537be02" />
 </head>
 <body class="studio-body"><!--email_off-->
@@ -52,7 +52,7 @@
         <!-- New job -->
         <div id="tab-new" class="tab-panel">
           <h1>New restore</h1>
-          <p class="muted">Photo or video. Pick a quality. We’ll show the price in dollars before you pay.</p>
+          <p class="muted">Photo or video. Videos have a quality to pick; a photo is a flat $1.49. You see the price in dollars before you pay.</p>
 
           <div class="dropzone" id="dropzone">
             <input type="file" id="fileInput" accept="image/*,video/*" hidden />
@@ -64,7 +64,7 @@
           </div>
 
           <div class="controls-row">
-            <label class="field">
+            <label class="field" id="qualityField">
               Quality
               <select id="quality">
                 <option value="standard">Standard — denoise &amp; upscale 2×</option>
@@ -122,7 +122,7 @@
             <article class="card">
               <h3>Billing</h3>
               <p class="muted">No credit balance. Each job is a normal card charge with a receipt.</p>
-              <p class="fine-print">Secure checkout by Lemon Squeezy. Failed jobs are refunded automatically.</p>
+              <p class="fine-print">Secure checkout by Creem. Failed jobs are refunded automatically.</p>
             </article>
           </div>
         </div>
@@ -131,7 +131,7 @@
   </div>
 
   <div id="toast" class="toast hidden"></div>
-  <script src="site.js?v=a8b919db"></script>
-  <script src="studio-app.js?v=b5aff38d"></script>
+  <script src="site.js?v=3ce16d14"></script>
+  <script src="studio-app.js?v=029d7a32"></script>
 <!--/email_off--></body>
 </html>

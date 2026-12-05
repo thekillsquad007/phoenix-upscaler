@@ -1,20 +1,20 @@
 ---
 title: "Refund Policy | Phoenix Labs"
 description: "Phoenix Labs refund policy: a 14-day refund on the desktop app, and automatic refunds for cloud jobs that fail."
-url: https://phoenixlabs.space/refund
+url: https://getphoenixlabs.com/refund
 ---
 
 # Refund Policy
 
-Last updated 21 November 2026.
+Last updated 27 November 2026.
 
 ## Phoenix Upscaler ($129, Business $299)
 
 If Phoenix Upscaler doesn’t work for you, email us within **14 days** of purchase for a full refund. This covers the personal and the Business licence. There’s a free trial on short clips so you can confirm it runs on your machine before buying, but we’ll still honour the 14-day window if something goes wrong.
 
-## Phoenix Editor ($99, then optional $49 a year)
+## Phoenix Editor ($99)
 
-If Phoenix Editor doesn’t work for you, email us within **14 days** of purchase for a full refund. The same 14 days apply to each yearly renewal. You can turn renewal off at any time and keep using the version you have.
+If Phoenix Editor doesn’t work for you, email us within **14 days** of purchase for a full refund.
 
 ## Phoenix Motion desktop ($49 for two years)
 
@@ -39,6 +39,6 @@ If Phoenix Local AI doesn’t work for you, email us within **14 days** of purch
 
 ## How to request a refund
 
-Email [support@phoenixlabs.space](mailto:support@phoenixlabs.space) with your purchase receipt or the email you used. Purchases are processed by Lemon Squeezy (our Merchant of Record), and refunds are issued through it to your original payment method.
+Email [support@phoenixlabs.space](mailto:support@phoenixlabs.space) with your purchase receipt or the email you used. Purchases are processed by Creem, our Merchant of Record, and refunds are issued through it to your original payment method. For purchases made before 25 November 2026 through Lemon Squeezy, email us and we will sort out the refund.
 
-[← Back to Phoenix Labs](https://phoenixlabs.space/)
+[← Back to Phoenix Labs](https://getphoenixlabs.com/)

@@ -3,15 +3,15 @@
   "host": {
     "displayName": "Phoenix Labs",
     "identifier": "phoenixlabs.space",
-    "documentationUrl": "https://phoenixlabs.space/developers",
-    "logoUrl": "https://phoenixlabs.space/assets/brand/phoenix-mark.png"
+    "documentationUrl": "https://getphoenixlabs.com/developers",
+    "logoUrl": "https://getphoenixlabs.com/assets/brand/phoenix-mark.png"
   },
   "entries": [
     {
       "identifier": "urn:air:phoenixlabs.space:mcp:phoenix-labs",
       "displayName": "Phoenix Labs MCP server",
       "type": "application/mcp-server-card+json",
-      "url": "https://phoenixlabs.space/.well-known/mcp/server-card.json",
+      "url": "https://getphoenixlabs.com/.well-known/mcp/server-card.json",
       "description": "Restore old video and turn still images into video clips with sound; paid tools spend a prepaid balance through capped agent keys, or USDC over x402.",
       "tags": [
         "video",
@@ -43,7 +43,7 @@
       "identifier": "urn:air:phoenixlabs.space:skill:phoenix-labs",
       "displayName": "Phoenix Labs agent skill",
       "type": "application/ai-skill+md",
-      "url": "https://phoenixlabs.space/.well-known/agent-skills/phoenix-labs/SKILL.md",
+      "url": "https://getphoenixlabs.com/.well-known/agent-skills/phoenix-labs/SKILL.md",
       "description": "How an agent restores video and makes clips with Phoenix, and pays for them on a user's behalf.",
       "representativeQueries": [
         "how do I restore a video for a user with Phoenix",
@@ -54,7 +54,7 @@
       "identifier": "urn:air:phoenixlabs.space:docs:llms",
       "displayName": "Phoenix Labs llms.txt",
       "type": "text/markdown",
-      "url": "https://phoenixlabs.space/llms.txt",
+      "url": "https://getphoenixlabs.com/llms.txt",
       "description": "Plain-language facts about Phoenix Labs' products, prices, limits and policies. The full text of every page is at /llms-full.txt.",
       "representativeQueries": [
         "what does Phoenix Labs make",

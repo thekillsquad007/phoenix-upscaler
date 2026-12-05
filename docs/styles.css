@@ -438,6 +438,24 @@ p { margin: 0 0 1em; }
 }
 .foot-legal a { color: var(--ink-faint); text-decoration: none; }
 .foot-legal a:hover { color: var(--ink); }
+.foot-news { margin-top: 18px; max-width: 34ch; }
+.foot-news label { display: block; color: var(--ink-faint); font-size: 14px; margin-bottom: 8px; }
+.foot-news-row { display: flex; gap: 8px; }
+.foot-news input[type=email] { flex: 1; min-width: 0; font: inherit; font-size: 14.5px; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); background: transparent; color: var(--ink); }
+.foot-news button { font: inherit; font-size: 14px; font-weight: 600; padding: 8px 14px; border: 0; border-radius: 8px; background: var(--accent, #e8732c); color: #fff; cursor: pointer; }
+.foot-news input:focus-visible, .foot-news button:focus-visible { outline: 2px solid var(--accent, #e8732c); outline-offset: 2px; }
+.foot-news .hp { position: absolute; left: -9999px; width: 1px; height: 1px; }
+.foot-news-msg { margin: 8px 0 0; font-size: 13.5px; color: var(--ink-dim); min-height: 1em; }
+.foot-badges {
+  max-width: var(--max); margin: 0 auto; padding: 14px 28px;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px;
+  border-top: 1px solid var(--line);
+}
+.foot-badges a { display: inline-flex; opacity: 0.55; filter: grayscale(1); transition: opacity .2s, filter .2s; }
+.foot-badges a:hover, .foot-badges a:focus-visible { opacity: 1; filter: none; }
+.foot-badges img { height: 26px; width: auto; }
+.foot-badges .foot-badge-text { color: var(--ink-faint); font-size: 13px; text-decoration: none; }
+@media (max-width: 560px) { .foot-badges { padding-inline: 16px; } }
 /* Older pages' single-line footer. */
 .foot {
   max-width: var(--max); margin: 0 auto; padding: 30px 28px 50px;

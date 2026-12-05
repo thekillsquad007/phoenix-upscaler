@@ -1,161 +1,161 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://phoenixlabs.space/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <loc>https://getphoenixlabs.com/</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://phoenixlabs.space/upscaler</loc>
+    <loc>https://getphoenixlabs.com/upscaler</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://phoenixlabs.space/studio</loc>
+    <loc>https://getphoenixlabs.com/studio</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://phoenixlabs.space/motion</loc>
+    <loc>https://getphoenixlabs.com/motion</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://phoenixlabs.space/motion-desktop</loc>
+    <loc>https://getphoenixlabs.com/motion-desktop</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://phoenixlabs.space/editor</loc>
+    <loc>https://getphoenixlabs.com/editor</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://phoenixlabs.space/local-ai</loc>
+    <loc>https://getphoenixlabs.com/local-ai</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://phoenixlabs.space/restore-old-video</loc>
+    <loc>https://getphoenixlabs.com/restore-old-video</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://getphoenixlabs.com/vhs-restoration-software</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://getphoenixlabs.com/old-phone-video</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://phoenixlabs.space/vhs-restoration-software</loc>
+    <loc>https://getphoenixlabs.com/topaz-video-ai-alternative</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://getphoenixlabs.com/developers</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://phoenixlabs.space/old-phone-video</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://phoenixlabs.space/topaz-video-ai-alternative</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://phoenixlabs.space/developers</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://phoenixlabs.space/upscaler-guide</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://getphoenixlabs.com/upscaler-guide</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://phoenixlabs.space/editor-guide</loc>
+    <loc>https://getphoenixlabs.com/editor-guide</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://phoenixlabs.space/about</loc>
+    <loc>https://getphoenixlabs.com/about</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://phoenixlabs.space/privacy</loc>
+    <loc>https://getphoenixlabs.com/privacy</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://phoenixlabs.space/terms</loc>
+    <loc>https://getphoenixlabs.com/terms</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://phoenixlabs.space/affiliates</loc>
+    <loc>https://getphoenixlabs.com/affiliates</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://phoenixlabs.space/refund</loc>
+    <loc>https://getphoenixlabs.com/refund</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://phoenixlabs.space/animate-old-photos</loc>
+    <loc>https://getphoenixlabs.com/animate-old-photos</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://phoenixlabs.space/wan-2-2-8gb-gpu</loc>
+    <loc>https://getphoenixlabs.com/wan-2-2-8gb-gpu</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://phoenixlabs.space/upscale-low-resolution-video</loc>
+    <loc>https://getphoenixlabs.com/upscale-low-resolution-video</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://phoenixlabs.space/ai-video-upscaling-amd-gpu</loc>
+    <loc>https://getphoenixlabs.com/ai-video-upscaling-amd-gpu</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://phoenixlabs.space/deinterlace-video</loc>
+    <loc>https://getphoenixlabs.com/deinterlace-video</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://phoenixlabs.space/upscale-dvd-to-hd</loc>
+    <loc>https://getphoenixlabs.com/upscale-dvd-to-hd</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://phoenixlabs.space/linux-video-upscaler</loc>
+    <loc>https://getphoenixlabs.com/linux-video-upscaler</loc>
     <lastmod>2026-11-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://phoenixlabs.space/acceptable-use</loc>
+    <loc>https://getphoenixlabs.com/acceptable-use</loc>
     <lastmod>2026-11-21</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>

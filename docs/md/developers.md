@@ -1,7 +1,7 @@
 ---
 title: "Phoenix for AI agents: MCP server, API and agent keys"
 description: "Let Claude, ChatGPT, Cursor or your own code restore old video and make clips with Phoenix, paid from a balance you control with a capped agent key."
-url: https://phoenixlabs.space/developers
+url: https://getphoenixlabs.com/developers
 ---
 
 For AI agents and developers
@@ -31,13 +31,13 @@ https://api.phoenixlabs.space/mcp
 
 1. **Add it as a connector** (in Claude or ChatGPT, a custom connector in settings) and click *Connect*.
 2. **Approve it on Phoenix.** A Phoenix page opens showing which app is asking and where it will send you back to. Set a spending limit, say $10, and click *Allow*. If this browser has no Phoenix balance yet, the page makes one.
-3. **Add money when you need to**, in [Phoenix Motion](https://phoenixlabs.space/motion-app) or from a top-up link the assistant gives you.
+3. **Add money when you need to**, in [Phoenix Motion](https://getphoenixlabs.com/motion-app) or from a top-up link the assistant gives you.
 
 The connection shows up in Phoenix Motion under your balance, then *Agent keys*, marked as a connected app. Revoke it there to disconnect the app at once.
 
 ## Or use an agent key
 
-For apps and scripts that don't sign in: click your balance in [Phoenix Motion](https://phoenixlabs.space/motion-app), then *Agent keys*, set a limit, and copy the `pak_…` key it shows (you see it only once). Then connect with one of these.
+For apps and scripts that don't sign in: click your balance in [Phoenix Motion](https://getphoenixlabs.com/motion-app), then *Agent keys*, set a limit, and copy the `pak_…` key it shows (you see it only once). Then connect with one of these.
 
 ### Claude Code
 
@@ -110,7 +110,7 @@ Assistants that hold their own crypto wallet can add money to the balance themse
 
 - **Over MCP:** call `top_up_with_usdc`. It answers with the payment terms; sign the USDC transfer and call it again with the payment in `_meta["x402/payment"]`.
 - **Over HTTP:** `POST /wallet/topup/crypto` with `{"amount_cents": 500}` answers `402` with the terms in the `PAYMENT-REQUIRED` header. Send the same request again with the signed payment in `PAYMENT-SIGNATURE`. Any x402 client library does this for you.
-- **In the browser:** people can pay the same way from *Add balance* in [Phoenix Motion](https://phoenixlabs.space/motion-app), with MetaMask, Coinbase Wallet or Rabby.
+- **In the browser:** people can pay the same way from *Add balance* in [Phoenix Motion](https://getphoenixlabs.com/motion-app), with MetaMask, Coinbase Wallet or Rabby.
 
 We credit a payment only after reading the transfer back from the Base network ourselves. USDC payments go straight to Phoenix Labs, not through our card processor, and unused USDC balance is refunded in USDC to the address that paid.
 
@@ -179,4 +179,4 @@ Not yet. Phoenix Upscaler and Phoenix Editor run on your own computer; the API c
 
 Add a few dollars of balance, set a limit you're comfortable with, and connect your assistant.
 
-[Open Phoenix Motion](https://phoenixlabs.space/motion-app)
+[Open Phoenix Motion](https://getphoenixlabs.com/motion-app)

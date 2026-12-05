@@ -1,10 +1,10 @@
 ---
 title: "Phoenix Upscaler: the AI video upscaler you pay for once"
 description: "Restore and upscale old video on your own PC: tapes, DVDs, film scans and old phone clips. Removes noise, fixes interlacing, rebuilds detail. $129 once."
-url: https://phoenixlabs.space/upscaler
+url: https://getphoenixlabs.com/upscaler
 ---
 
-![](https://phoenixlabs.space/assets/brand/products/upscaler-mark-96.png)
+![](https://getphoenixlabs.com/assets/brand/products/upscaler-mark-96.png)
 
 Phoenix Upscaler
 
@@ -14,7 +14,7 @@ Tapes, DVDs, film scans, and the phone videos you shot in 2012 that looked fine 
 
 It runs on your own computer. The footage never leaves it.
 
-[Get Phoenix, $129](https://phoenixlabs.space/upscaler#price) [Watch a before & after](https://phoenixlabs.space/upscaler#proof)
+[Get Phoenix, $129](https://getphoenixlabs.com/upscaler#price) [Watch a before & after](https://getphoenixlabs.com/upscaler#proof)
 
 One payment. Every update included. Try it free on 60-second clips first.
 
@@ -24,7 +24,7 @@ Drag across it. A 1952 home movie, restored with Phoenix Enhanced.
 
 **No subscription.** Pay once, keep it.
 
-**Runs on your own GPU.** NVIDIA or AMD. No gaming PC? Use the [cloud studio](https://phoenixlabs.space/studio).
+**Runs on your own GPU.** NVIDIA or AMD. No gaming PC? Use the [cloud studio](https://getphoenixlabs.com/studio).
 
 ## Watch it restore a home movie
 
@@ -52,7 +52,7 @@ VHS, Hi8, MiniDV, wedding DVDs. Interlaced, noisy, colour-bled. Deinterlacing an
 
 Old uploads, gameplay captures, screen recordings, webcam footage. Anything that was fine on a 2012 monitor and is not fine on a 4K television.
 
-What it will not do is invent a picture that was never recorded. Footage that is genuinely out of focus stays out of focus. Phoenix rebuilds detail that compression and tape destroyed, which is a different problem and a solvable one. [See the full guide](https://phoenixlabs.space/upscaler-guide).
+What it will not do is invent a picture that was never recorded. Footage that is genuinely out of focus stays out of focus. Phoenix rebuilds detail that compression and tape destroyed, which is a different problem and a solvable one. [See the full guide](https://getphoenixlabs.com/upscaler-guide).
 
 ## Two ways to run it
 
@@ -64,7 +64,7 @@ For gaming PC owners
 
 Install it, drag in your footage, and restore as much as you like: forever, with no per-clip cost. Everything runs on your own graphics card, so nothing ever leaves your computer. Best if you've got a backlog to get through, or you just don't want your footage touching the internet.
 
-[Get the desktop app](https://phoenixlabs.space/upscaler#price)
+[Get the desktop app](https://getphoenixlabs.com/upscaler#price)
 
 For everyone else
 
@@ -72,7 +72,7 @@ For everyone else
 
 Works from a Mac, a laptop, a Chromebook, even a phone — no gaming PC, no install. Upload a clip, see the exact price in dollars before you pay, and download the result. Datacenter GPUs mean the heaviest detail-rebuilding modes run here without a 16 GB card of your own. Best for an occasional clip or if you don't own a gaming PC.
 
-[Open the cloud studio](https://phoenixlabs.space/studio)
+[Open the cloud studio](https://getphoenixlabs.com/studio)
 
 ## The same clip, twice
 
@@ -82,13 +82,13 @@ Straight off the film
 
 After Phoenix Enhanced
 
-![Restored frame from a 1952 home movie, sharp and clean](https://phoenixlabs.space/assets/demo/enh_a_3.webp)
+![Restored frame from a 1952 home movie, sharp and clean](https://getphoenixlabs.com/assets/demo/enh_a_3.webp)
 
-![Original frame from the same 1952 film, soft and faded](https://phoenixlabs.space/assets/demo/enh_b_3.webp)
+![Original frame from the same 1952 film, soft and faded](https://getphoenixlabs.com/assets/demo/enh_b_3.webp)
 
-![Restored frame from a 1952 home movie, sharp and clean](https://phoenixlabs.space/assets/demo/enh_a_13.webp)
+![Restored frame from a 1952 home movie, sharp and clean](https://getphoenixlabs.com/assets/demo/enh_a_13.webp)
 
-![Original frame from the same 1952 film, soft and faded](https://phoenixlabs.space/assets/demo/enh_b_13.webp)
+![Original frame from the same 1952 film, soft and faded](https://getphoenixlabs.com/assets/demo/enh_b_13.webp)
 
 Footage: *Texas Farm Family* (1952), public domain, via the Prelinger Archives. Restored with Phoenix Enhanced.
 
@@ -100,13 +100,13 @@ Straight off the film
 
 After Phoenix Enhanced
 
-![Restored frame from a 1938 home movie, sharp and clean](https://phoenixlabs.space/assets/demo/enh38_a_1_crop.webp)
+![Restored frame from a 1938 home movie, sharp and clean](https://getphoenixlabs.com/assets/demo/enh38_a_1_crop.webp)
 
-![Original frame from the same 1938 film, soft and faded](https://phoenixlabs.space/assets/demo/enh38_b_1_fresh.webp)
+![Original frame from the same 1938 film, soft and faded](https://getphoenixlabs.com/assets/demo/enh38_b_1_fresh.webp)
 
-![Restored frame from a 1938 home movie, sharp and clean](https://phoenixlabs.space/assets/demo/enh38_a_2_crop.webp)
+![Restored frame from a 1938 home movie, sharp and clean](https://getphoenixlabs.com/assets/demo/enh38_a_2_crop.webp)
 
-![Original frame from the same 1938 film, soft and faded](https://phoenixlabs.space/assets/demo/enh38_b_2_fresh.webp)
+![Original frame from the same 1938 film, soft and faded](https://getphoenixlabs.com/assets/demo/enh38_b_2_fresh.webp)
 
 Footage: *Ivan Besse collection, Britton, South Dakota* (1938–39), public domain, via the Prelinger Archives. Restored with Phoenix Enhanced.
 
@@ -146,9 +146,9 @@ $129once
 - Install on 3 of your own computers.
 - Works offline once activated.
 
-[Buy Phoenix, $129](https://phoenixlabs.space/upscaler#download) [Or try it free first](https://phoenixlabs.space/upscaler#download)
+[Buy Phoenix, $129](https://getphoenixlabs.com/upscaler#download) [Or try it free first](https://getphoenixlabs.com/upscaler#download)
 
-Card payment handled by Lemon Squeezy. Your key arrives by email immediately.
+Card payment handled by Creem. Your key arrives by email immediately.
 
 ### Restoring footage for clients?
 
@@ -179,13 +179,13 @@ Phoenix leans on the GPU for the actual restoration work, so what matters most i
 | OS | Windows 10/11 (64-bit) or Linux | |
 | Storage | Free space roughly equal to your source footage, plus about 25 GB for Generative | |
 
-On Windows, Enhanced runs on any modern graphics card. Generative, the deepest detail reconstruction, needs an 8 GB+ NVIDIA card on Windows, or on AMD an RX 7800 XT, RX 7900 or RX 9000 series card, and an 8 GB+ AMD (RX 6000 or newer) or NVIDIA card on Linux, after a one-time setup the app runs for you. Below that, or on a Mac? The [cloud studio](https://phoenixlabs.space/studio) does the same restoration on our GPUs with no hardware requirements at all. More on Radeon cards in [AI video upscaling on AMD](https://phoenixlabs.space/ai-video-upscaling-amd-gpu).
+On Windows, Enhanced runs on any modern graphics card. Generative, the deepest detail reconstruction, needs an 8 GB+ NVIDIA card on Windows, or on AMD an RX 7800 XT, RX 7900 or RX 9000 series card, and an 8 GB+ AMD (RX 6000 or newer) or NVIDIA card on Linux, after a one-time setup the app runs for you. Below that, or on a Mac? The [cloud studio](https://getphoenixlabs.com/studio) does the same restoration on our GPUs with no hardware requirements at all. More on Radeon cards in [AI video upscaling on AMD](https://getphoenixlabs.com/ai-video-upscaling-amd-gpu).
 
 ## Don't have a gaming PC?
 
-No install, no waiting on a download — [the cloud studio](https://phoenixlabs.space/studio) does the same restoration on our GPUs. Upload, see the exact price, pay for that one clip.
+No install, no waiting on a download — [the cloud studio](https://getphoenixlabs.com/studio) does the same restoration on our GPUs. Upload, see the exact price, pay for that one clip.
 
-[Upload a clip now](https://phoenixlabs.space/studio-app)
+[Upload a clip now](https://getphoenixlabs.com/studio-app)
 
 ## Questions
 
@@ -227,4 +227,4 @@ Depends on your source. Most VHS is 4:3, so a 4K pass lands around 2880×2160 �
 
 ## Give your old footage a second life
 
-[Get Phoenix, $129](https://phoenixlabs.space/upscaler#price)
+[Get Phoenix, $129](https://getphoenixlabs.com/upscaler#price)

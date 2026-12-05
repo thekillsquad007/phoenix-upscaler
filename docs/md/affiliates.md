@@ -1,7 +1,7 @@
 ---
 title: "Affiliate Program | Phoenix Labs"
-description: "Earn 35% of every Phoenix Upscaler sale you send us, $45 on a $129 licence. Instant approval, 60-day tracking, paid out by Lemon Squeezy."
-url: https://phoenixlabs.space/affiliates
+description: "Earn 35% of every Phoenix Upscaler sale you send us, $45 on a $129 licence. Quick approval, 60-day tracking, paid out through Creem."
+url: https://getphoenixlabs.com/affiliates
 ---
 
 Affiliates
@@ -10,9 +10,9 @@ Affiliates
 
 Phoenix Upscaler restores old video on the buyer's own PC for $129, once. There's no subscription to talk anyone into, and it's an easy thing to show: a before and after sells it in ten seconds. You get $45 for every licence sold through your link.
 
-Last updated 9 November 2026.
+Last updated 27 November 2026.
 
-[Join the program](https://phoenixlabss.lemonsqueezy.com/affiliates)
+[Join the program](https://affiliates.creem.io/join/phoenixlabs)
 
 ## What you earn
 
@@ -20,16 +20,16 @@ Last updated 9 November 2026.
 | --- | --- | --- |
 | Phoenix Upscaler | $129 once | 35%, about $45 |
 | Phoenix Upscaler Business | $299 once | 30%, about $90 |
-| Phoenix Editor | $99 first year, then $49 a year | 25% of the first payment |
+| Phoenix Editor | $99 once | 25% of the first payment |
 
 Commission is worked out on the price before sales tax.
 
 ## How it works
 
-- **Sign up on Lemon Squeezy.** They're our payment provider and run the program. Approval is instant and you get your own link straight away.
-- **Share the link.** It adds `?aff=` and your code to a phoenixlabs.space address. You can put that on the end of any page here, so you can link to the guide that fits your video, not just the home page.
+- **Join on Creem.** They're our payment provider and run the program. Apply with the button above; we approve real channels and sites quickly, and you get your own link once you're in.
+- **Share the link.** It sends people to the Phoenix Upscaler page and remembers that they came from you.
 - **Get credit for 60 days.** If someone clicks your link and buys within 60 days, the sale is yours. If they clicked someone else's link after yours, it goes to the last one.
-- **Get paid by Lemon Squeezy.** Your balance and every sale are in your affiliate dashboard, and Lemon Squeezy pays you directly once you pass $10.
+- **Get paid through Creem.** Your balance and every sale are in your affiliate dashboard, and Creem pays you directly.
 
 ## Who it fits
 
@@ -51,7 +51,7 @@ The biggest group of buyers isn't tape collectors. It's people with blurry phone
 
 Please don't promise more than it does. It makes old video much clearer, but it won't turn a 240p clip into true 4K, and buyers who were promised that ask for refunds.
 
-For footage, use any before and after on [the Upscaler page](https://phoenixlabs.space/upscaler), or email us for vertical before-and-after clips made for Shorts, Reels and TikTok.
+For footage, use any before and after on [the Upscaler page](https://getphoenixlabs.com/upscaler), or email us for vertical before-and-after clips made for Shorts, Reels and TikTok.
 
 ## Rules
 
@@ -78,7 +78,7 @@ No. Self-referrals are removed. If you want a licence for yourself, just buy it 
 
 ### Do purchases made inside the app count?
 
-Only purchases on phoenixlabs.space are tracked. Send people to the website, not straight to the download.
+Only purchases on getphoenixlabs.com are tracked. Send people to the website, not straight to the download.
 
 ### Is Cloud Restore or Phoenix Motion included?
 
@@ -86,6 +86,6 @@ Not yet. Those are paid per job, and the program covers the desktop licences abo
 
 ## Start sharing
 
-Sign up takes a minute. Questions, or want clips for a video? [support@phoenixlabs.space](mailto:support@phoenixlabs.space)
+Applying takes a minute. Questions, or want clips for a video? [support@phoenixlabs.space](mailto:support@phoenixlabs.space)
 
-[Join the program](https://phoenixlabss.lemonsqueezy.com/affiliates)
+[Join the program](https://affiliates.creem.io/join/phoenixlabs)

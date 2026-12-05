@@ -1,10 +1,10 @@
 ---
 title: "Phoenix Motion desktop: image to video on your own GPU"
 description: "Make image-to-video clips on your own PC: 8 GB NVIDIA and AMD Radeon cards, unlimited clips, HD finish, nothing uploaded. Free trial, then $49 for two years."
-url: https://phoenixlabs.space/motion-desktop
+url: https://getphoenixlabs.com/motion-desktop
 ---
 
-![](https://phoenixlabs.space/assets/brand/products/motion-mark-96.png)
+![](https://getphoenixlabs.com/assets/brand/products/motion-mark-96.png)
 
 Phoenix Motion desktop · image to video on your PC
 
@@ -12,7 +12,7 @@ Phoenix Motion desktop · image to video on your PC
 
 Drop in a still, say what should happen, and your PC makes a five-second clip. It runs on the card most people already have: 8 GB, NVIDIA or AMD. No cloud, no per-clip price, and nothing leaves your computer. Queue up a batch before bed and wake up to a folder of takes.
 
-[Download the free trial](https://api.phoenixlabs.space/download/motion-desktop) [$49 for two years](https://phoenixlabs.space/motion-desktop#price)
+[Download the free trial](https://api.phoenixlabs.space/download/motion-desktop) [$49 for two years](https://getphoenixlabs.com/motion-desktop#price)
 
 Windows 10 and 11, 64-bit. The trial makes unlimited 480p clips with a small mark in the corner.
 
@@ -48,7 +48,7 @@ Images and clips never leave your PC. The app only goes online to download its e
 
 Desktop engine, HD finish, first take: “Slow cinematic push-in toward the house. Wind moves through the dry grass.”
 
-    ![The same frame, left as the model makes it and scaled up, right after the HD finish: the roofline, chimney and antenna are crisper](https://phoenixlabs.space/assets/motion-desktop/hd-finish.jpg)
+    ![The same frame, left as the model makes it and scaled up, right after the HD finish: the roofline, chimney and antenna are crisper](https://getphoenixlabs.com/assets/motion-desktop/hd-finish.jpg)
 
 A close crop of that clip. Left: the model's 480p frame scaled up to 1080p. Right: the same frame with the HD finish.
 
@@ -63,7 +63,7 @@ A close crop of that clip. Left: the model's 480p frame scaled up to 1080p. Righ
 | System | Windows 10 or 11, 64-bit |
 | Not yet | GTX and RTX 20-series, Radeon RX 7600 and RX 6000, Intel Arc, macOS, Linux |
 
-A five-second clip takes about eight minutes on a Radeon RX 7800 XT, HD finish included. 720p clips need a card with 12 GB or more. The app checks your card when it opens and tells you plainly if it can't run it. If yours isn't on the list, [Phoenix Motion online](https://phoenixlabs.space/motion) makes clips on our GPUs, from $0.59 each, with sound. How a 14B model fits on an 8 GB card: [our engineering notes](https://phoenixlabs.space/wan-2-2-8gb-gpu).
+A five-second clip takes about eight minutes on a Radeon RX 7800 XT, HD finish included. 720p clips need a card with 12 GB or more. The app checks your card when it opens and tells you plainly if it can't run it. If yours isn't on the list, [Phoenix Motion online](https://getphoenixlabs.com/motion) makes clips on our GPUs, from $0.59 each, with sound. How a 14B model fits on an 8 GB card: [our engineering notes](https://getphoenixlabs.com/wan-2-2-8gb-gpu).
 
 ## How it works
 
@@ -97,9 +97,9 @@ $49for two years
 - HD finish and batches, of course.
 - Every update and model improvement in those two years.
 
-[Buy, $49 for two years](https://api.phoenixlabs.space/buy/motion-desktop) [Or try it free first](https://phoenixlabs.space/motion-desktop#download)
+[Buy, $49 for two years](https://api.phoenixlabs.space/buy/motion-desktop) [Or try it free first](https://getphoenixlabs.com/motion-desktop#download)
 
-Card payment handled by Lemon Squeezy. Your key arrives by email straight away; paste it into the app's Settings.
+Card payment handled by Creem. Your key arrives by email straight away; paste it into the app's Settings.
 
 ### Try it first
 
@@ -107,7 +107,7 @@ The free trial isn't time-limited. It makes as many 480p clips as you like with 
 
 ### Desktop or online?
 
-The desktop app is for making a lot of clips without watching a balance. [Phoenix Motion online](https://phoenixlabs.space/motion) is faster (under a minute a clip), adds sound, and needs no graphics card, at $0.59 to $0.99 a clip. Plenty of people use both.
+The desktop app is for making a lot of clips without watching a balance. [Phoenix Motion online](https://getphoenixlabs.com/motion) is faster (under a minute a clip), adds sound, and needs no graphics card, at $0.59 to $0.99 a clip. Plenty of people use both.
 
 ### After two years
 
@@ -135,7 +135,7 @@ No. Your images and clips stay on your PC. The app goes online to download its e
 
 ### Do desktop clips have sound?
 
-Not yet. The desktop engine makes the picture only. [Phoenix Motion online](https://phoenixlabs.space/motion) makes sound in the same pass.
+Not yet. The desktop engine makes the picture only. [Phoenix Motion online](https://getphoenixlabs.com/motion) makes sound in the same pass.
 
 ### What can I make?
 

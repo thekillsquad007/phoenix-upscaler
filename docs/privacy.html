@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy | Phoenix Labs</title>
   <meta name="description" content="Phoenix Labs privacy policy: what the desktop apps and cloud services collect, how uploaded files are handled, and how long anything is kept." />
-  <link rel="canonical" href="https://phoenixlabs.space/privacy" />
+  <link rel="canonical" href="https://getphoenixlabs.com/privacy" />
   <meta name="robots" content="max-image-preview:large" />
   <meta property="og:site_name" content="Phoenix Labs" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Privacy Policy | Phoenix Labs" />
   <meta property="og:description" content="Phoenix Labs privacy policy: what the desktop apps and cloud services collect, how uploaded files are handled, and how long anything is kept." />
-  <meta property="og:url" content="https://phoenixlabs.space/privacy" />
-  <meta property="og:image" content="https://phoenixlabs.space/assets/social/phoenix-labs.jpg" />
+  <meta property="og:url" content="https://getphoenixlabs.com/privacy" />
+  <meta property="og:image" content="https://getphoenixlabs.com/assets/social/phoenix-labs.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Phoenix Labs" />
@@ -20,7 +20,7 @@
   <link rel="icon" href="assets/phoenix-icon.ico" sizes="any" />
   <meta name="theme-color" content="#0b0c0e" />
   <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=f0bb2559" />
+  <link rel="stylesheet" href="styles.css?v=f7167d79" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -32,13 +32,13 @@
             "@type": "ListItem",
             "position": 1,
             "name": "Phoenix Labs",
-            "item": "https://phoenixlabs.space/"
+            "item": "https://getphoenixlabs.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Privacy Policy",
-            "item": "https://phoenixlabs.space/privacy"
+            "item": "https://getphoenixlabs.com/privacy"
           }
         ]
       }
@@ -68,13 +68,13 @@
   <p>The desktop app processes your video entirely on your own computer — your footage never reaches us. The cloud studio only receives a file when you choose to upload one, uses it to run that single job, and deletes it shortly afterwards. We don’t sell your data.</p>
 
   <h2>Desktop app</h2>
-  <p>Restoration runs locally; your video files are never uploaded. To activate a licence, the app sends your licence key and a device identifier to our payment provider, Lemon Squeezy, to confirm the purchase and count activations. It does not send your files, their contents, or their filenames.</p>
+  <p>Restoration runs locally; your video files are never uploaded. To activate a licence, the app sends your licence key and a device identifier to our own licence server (api.phoenixlabs.space) to confirm the purchase and count activations. The first time a key bought through Creem is used, our server also confirms it with Creem. It does not send your files, their contents, or their filenames.</p>
 
   <h2>Cloud studio</h2>
   <ul>
     <li><strong>Your email</strong> — collected so we can attach a receipt to the job and let you return to it. We do not send marketing email.</li>
     <li><strong>Your uploaded file</strong> — stored only to run the restore and to let you download the result, then deleted automatically (typically within 48 hours). We do not view, share, or use it to train models.</li>
-    <li><strong>Payment details</strong> — entered directly with Lemon Squeezy, our Merchant of Record. We never see or store your card details.</li>
+    <li><strong>Payment details</strong> — entered directly with Creem, our Merchant of Record. We never see or store your card details.</li>
   </ul>
 
   <h2>Phoenix Motion</h2>
@@ -84,15 +84,15 @@
     <li><strong>USDC payments</strong>: your wallet address and the transaction are public on the Base blockchain. We keep them with the top-up so we can match refunds and answer support questions.</li>
     <li><strong>Connected apps</strong>: when you approve an app with “Connect Phoenix”, we store the app’s name and the addresses it asked to be sent back to, and one-way hashes of the tokens it holds. It never sees your wallet key or email.</li>
     <li><strong>Agent keys</strong>: we store a one-way hash of each key, the name you gave it, its limit, what it has spent and when it was last used, so you can see and revoke them.</li>
-    <li><strong>Your wallet key</strong>: kept in your browser. We store only a one-way hash of it. Your top-up receipt from Lemon Squeezy includes a link carrying the key, so you can reopen your balance from your email.</li>
-    <li><strong>Your email</strong>: given to Lemon Squeezy for the receipt when you top up, and kept with your balance so we can help if you contact us. We do not send marketing email.</li>
+    <li><strong>Your wallet key</strong>: kept in your browser. We store only a one-way hash of it. Your top-up receipt includes a link carrying the key, so you can reopen your balance from your email.</li>
+    <li><strong>Your email</strong>: given to Creem for the receipt when you top up, and kept with your balance so we can help if you contact us. We do not send marketing email.</li>
   </ul>
 
   <h2>Phoenix Local AI</h2>
   <ul>
     <li><strong>Your chats</strong>: stored only on your phone. With an on-device model they are never sent anywhere. If you add your own server or a cloud provider such as OpenRouter, your messages go from your phone straight to that service, under its own privacy policy; they do not pass through us.</li>
     <li><strong>Models</strong>: downloaded from Hugging Face when you pick one, so Hugging Face sees that download request.</li>
-    <li><strong>Your licence key</strong>: sent to Lemon Squeezy with your phone's maker and model name to activate it, and checked about once a week after that. Nothing else about you or your chats is sent.</li>
+    <li><strong>Your licence key</strong>: sent to our licence server with your phone's maker and model name to activate it, and checked about once a week after that. Nothing else about you or your chats is sent.</li>
     <li><strong>Updates</strong>: the version downloaded from our website asks GitHub for the latest version number about once a day, and downloads the update from GitHub if you choose to install it. Like any web request, this shows GitHub your IP address; nothing about you or your chats is sent. You can turn the check off in Settings. Store versions are updated by the store instead.</li>
     <li><strong>Reporting a reply</strong>: if you report an AI reply as offensive or harmful, the app sends us that one reply, the reason you picked and any note you wrote, so we can review it and choose safer models. Nothing else from your chats is sent. We keep a one-way hash of your IP address with the report, only to stop one connection flooding us with reports.</li>
     <li><strong>Google Play version</strong>: if you unlock the app with a Google Play purchase, Google handles the payment under its own privacy policy. The app asks the Play Store on your phone whether you own the unlock; we don't receive your payment or account details.</li>
@@ -100,13 +100,15 @@
   </ul>
 
   <h2>Payments</h2>
-  <p>Purchases (the desktop licences, Phoenix Local AI, each cloud job, and Phoenix Motion top-ups) are processed by <a href="https://www.lemonsqueezy.com/privacy" rel="noopener">Lemon Squeezy</a>, which acts as the Merchant of Record and handles billing, tax, and card data under its own privacy policy.</p>
+  <p>Purchases (the desktop licences, Phoenix Local AI, each cloud job, and Phoenix Motion top-ups) are processed by <a href="https://www.creem.io/privacy" rel="noopener">Creem</a>, which acts as the Merchant of Record and handles billing, tax, and card data under its own privacy policy.</p>
 
   <h2>Analytics</h2>
   <p>We may use privacy-preserving, cookie-free website analytics (aggregate page counts only) to understand traffic. This does not identify you or track you across other sites.</p>
+  <h2>Newsletter</h2>
+  <p>If you subscribe in the site footer, we keep your email address, the date and your country (from your connection) so we can send the newsletter, about once a month. We don't share it with anyone. Every email has a one-click unsubscribe link, or email support@phoenixlabs.space and we'll remove you.</p>
   <h2>Affiliate links</h2>
   <p>If you arrive through a partner&#39;s link (an address ending in <code>?via=</code> and a code), your browser keeps that code in local storage for 60 days, and it is passed to checkout if you buy Phoenix Upscaler. We then tell our affiliate platform, Klibon, about that purchase only: the code, the amount before tax, an order and customer number, and your email address, which Klibon stores as a hash and uses to stop people referring themselves. Purchases that didn&#39;t come through a partner&#39;s link are never sent. Clearing your browser&#39;s site data removes the code.</p>
-  <p>Partners in our main <a href="/affiliates">affiliate program</a> use links ending in <code>?aff=</code>. Only when you arrive through one of those (or came through one earlier) does the page load Lemon Squeezy&#39;s affiliate script. It records the visit with Lemon Squeezy so the partner is credited, sets a cookie called <code>ls_aff_ref</code>, and uses a browser fingerprint to recognise the same visit; <a href="https://www.lemonsqueezy.com/privacy">Lemon Squeezy&#39;s privacy policy</a> covers that data. Visitors who didn&#39;t come through such a link never load it.</p>
+  <p>Partners in our <a href="/affiliates">affiliate program</a> use links with their own code. When you arrive through one, the page keeps that code in your browser for 60 days and sends it with a purchase so the partner is credited. No third-party script is loaded and no cookie is set.</p>
   <p>Some pages have a walkthrough video hosted on YouTube. The page shows our own picture of it and contacts YouTube only when you press play; from then on, <a href="https://policies.google.com/privacy">Google's privacy policy</a> covers that video.</p>
 
   <h2>Your choices</h2>
@@ -122,15 +124,15 @@
   <div class="foot-grid">
     <div class="foot-brand">
       <a class="brand" href="/"><img class="brand-mark" src="assets/brand/phoenix-mark-96.png" alt="" width="30" height="30" /><span>Phoenix Labs</span></a>
-      <p>Video tools that do the tedious part, on your own PC or in our cloud.</p>
+      <p>Video tools that do the tedious part, on your own PC or in our cloud.</p><form class="foot-news" action="https://api.phoenixlabs.space/newsletter" method="post"><label for="news-email">Get new releases and restore tips, about once a month.</label><div class="foot-news-row"><input id="news-email" type="email" name="email" required maxlength="200" placeholder="you@example.com" autocomplete="email" /><input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp" /><input type="hidden" name="source" value="footer" /><button type="submit">Subscribe</button></div><p class="foot-news-msg" role="status" aria-live="polite"></p></form>
     </div>
     <div class="foot-col"><p class="foot-h">Restore</p><a href="/upscaler">Phoenix Upscaler</a><a href="/studio">Cloud Restore</a><a href="/upscaler-guide">Upscaler guide</a></div>
     <div class="foot-col"><p class="foot-h">Create</p><a href="/motion">Phoenix Motion</a><a href="/motion-app">Make a clip</a><a href="/motion-desktop">Motion desktop</a><a href="/editor">Phoenix Editor</a><a href="/editor-guide">Editor guide</a><a href="/local-ai">Phoenix Local AI</a></div>
     <div class="foot-col"><p class="foot-h">Guides</p><a href="/restore-old-video">Restoring old video</a><a href="/vhs-restoration-software">VHS tapes</a><a href="/old-phone-video">Old phone video</a><a href="/topaz-video-ai-alternative">Topaz alternative</a><a href="/upscale-low-resolution-video">Upscaling 240p video</a><a href="/ai-video-upscaling-amd-gpu">AI upscaling on AMD</a><a href="/deinterlace-video">Deinterlacing video</a><a href="/upscale-dvd-to-hd">Upscaling DVDs</a><a href="/linux-video-upscaler">Upscaling on Linux</a><a href="/animate-old-photos">Animating old photos</a><a href="/wan-2-2-8gb-gpu">Wan 2.2 on 8 GB</a></div>
-    <div class="foot-col"><p class="foot-h">Company</p><a href="/about">About</a><a href="/developers">API &amp; AI agents</a><a href="/affiliates">Affiliates</a><a href="mailto:support@phoenixlabs.space">Support</a><a href="https://www.instagram.com/phoenixlabs.space/" rel="me noopener">Instagram</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/refund">Refunds</a><a href="/acceptable-use">Acceptable use</a></div>
+    <div class="foot-col"><p class="foot-h">Company</p><a href="/about">About</a><a href="/developers">API &amp; AI agents</a><a href="/affiliates">Affiliates</a><a href="mailto:support@phoenixlabs.space">Support</a><a href="https://www.instagram.com/phoenixlabs.space/" rel="me noopener">Instagram</a><a href="https://www.youtube.com/@phoenixlabsspace?sub_confirmation=1" rel="me noopener">YouTube</a><a href="https://x.com/Phoenix_Labs_" rel="me noopener">X</a><a href="https://www.linkedin.com/company/phoenixlabs-space/" rel="me noopener">LinkedIn</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/refund">Refunds</a><a href="/acceptable-use">Acceptable use</a></div>
   </div>
-  <div class="foot-legal"><span>© 2026 Phoenix Labs</span><span>Payments handled by Lemon Squeezy, our Merchant of Record.</span></div>
+  <div class="foot-legal"><span>© 2026 Phoenix Labs</span><span>Payments handled by Creem, our Merchant of Record.</span></div>
 </footer>
-<script src="site.js?v=a8b919db"></script>
+<script src="site.js?v=3ce16d14"></script>
 <!--/email_off--></body>
 </html>

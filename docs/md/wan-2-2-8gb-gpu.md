@@ -1,7 +1,7 @@
 ---
 title: "Wan 2.2 image-to-video on an 8 GB GPU, AMD too | Phoenix Labs"
 description: "How we fit Wan 2.2's 14B image-to-video model into 4.2 GB of VRAM on 8 GB cards, Radeons on native Windows ROCm included: int4 weights streamed per block."
-url: https://phoenixlabs.space/wan-2-2-8gb-gpu
+url: https://getphoenixlabs.com/wan-2-2-8gb-gpu
 ---
 
 Engineering notes
@@ -12,7 +12,7 @@ Wan 2.2's 14B image-to-video model normally wants a 24 GB card. We run it in 4.2
 
 Updated 1 October 2026
 
-These are the notes behind [Phoenix Motion desktop](https://phoenixlabs.space/motion-desktop), our image-to-video app. It's a paid product, but nothing below depends on it, and we'd rather the numbers were out there. Everything was measured on one machine: a Radeon RX 7800 XT (16 GB, gfx1101) capped at 8 GB with `torch.cuda.set_per_process_memory_fraction`, a Ryzen 9 5900X and 32 GB of RAM, on AMD's ROCm 7.2.1 Windows wheels (torch 2.9.1) with diffusers 0.40.0.
+These are the notes behind [Phoenix Motion desktop](https://getphoenixlabs.com/motion-desktop), our image-to-video app. It's a paid product, but nothing below depends on it, and we'd rather the numbers were out there. Everything was measured on one machine: a Radeon RX 7800 XT (16 GB, gfx1101) capped at 8 GB with `torch.cuda.set_per_process_memory_fraction`, a Ryzen 9 5900X and 32 GB of RAM, on AMD's ROCm 7.2.1 Windows wheels (torch 2.9.1) with diffusers 0.40.0.
 
 ## The model
 
@@ -70,10 +70,10 @@ Wan's 480p output looks soft on a modern screen, so every clip can get an HD pas
 
 Wan 2.2 is an open model made by Alibaba’s Wan team. Phoenix Labs is independent and not affiliated with or endorsed by them; Phoenix Motion desktop is our own app that runs open models like it on your card.
 
-Related: [Motion desktop](https://phoenixlabs.space/motion-desktop) · [Animating an old photo](https://phoenixlabs.space/animate-old-photos) · [Phoenix Motion](https://phoenixlabs.space/motion) · [AI upscaling on an AMD Radeon](https://phoenixlabs.space/ai-video-upscaling-amd-gpu) · [Upscaling 240p and 360p video](https://phoenixlabs.space/upscale-low-resolution-video) · [How to restore old video](https://phoenixlabs.space/restore-old-video)
+Related: [Motion desktop](https://getphoenixlabs.com/motion-desktop) · [Animating an old photo](https://getphoenixlabs.com/animate-old-photos) · [Phoenix Motion](https://getphoenixlabs.com/motion) · [AI upscaling on an AMD Radeon](https://getphoenixlabs.com/ai-video-upscaling-amd-gpu) · [Upscaling 240p and 360p video](https://getphoenixlabs.com/upscale-low-resolution-video) · [How to restore old video](https://getphoenixlabs.com/restore-old-video)
 
 ## Try it on your own card
 
 Phoenix Motion desktop sets all of this up on first run, NVIDIA or AMD. The free trial has no time limit.
 
-[See Motion desktop](https://phoenixlabs.space/motion-desktop)
+[See Motion desktop](https://getphoenixlabs.com/motion-desktop)

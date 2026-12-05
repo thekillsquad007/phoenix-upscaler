@@ -5,7 +5,7 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
 
 // ── Old home-page anchors ──────────────────────────────────────────────────
 // The home page used to be the Upscaler's page, and installed copies of the
-// app still open https://phoenixlabs.space/#price. Those sections live on
+// app still open https://getphoenixlabs.com/#price. Those sections live on
 // upscaler.html now, so send the old anchors there.
 (() => {
   const path = location.pathname.replace(/\/index\.html$/, "/");
@@ -15,17 +15,19 @@ const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").match
   }
 })();
 
-// ── Lemon Squeezy checkout ─────────────────────────────────────────────────
+// ── Checkout (Creem, via /buy on the Worker) ─────────────────────────────────────────────────
+// These point at the Worker's /buy/<product>, which opens a Creem checkout
+// (and shows a waitlist page if Creem can't be reached).
 // Paste each product's checkout URL here. Until one is set, the buy button
 // falls back to the free-download section.
-const LEMON_CHECKOUT_URL = "https://phoenixlabss.lemonsqueezy.com/checkout/buy/66a237da-d2b8-4fc8-9f1f-7390bccdb44a";
+const LEMON_CHECKOUT_URL = "https://api.phoenixlabs.space/buy/upscaler";
 // Separate product, separate URL: Editor is $99 with a year of updates, not
 // the $129 perpetual Upscaler, so it must never fall back to the one above.
-const LEMON_EDITOR_CHECKOUT_URL = "https://phoenixlabss.lemonsqueezy.com/checkout/buy/47adb5fa-7203-4e78-8517-c2c48aeff18a";
+const LEMON_EDITOR_CHECKOUT_URL = "https://api.phoenixlabs.space/buy/editor";
 
 // Upscaler Business: $299 once, client work, 5 computers. Same app, same key
 // box; the licence is a usage right, not a feature tier.
-const LEMON_BUSINESS_CHECKOUT_URL = "https://phoenixlabss.lemonsqueezy.com/checkout/buy/4bbcdddb-5556-4ea6-80b1-e86b13d92d40";
+const LEMON_BUSINESS_CHECKOUT_URL = "https://api.phoenixlabs.space/buy/upscaler-business";
 
 // ── Affiliate links (Klibon) ───────────────────────────────────────────────
 // An affiliate's link lands with ?via=<code>. Keep it in this browser for 60
@@ -49,35 +51,32 @@ const affiliateCode = (() => {
   } catch { /* storage blocked: no attribution, the page still works */ }
   return null;
 })();
+// Creem's own affiliate program (affiliates.creem.io/join/phoenixlabs): its
+// links land here with ?creem_ref=<signed token>. Keep it 60 days and pass it
+// to /buy, which adds it to the Creem checkout link (Creem's cookie on its
+// own domain usually attributes the sale too; this covers blocked cookies).
+const creemRef = (() => {
+  const key = "phoenix_creem_ref";
+  try {
+    const params = new URLSearchParams(location.search);
+    const ref = params.get("creem_ref");
+    if (ref && ref.length <= 512) localStorage.setItem(key, JSON.stringify({ ref, at: Date.now() }));
+    const saved = JSON.parse(localStorage.getItem(key) || "null");
+    if (saved && Date.now() - saved.at < AFFILIATE_DAYS * 864e5) return saved.ref;
+    localStorage.removeItem(key);
+  } catch { /* storage blocked: Creem's cookie still attributes */ }
+  return null;
+})();
+
 const withAffiliate = (url) => {
-  if (!url || !affiliateCode) return url;
+  if (!url || (!affiliateCode && !creemRef)) return url;
   const u = new URL(url);
-  u.searchParams.set("checkout[custom][klibon]", affiliateCode);
+  if (affiliateCode) u.searchParams.set("via", affiliateCode);
+  if (creemRef) u.searchParams.set("creem_ref", creemRef);
   return u.toString();
 };
 
-// ── Affiliate links (Lemon Squeezy) ────────────────────────────────────────
-// The public program (/affiliates) runs on Lemon Squeezy: links carry ?aff=.
-// Their affiliate.js records the click, keeps an ls_aff_ref cookie and adds
-// aff_ref to every Lemon Squeezy checkout link (including ones set below). It
-// fingerprints the browser to do that, so it loads only for visitors who came
-// through an affiliate link, now or on an earlier visit, never for anyone else.
-(() => {
-  let referred = false;
-  try {
-    referred = new URLSearchParams(location.search).has("aff") || /(?:^|;\s*)ls_aff_ref=/.test(document.cookie);
-  } catch { /* cookies blocked: no attribution */ }
-  if (!referred) return;
-  window.lemonSqueezyAffiliateConfig = { store: "phoenixlabss" };
-  const s = document.createElement("script");
-  s.src = "https://lmsqueezy.com/affiliate.js";
-  s.defer = true;
-  // It starts itself on window load; if that already happened, start it here.
-  s.onload = () => { if (document.readyState === "complete") window.createLemonSqueezyAffiliate?.(); };
-  document.head.appendChild(s);
-})();
-
-for (const [attr, url] of [["data-ls-checkout", withAffiliate(LEMON_CHECKOUT_URL)], ["data-ls-checkout-editor", LEMON_EDITOR_CHECKOUT_URL], ["data-ls-checkout-business", withAffiliate(LEMON_BUSINESS_CHECKOUT_URL)]]) {
+for (const [attr, url] of [["data-ls-checkout", withAffiliate(LEMON_CHECKOUT_URL)], ["data-ls-checkout-editor", withAffiliate(LEMON_EDITOR_CHECKOUT_URL)], ["data-ls-checkout-business", withAffiliate(LEMON_BUSINESS_CHECKOUT_URL)]]) {
   document.querySelectorAll(`[${attr}]`).forEach((btn) => {
     if (!url) return;
     btn.href = url;
@@ -289,8 +288,8 @@ document.querySelectorAll("[data-copy]").forEach((btn) => {
         return reply({
           mcp_server: `${API}/mcp`,
           openapi: `${API}/openapi.json`,
-          guide: "https://phoenixlabs.space/developers",
-          agent_skill: "https://phoenixlabs.space/.well-known/agent-skills/phoenix-labs/SKILL.md",
+          guide: "https://getphoenixlabs.com/developers",
+          agent_skill: "https://getphoenixlabs.com/.well-known/agent-skills/phoenix-labs/SKILL.md",
           paying: "Paid tools need an agent key (pak_...) with a spending limit, made by the user in Phoenix Motion (balance, then Agent keys). Agents with a crypto wallet can add USDC on Base with x402.",
         });
       },
@@ -311,4 +310,41 @@ document.querySelectorAll("[data-copy]").forEach((btn) => {
   own.forEach((v) => {
     v.addEventListener("play", () => own.forEach((o) => { if (o !== v) o.pause(); }));
   });
+})();
+
+// Footer newsletter: submit without leaving the page (the form still works without JS).
+(() => {
+  document.querySelectorAll("form.foot-news").forEach((f) => {
+    f.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const msg = f.querySelector(".foot-news-msg");
+      const btn = f.querySelector("button");
+      btn.disabled = true;
+      try {
+        const r = await fetch(f.action, { method: "POST", body: new FormData(f), headers: { Accept: "application/json" } });
+        const j = await r.json();
+        msg.textContent = j.message || (r.ok ? "Thanks, you're subscribed." : "That didn't work. Try again?");
+        if (r.ok) f.reset();
+      } catch { msg.textContent = "That didn't work. Try again, or email support@phoenixlabs.space."; }
+      btn.disabled = false;
+    });
+  });
+})();
+
+// Phones, tablets and Macs can't run the desktop app: on the Upscaler page,
+// lead with the cloud restore instead of a Windows/Linux download.
+(() => {
+  const box = document.querySelector("[data-cloud-swap]");
+  if (!box) return;
+  const ua = navigator.userAgent || "";
+  const mobile = /Android|iPhone|iPad|iPod|Mobile/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  const mac = /Macintosh|Mac OS X/.test(ua) && !mobile;
+  if (!mobile && !mac) return;
+  box.innerHTML =
+    '<a class="btn btn-lg" href="/studio-app">Restore a video online</a>' +
+    '<a class="btn btn-ghost btn-lg" href="#proof">Watch a before &amp; after</a>';
+  const note = document.querySelector("[data-cloud-swap-note]");
+  if (note) note.textContent = mac
+    ? "The desktop app is for Windows and Linux. On a Mac, upload here: you see the price before you pay, per video, no subscription."
+    : "Upload from your phone. You see the price before you pay, per video, no subscription. The desktop app is for Windows and Linux PCs.";
 })();
