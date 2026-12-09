@@ -12,9 +12,9 @@ Phoenix Motion · image to video
 
 Phoenix Motion turns a still image into a five-second video, sound included. Drop in a picture and say what should happen. Logos, concept art, product shots, portraits, paintings, screenshots. If it's a still, it can move.
 
-[Make a clip](https://getphoenixlabs.com/motion-app) [Run it on your own PC](https://getphoenixlabs.com/motion-desktop)
+[Make a clip](https://getphoenixlabs.com/motion-app)
 
-In your browser from $0.59 a clip, paid from a balance. No subscription, no watermark. Or [Motion desktop](https://getphoenixlabs.com/motion-desktop): unlimited clips on an 8 GB NVIDIA or AMD card, $49 for two years, free trial.
+In your browser from $0.59 a clip, paid from a balance. No subscription, no watermark.
 
 Our own logo, one prompt, first take. Unmute it: the fire is part of the clip.
 
@@ -89,10 +89,6 @@ You rarely keep the first take. A card payment per 59-cent clip would cost more 
 ### No login
 
 Your balance lives behind a private wallet key that your browser keeps. Every top-up receipt has a link back to it, so you can pick it up on another device or after clearing your browser.
-
-### Making lots of clips? Run it on your own PC
-
-[Phoenix Motion desktop](https://getphoenixlabs.com/motion-desktop) makes clips on your own graphics card, 8 GB NVIDIA or AMD, with no per-clip price and nothing uploaded. Slower than here and no sound yet, but unlimited. $49 for two years, with a free trial.
 
 ## What you can make
 

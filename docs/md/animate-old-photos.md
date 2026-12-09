@@ -55,7 +55,7 @@ A little ambient sound, like wind, birdsong or a room's quiet, makes a clip feel
 
 ## Doing it with Phoenix
 
-[Phoenix Motion](https://getphoenixlabs.com/motion) runs in your browser: drop in the photo, describe the movement, and a five-second clip with sound comes back in about a minute, from $0.59 at 480p or $0.99 at 720p. If you have a graphics card with 8 GB of memory, NVIDIA or AMD, [Phoenix Motion desktop](https://getphoenixlabs.com/motion-desktop) makes clips on your own PC with no price per clip, and its free trial has no time limit. If the photo came off an old video, [Phoenix Upscaler](https://getphoenixlabs.com/upscaler) can restore the footage itself.
+[Phoenix Motion](https://getphoenixlabs.com/motion) runs in your browser: drop in the photo, describe the movement, and a five-second clip with sound comes back in about a minute, from $0.59 at 480p or $0.99 at 720p. If the photo came off an old video, [Phoenix Upscaler](https://getphoenixlabs.com/upscaler) can restore the footage itself.
 
 ## Questions
 
@@ -73,13 +73,13 @@ It animates the whole picture, so yes, but keep the motion small. Faces that are
 
 ### Is there a free way to animate old photos?
 
-If you have a graphics card with 8 GB of memory, the Phoenix Motion desktop app has a free trial with no time limit, at 480p with a small mark. Phoenix Motion in the browser costs from $0.59 a clip with no subscription.
+Phoenix Motion in the browser costs from $0.59 a clip with no subscription, so trying a photo costs well under a dollar.
 
 ### Can I use the clips commercially?
 
 Clips you make with Phoenix Motion are yours to use, commercially too, with no watermark on paid clips. You still need the right to use the original photo, which matters for pictures taken by a professional studio.
 
-Related: [Phoenix Motion](https://getphoenixlabs.com/motion) · [Motion desktop](https://getphoenixlabs.com/motion-desktop) · [Wan 2.2 on an 8 GB GPU](https://getphoenixlabs.com/wan-2-2-8gb-gpu) · [How to restore old video](https://getphoenixlabs.com/restore-old-video) · [Making old phone video look better](https://getphoenixlabs.com/old-phone-video)
+Related: [Phoenix Motion](https://getphoenixlabs.com/motion) · [Wan 2.2 on an 8 GB GPU](https://getphoenixlabs.com/wan-2-2-8gb-gpu) · [How to restore old video](https://getphoenixlabs.com/restore-old-video) · [Making old phone video look better](https://getphoenixlabs.com/old-phone-video)
 
 ## Try it on one of your photos
 

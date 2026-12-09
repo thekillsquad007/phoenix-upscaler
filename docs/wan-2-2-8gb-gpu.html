@@ -51,8 +51,8 @@
         "about": [
           {
             "@type": "SoftwareApplication",
-            "name": "Phoenix Motion desktop",
-            "url": "https://getphoenixlabs.com/motion-desktop"
+            "name": "Phoenix Motion",
+            "url": "https://getphoenixlabs.com/motion"
           }
         ]
       },
@@ -68,8 +68,8 @@
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "Phoenix Motion desktop",
-            "item": "https://getphoenixlabs.com/motion-desktop"
+            "name": "Phoenix Motion",
+            "item": "https://getphoenixlabs.com/motion"
           },
           {
             "@type": "ListItem",
@@ -93,7 +93,7 @@
     <a href="/editor">Editor</a>
     <a href="/local-ai">Local AI</a>
   </nav>
-  <a class="btn btn-sm nav-cta" href="/motion-desktop">Motion desktop</a>
+  <a class="btn btn-sm nav-cta" href="/motion">Phoenix Motion</a>
   <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-menu"><span></span></button>
 </header>
   <main class="content-page">
@@ -102,7 +102,7 @@
     <p class="lead">Wan 2.2's 14B image-to-video model normally wants a 24 GB card. We run it in 4.2 GB of video memory, on NVIDIA cards and on AMD Radeons natively on Windows. Three things do most of the work: int4 weights read from disk one transformer block at a time, the right ROCm attention kernel, and one copy that made attention twice as fast. A five-second 480p clip takes about seven and a half minutes on an RX 7800 XT held to 8 GB.</p>
     <p class="muted page-date">Updated <time datetime="2026-10-01">1 October 2026</time></p>
 
-    <p>These are the notes behind <a href="/motion-desktop">Phoenix Motion desktop</a>, our image-to-video app. It's a paid product, but nothing below depends on it, and we'd rather the numbers were out there. Everything was measured on one machine: a Radeon RX 7800 XT (16 GB, gfx1101) capped at 8 GB with <code>torch.cuda.set_per_process_memory_fraction</code>, a Ryzen 9 5900X and 32 GB of RAM, on AMD's ROCm 7.2.1 Windows wheels (torch 2.9.1) with diffusers 0.40.0.</p>
+    <p>These are our engineering notes from running image-to-video locally on consumer cards. Nothing below depends on any product of ours, and we'd rather the numbers were out there. Everything was measured on one machine: a Radeon RX 7800 XT (16 GB, gfx1101) capped at 8 GB with <code>torch.cuda.set_per_process_memory_fraction</code>, a Ryzen 9 5900X and 32 GB of RAM, on AMD's ROCm 7.2.1 Windows wheels (torch 2.9.1) with diffusers 0.40.0.</p>
 
     <h2>The model</h2>
     <p>Wan 2.2 I2V-A14B (Apache 2.0) is a mixture of two 14B experts: one handles the high-noise early steps, the other the low-noise late ones. With the four-step lightx2v distillation LoRAs merged in, a clip takes four denoising steps instead of dozens. Each expert in bf16 is about 28 GB, so even one of them is far past an 8 GB card.</p>
@@ -150,9 +150,9 @@
       <li>Desktop clips are silent. The browser version of Phoenix Motion makes sound in the same pass; the desktop model doesn't.</li>
     </ul>
 
-    <p class="muted">Wan 2.2 is an open model made by Alibaba’s Wan team. Phoenix Labs is independent and not affiliated with or endorsed by them; Phoenix Motion desktop is our own app that runs open models like it on your card.</p>
-    <p class="muted">Related: <a href="/motion-desktop">Motion desktop</a> &middot; <a href="/animate-old-photos">Animating an old photo</a> &middot; <a href="/motion">Phoenix Motion</a> &middot; <a href="/ai-video-upscaling-amd-gpu">AI upscaling on an AMD Radeon</a> &middot; <a href="/upscale-low-resolution-video">Upscaling 240p and 360p video</a> &middot; <a href="/restore-old-video">How to restore old video</a></p>
-    <div class="content-cta"><h2>Try it on your own card</h2><p>Phoenix Motion desktop sets all of this up on first run, NVIDIA or AMD. The free trial has no time limit.</p><a class="btn btn-primary" href="/motion-desktop">See Motion desktop</a></div>
+    <p class="muted">Wan 2.2 is an open model made by Alibaba’s Wan team. Phoenix Labs is independent and not affiliated with or endorsed by them.</p>
+    <p class="muted">Related: <a href="/animate-old-photos">Animating an old photo</a> &middot; <a href="/motion">Phoenix Motion</a> &middot; <a href="/ai-video-upscaling-amd-gpu">AI upscaling on an AMD Radeon</a> &middot; <a href="/upscale-low-resolution-video">Upscaling 240p and 360p video</a> &middot; <a href="/restore-old-video">How to restore old video</a></p>
+    <div class="content-cta"><h2>Rather not set it up yourself?</h2><p>Phoenix Motion makes the clip in your browser, with sound, from $0.59. No install, no graphics card needed.</p><a class="btn btn-primary" href="/motion">Try Phoenix Motion</a></div>
   </main>
   <footer class="site-foot">
   <div class="foot-grid">
@@ -161,9 +161,9 @@
       <p>Video tools that do the tedious part, on your own PC or in our cloud.</p><form class="foot-news" action="https://api.phoenixlabs.space/newsletter" method="post"><label for="news-email">Get new releases and restore tips, about once a month.</label><div class="foot-news-row"><input id="news-email" type="email" name="email" required maxlength="200" placeholder="you@example.com" autocomplete="email" /><input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp" /><input type="hidden" name="source" value="footer" /><button type="submit">Subscribe</button></div><p class="foot-news-msg" role="status" aria-live="polite"></p></form>
     </div>
     <div class="foot-col"><p class="foot-h">Restore</p><a href="/upscaler">Phoenix Upscaler</a><a href="/studio">Cloud Restore</a><a href="/upscaler-guide">Upscaler guide</a></div>
-    <div class="foot-col"><p class="foot-h">Create</p><a href="/motion">Phoenix Motion</a><a href="/motion-app">Make a clip</a><a href="/motion-desktop">Motion desktop</a><a href="/editor">Phoenix Editor</a><a href="/editor-guide">Editor guide</a><a href="/local-ai">Phoenix Local AI</a></div>
+    <div class="foot-col"><p class="foot-h">Create</p><a href="/motion">Phoenix Motion</a><a href="/motion-app">Make a clip</a><a href="/editor">Phoenix Editor</a><a href="/editor-guide">Editor guide</a><a href="/local-ai">Phoenix Local AI</a></div>
     <div class="foot-col"><p class="foot-h">Guides</p><a href="/restore-old-video">Restoring old video</a><a href="/vhs-restoration-software">VHS tapes</a><a href="/old-phone-video">Old phone video</a><a href="/topaz-video-ai-alternative">Topaz alternative</a><a href="/upscale-low-resolution-video">Upscaling 240p video</a><a href="/ai-video-upscaling-amd-gpu">AI upscaling on AMD</a><a href="/deinterlace-video">Deinterlacing video</a><a href="/upscale-dvd-to-hd">Upscaling DVDs</a><a href="/linux-video-upscaler">Upscaling on Linux</a><a href="/animate-old-photos">Animating old photos</a><a href="/wan-2-2-8gb-gpu">Wan 2.2 on 8 GB</a></div>
-    <div class="foot-col"><p class="foot-h">Company</p><a href="/about">About</a><a href="/developers">API &amp; AI agents</a><a href="/affiliates">Affiliates</a><a href="mailto:support@phoenixlabs.space">Support</a><a href="https://www.instagram.com/phoenixlabs.space/" rel="me noopener">Instagram</a><a href="https://www.youtube.com/@phoenixlabsspace?sub_confirmation=1" rel="me noopener">YouTube</a><a href="https://x.com/Phoenix_Labs_" rel="me noopener">X</a><a href="https://www.linkedin.com/company/phoenixlabs-space/" rel="me noopener">LinkedIn</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/refund">Refunds</a><a href="/acceptable-use">Acceptable use</a></div>
+    <div class="foot-col"><p class="foot-h">Company</p><a href="/about">About</a><a href="/developers">API &amp; AI agents</a><a href="/affiliates">Affiliates</a><a href="mailto:support@phoenixlabs.space">Support</a><a href="https://www.instagram.com/phoenixlabs.space/" rel="me noopener">Instagram</a><a href="https://www.youtube.com/@phoenixlabsspace?sub_confirmation=1" rel="me noopener">YouTube</a><a href="https://x.com/Phoenix_Labs_" rel="me noopener">X</a><a href="https://www.linkedin.com/company/phoenixlabs-space/" rel="me noopener">LinkedIn</a><a href="/as-seen-in">As seen in</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/refund">Refunds</a><a href="/acceptable-use">Acceptable use</a></div>
   </div>
   <div class="foot-legal"><span>© 2026 Phoenix Labs</span><span>Payments handled by Creem, our Merchant of Record.</span></div>
 </footer>

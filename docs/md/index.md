@@ -46,7 +46,7 @@ From $2.99 a clip[Explore](https://getphoenixlabs.com/studio)
 
 Browser or desktop
 
-Drop in an image, say what should happen, and get five seconds of video back with sound made in the same pass. Logos, concept art, product shots, portraits. Or make a seamless loop where only the part you name moves. Making a lot of clips? [Motion desktop](https://getphoenixlabs.com/motion-desktop) runs on your own 8 GB graphics card, unlimited, $49 for two years.
+Drop in an image, say what should happen, and get five seconds of video back with sound made in the same pass. Logos, concept art, product shots, portraits. Or make a seamless loop where only the part you name moves.
 
 From $0.59 a clip[Explore](https://getphoenixlabs.com/motion)
 

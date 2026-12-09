@@ -50,14 +50,6 @@ The full text of every page, in one file: https://getphoenixlabs.com/llms-full.t
 - [Phoenix Motion](https://getphoenixlabs.com/motion): examples with their prompts, prices, rules, FAQ
 - [How to animate an old photo](https://getphoenixlabs.com/animate-old-photos): scanning, cropping, prompts that keep the face true, what goes wrong
 
-## Phoenix Motion desktop (Windows, image to video on your own GPU)
-
-- The same idea as Phoenix Motion online, running locally: a still image and a prompt become a five-second clip (16 fps, no sound yet). Images and clips never leave the PC.
-- Runs on 8 GB graphics cards: NVIDIA RTX 30-series or newer, and AMD Radeon RX 7700 XT, 7800 XT, RX 7900 series, RX 9060 XT and RX 9070 series, natively on Windows (no WSL). Needs 16 GB of system memory, Windows 10 or 11 and about 32 GB of disk. About eight minutes a clip on a Radeon RX 7800 XT.
-- Engine: Wan 2.2 image-to-video (A14B) with the lightx2v four-step LoRAs, both Apache 2.0, packed to 4-bit and streamed from disk. An HD finish sharpens each clip to 1080p with Real-ESRGAN. Batches: one clip per prompt line, up to four takes each.
-- First run downloads the engine for the card and the model, about 26 GB, and resumes if interrupted.
-- Price: $49 for two years, unlimited clips, no watermark, 720p on 12 GB+ cards. The free trial has no time limit: 480p with a small mark. After two years the app goes back to the trial's limits until renewed.
-- [Phoenix Motion desktop](https://getphoenixlabs.com/motion-desktop): requirements, download, price, FAQ
 - [Running Wan 2.2 on an 8 GB GPU, AMD included](https://getphoenixlabs.com/wan-2-2-8gb-gpu): engineering notes: int4 weights streamed per block (4.2 GB peak VRAM), native Windows ROCm, the attention layout fix, measured times
 
 ## Phoenix Editor (desktop, automatic editing for streamers)
