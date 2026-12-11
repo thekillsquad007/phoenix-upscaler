@@ -14,7 +14,7 @@ No account. No subscription. No credits. A failed job is refunded.
 
 [Upload a clip](https://getphoenixlabs.com/studio-app) [Prefer to run it locally? $129 desktop app](https://getphoenixlabs.com/upscaler#price)
 
-Your file is used only for the job, then deleted automatically.
+First time? The [Cloud Restore guide](https://getphoenixlabs.com/cloud-restore-guide) covers which quality to pick. Your file is used only for the job, then deleted automatically.
 
 ![A restored face, sharp and detailed, in color](https://getphoenixlabs.com/assets/demo/enhanced_after.webp)
 

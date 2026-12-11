@@ -117,7 +117,7 @@ Remove the key from the old phone in the app's Licence screen and enter it on th
 
 [**Android**APK, 8.0 or later, 64-bit](https://github.com/thekillsquad007/phoenix-local-ai-releases/releases/latest)  **iPhone**Not yet
 
-The download is the full app with a 7-day free trial. Open the APK on your phone; Android asks once whether your browser may install apps, then installs it. To update, download the new version here and install it over the old one; your chats stay.
+New to it? The [setup guide](https://getphoenixlabs.com/local-ai-guide) walks through installing, picking a model and activating your key. The download is the full app with a 7-day free trial. Open the APK on your phone; Android asks once whether your browser may install apps, then installs it. To update, download the new version here and install it over the old one; your chats stay.
 
 ### What it needs
 

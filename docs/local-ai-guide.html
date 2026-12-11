@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phoenix Local AI guide: install, pick a model, start chatting</title>
+  <meta name="description" content="How to install Phoenix Local AI on Android, choose a model that fits your phone&#x27;s memory, connect your own server, and activate or move your licence." />
+  <link rel="canonical" href="https://getphoenixlabs.com/local-ai-guide" />
+  <meta name="robots" content="max-image-preview:large" />
+  <meta property="og:site_name" content="Phoenix Labs" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Phoenix Local AI guide: install, pick a model, start chatting" />
+  <meta property="og:description" content="How to install Phoenix Local AI on Android, choose a model that fits your phone&#x27;s memory, connect your own server, and activate or move your licence." />
+  <meta property="og:url" content="https://getphoenixlabs.com/local-ai-guide" />
+  <meta property="og:image" content="https://getphoenixlabs.com/assets/social/local-ai.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Guide" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="assets/brand/products/local-ai.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="assets/brand/products/local-ai-mark-64.png" />
+  <link rel="apple-touch-icon" href="assets/brand/products/local-ai-touch.png" />
+  <meta name="theme-color" content="#0b0c0e" />
+  <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css?v=f7167d79" />
+  <link rel="manifest" href="site.webmanifest" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HowTo",
+      "name": "Install Phoenix Local AI and start a private chat",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "Download the APK",
+          "text": "Open getphoenixlabs.com/local-ai on your Android phone and download the APK."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Allow the install",
+          "text": "Open the file. Android asks once whether your browser may install apps; allow it and install."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Pick a model",
+          "text": "Choose a model from the list that suits your phone's memory and let it download once."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Chat offline",
+          "text": "Start a chat. The model runs on the phone, so it keeps working with no signal."
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Activate your licence",
+          "text": "After the 7-day trial, paste the key from your receipt email into the Licence screen."
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Phoenix Labs",
+          "item": "https://getphoenixlabs.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Phoenix Local AI",
+          "item": "https://getphoenixlabs.com/local-ai"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Guide",
+          "item": "https://getphoenixlabs.com/local-ai-guide"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Android says the app can't be installed",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check the phone is 64-bit and on Android 8.0 or later. If you see a setting about installing unknown apps, allow it for the browser you downloaded with, then open the file again."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "The model download failed or stopped",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Model files are large. Move to a steady Wi-Fi connection, make sure there's enough free storage for the model, and start the download again."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Replies are slow, or the app closes during an answer",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The model is probably too big for your phone's memory. Close other apps or pick a smaller model. A 1B model on a 4 GB phone is fine; a 4B one usually isn't."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "My licence key isn't accepted",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Copy the key straight from your receipt email, with no spaces at either end. If it says the key is in use on too many phones, remove it from one you don't use any more. Still stuck? Email support@phoenixlabs.space ."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I update?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The app can check for new versions itself (Settings, Check for updates). Or download the newest APK from the download section and install it over the old one. Your chats stay."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body><!--email_off-->
+
+<header class="nav">
+  <a class="brand" href="/"><img class="brand-mark" src="assets/brand/phoenix-mark-96.png" alt="" width="30" height="30" /><span>Phoenix Labs</span></a>
+  <nav class="nav-links" id="site-menu" aria-label="Products">
+    <a href="/upscaler">Upscaler</a>
+    <a href="/studio">Cloud Restore</a>
+    <a href="/motion">Motion</a>
+    <a href="/editor">Editor</a>
+    <a href="/local-ai" aria-current="page">Local AI</a>
+  </nav>
+  <a class="btn btn-sm nav-cta" href="/local-ai#download">Get Local AI</a>
+  <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-menu"><span></span></button>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-copy">
+      <h1>Install, pick a model, start chatting</h1>
+      <p class="lede">
+        From the download to your first offline chat in about five minutes, plus how to add a server, use the assistants and move your licence to a new phone.
+      </p>
+      
+      <div class="hero-actions">
+        <a class="btn btn-lg" href="/local-ai#download">Get the APK</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>1. Install it</h2>
+<p>
+      Phoenix Local AI isn't on Google Play, so you install it straight from
+      our site. On your phone, open the <a href="/local-ai#download">download
+      section</a> and tap the Android download. It needs Android 8.0 or later
+      on a 64-bit phone, which covers almost anything from the last several
+      years.
+    </p>
+    <p>
+      Open the downloaded file. Android asks once whether your browser is
+      allowed to install apps. Say yes, go back, and tap
+      <strong>Install</strong>. You only do this the first time; updates
+      install over the top and keep your chats.
+    </p>
+    <p class="fineprint">
+      The first 7 days are a free trial with everything unlocked. No account,
+      no card.
+    </p>
+  </section>
+  <section class="section section-alt">
+    <h2>2. Pick a model that fits your phone</h2>
+<p>
+      The model is the part that actually thinks, and it lives in your phone's
+      memory while it runs. So memory, not the processor, decides what you
+      can use:
+    </p>
+    <ul class="guide-list">
+      <li><strong>4 GB of RAM:</strong> stick to the small models, under 1B parameters. Fast, good for quick questions and rewording.</li>
+      <li><strong>8 GB or more:</strong> Gemma 4 and other 2-4B models. Noticeably smarter, and the sweet spot for most recent phones.</li>
+      <li><strong>Something specific in mind:</strong> paste a Hugging Face link to any GGUF model and the app imports it.</li>
+    </ul>
+    <p>
+      Each model downloads from Hugging Face once, a few hundred MB to a few
+      GB, so do it on Wi-Fi. After that it runs with no connection at all.
+    </p>
+    <p class="fineprint">
+      Not sure? Start with the one the app suggests. If replies are slow or
+      the app closes mid-answer, the model is too big for your phone; pick a
+      smaller one.
+    </p>
+  </section>
+  <section class="section">
+    <h2>3. Chat, talk, attach</h2>
+<p>
+      Start a chat and type. Turn on airplane mode if you want to see it
+      work with no signal: an on-device model doesn't need one.
+    </p>
+    <ul class="guide-list">
+      <li>Tap the microphone to dictate, or switch on voice mode for a spoken back-and-forth.</li>
+      <li>Attach a photo or document and ask about it, with a model that can see images.</li>
+      <li>Use a temporary chat for anything you don't want stored, even on the phone.</li>
+    </ul>
+  </section>
+  <section class="section section-alt">
+    <h2>4. Use an assistant</h2>
+<p>
+      The assistants are ready-made helpers for one kind of job: Ember keeps
+      you on track with goals, Sage helps you think a problem through, Jinx
+      gives blunt feedback on your writing, and Atlas explains things.
+    </p>
+    <p>
+      They remember what you tell them, like your project's name or that you
+      want short answers. That memory is a list kept on your phone. Open an
+      assistant's memory to read every line, fix one, delete one or clear the
+      lot.
+    </p>
+  </section>
+  <section class="section">
+    <h2>5. Add your own server (optional)</h2>
+<p>
+      Got a PC running Ollama or LM Studio? Add it as a server and chat with
+      much bigger models from the same app, over your home network. Any
+      OpenAI-compatible server works, and so do OpenRouter and Requesty with
+      your own key.
+    </p>
+    <p class="fineprint">
+      Messages go straight from your phone to the server you picked, never
+      through us.
+    </p>
+  </section>
+  <section class="section section-alt">
+    <h2>6. Activate your licence</h2>
+<p>
+      When you're ready to keep it, <a href="/local-ai#price">buy a key</a>
+      ($9.99 once). It arrives by email. In the app, open the
+      <strong>Licence</strong> screen, paste the key and tap
+      <strong>Unlock</strong>. One key works on up to 3 phones.
+    </p>
+    <p>
+      The app checks the key with our licence server about once a week. Being
+      offline never locks you out.
+    </p>
+  </section>
+  <section class="section">
+    <h2>7. Moving to a new phone</h2>
+<ul class="guide-list">
+      <li>On the old phone, make a backup file of your chats.</li>
+      <li>On the Licence screen, tap <strong>Remove from this device</strong> so the key frees up a slot.</li>
+      <li>Install the app on the new phone, restore the backup, and enter the same key.</li>
+    </ul>
+  </section>
+  <section id="troubleshooting" class="section section-alt">
+    <h2>If something goes wrong</h2>
+    <div class="faq">
+      <details>
+        <summary>Android says the app can't be installed</summary>
+        <p>Check the phone is 64-bit and on Android 8.0 or later. If you see a setting about installing unknown apps, allow it for the browser you downloaded with, then open the file again.</p>
+      </details>
+      <details>
+        <summary>The model download failed or stopped</summary>
+        <p>Model files are large. Move to a steady Wi-Fi connection, make sure there's enough free storage for the model, and start the download again.</p>
+      </details>
+      <details>
+        <summary>Replies are slow, or the app closes during an answer</summary>
+        <p>The model is probably too big for your phone's memory. Close other apps or pick a smaller model. A 1B model on a 4 GB phone is fine; a 4B one usually isn't.</p>
+      </details>
+      <details>
+        <summary>My licence key isn't accepted</summary>
+        <p>Copy the key straight from your receipt email, with no spaces at either end. If it says the key is in use on too many phones, remove it from one you don't use any more. Still stuck? Email <a href="mailto:support@phoenixlabs.space">support@phoenixlabs.space</a>.</p>
+      </details>
+      <details>
+        <summary>How do I update?</summary>
+        <p>The app can check for new versions itself (Settings, Check for updates). Or download the newest APK from the <a href="/local-ai#download">download section</a> and install it over the old one. Your chats stay.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Your own AI, in your pocket</h2>
+    <a class="btn btn-lg" href="/local-ai#download">Download free for 7 days</a>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="/"><img class="brand-mark" src="assets/brand/phoenix-mark-96.png" alt="" width="30" height="30" /><span>Phoenix Labs</span></a>
+      <p>Video tools that do the tedious part, on your own PC or in our cloud.</p><form class="foot-news" action="https://api.phoenixlabs.space/newsletter" method="post"><label for="news-email">Get new releases and restore tips, about once a month.</label><div class="foot-news-row"><input id="news-email" type="email" name="email" required maxlength="200" placeholder="you@example.com" autocomplete="email" /><input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp" /><input type="hidden" name="source" value="footer" /><button type="submit">Subscribe</button></div><p class="foot-news-msg" role="status" aria-live="polite"></p></form>
+    </div>
+    <div class="foot-col"><p class="foot-h">Restore</p><a href="/upscaler">Phoenix Upscaler</a><a href="/studio">Cloud Restore</a><a href="/upscaler-guide">Upscaler guide</a><a href="/cloud-restore-guide">Cloud Restore guide</a></div>
+    <div class="foot-col"><p class="foot-h">Create</p><a href="/motion">Phoenix Motion</a><a href="/motion-app">Make a clip</a><a href="/motion-guide">Motion guide</a><a href="/editor">Phoenix Editor</a><a href="/editor-guide">Editor guide</a><a href="/local-ai">Phoenix Local AI</a><a href="/local-ai-guide">Local AI guide</a></div>
+    <div class="foot-col"><p class="foot-h">Guides</p><a href="/restore-old-video">Restoring old video</a><a href="/vhs-restoration-software">VHS tapes</a><a href="/old-phone-video">Old phone video</a><a href="/topaz-video-ai-alternative">Topaz alternative</a><a href="/upscale-low-resolution-video">Upscaling 240p video</a><a href="/ai-video-upscaling-amd-gpu">AI upscaling on AMD</a><a href="/deinterlace-video">Deinterlacing video</a><a href="/upscale-dvd-to-hd">Upscaling DVDs</a><a href="/linux-video-upscaler">Upscaling on Linux</a><a href="/animate-old-photos">Animating old photos</a><a href="/wan-2-2-8gb-gpu">Wan 2.2 on 8 GB</a><a href="/auto-edit-stream-vods">Auto-editing VODs</a><a href="/offline-ai-chat-android">Offline AI on Android</a><a href="/guides">All guides</a></div>
+    <div class="foot-col"><p class="foot-h">Company</p><a href="/about">About</a><a href="/developers">API &amp; AI agents</a><a href="/affiliates">Affiliates</a><a href="mailto:support@phoenixlabs.space">Support</a><a href="https://www.instagram.com/phoenixlabs.space/" rel="me noopener">Instagram</a><a href="https://www.youtube.com/@phoenixlabsspace?sub_confirmation=1" rel="me noopener">YouTube</a><a href="https://x.com/Phoenix_Labs_" rel="me noopener">X</a><a href="https://www.linkedin.com/company/phoenixlabs-space/" rel="me noopener">LinkedIn</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/refund">Refunds</a><a href="/acceptable-use">Acceptable use</a></div>
+  </div>
+  <div class="foot-legal"><span>© 2026 Phoenix Labs</span><span>Payments handled by Creem, our Merchant of Record.</span></div>
+</footer>
+
+<script src="site.js?v=3ce16d14"></script>
+<!--/email_off--></body>
+</html>

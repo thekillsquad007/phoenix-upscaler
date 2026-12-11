@@ -500,7 +500,7 @@ No account. No subscription. No credits. A failed job is refunded.
 
 [Upload a clip](https://getphoenixlabs.com/studio-app) [Prefer to run it locally? $129 desktop app](https://getphoenixlabs.com/upscaler#price)
 
-Your file is used only for the job, then deleted automatically.
+First time? The [Cloud Restore guide](https://getphoenixlabs.com/cloud-restore-guide) covers which quality to pick. Your file is used only for the job, then deleted automatically.
 
 ![A restored face, sharp and detailed, in color](https://getphoenixlabs.com/assets/demo/enhanced_after.webp)
 
@@ -654,7 +654,7 @@ Each of these started as a single still and the prompt under it. No editing afte
 
 **Loop:** “The phoenix logo stays completely still. Only glowing embers drift slowly upward around it and its edges shimmer with heat.” Everything else holds still, and the clip ends where it starts.
 
-Stills: the Phoenix Labs logo, and frames from *Color Harmony* and *Texas Farm Family* (public domain, Prelinger Archives). Animating family photos? Read [how to animate an old photo](https://getphoenixlabs.com/animate-old-photos) first.
+Stills: the Phoenix Labs logo, and frames from *Color Harmony* and *Texas Farm Family* (public domain, Prelinger Archives). New to it? The [Motion guide](https://getphoenixlabs.com/motion-guide) shows how to write a prompt that works. Animating family photos? Read [how to animate an old photo](https://getphoenixlabs.com/animate-old-photos) first.
 
 ## How it works
 
@@ -999,7 +999,7 @@ Remove the key from the old phone in the app's Licence screen and enter it on th
 
 [**Android**APK, 8.0 or later, 64-bit](https://github.com/thekillsquad007/phoenix-local-ai-releases/releases/latest)  **iPhone**Not yet
 
-The download is the full app with a 7-day free trial. Open the APK on your phone; Android asks once whether your browser may install apps, then installs it. To update, download the new version here and install it over the old one; your chats stay.
+New to it? The [setup guide](https://getphoenixlabs.com/local-ai-guide) walks through installing, picking a model and activating your key. The download is the full app with a 7-day free trial. Open the APK on your phone; Android asks once whether your browser may install apps, then installs it. To update, download the new version here and install it over the old one; your chats stay.
 
 ### What it needs
 
@@ -3053,3 +3053,434 @@ Phoenix tools are listed in a handful of independent software directories. If yo
 - [![Featured on BestskyTools](https://assets.bestsky.tools/badges/featured-light.svg)](https://bestsky.tools?utm_source=badge)
 
 Listings are a way for people to find us, not an endorsement. Phoenix Upscaler, Motion, Editor and Local AI are made by Phoenix Labs and are not affiliated with the directories above.
+
+---
+title: "Phoenix Local AI guide: install, pick a model, start chatting"
+description: "How to install Phoenix Local AI on Android, choose a model that fits your phone's memory, connect your own server, and activate or move your licence."
+url: https://getphoenixlabs.com/local-ai-guide
+---
+
+# Install, pick a model, start chatting
+
+From the download to your first offline chat in about five minutes, plus how to add a server, use the assistants and move your licence to a new phone.
+
+[Get the APK](https://getphoenixlabs.com/local-ai#download)
+
+## 1. Install it
+
+Phoenix Local AI isn't on Google Play, so you install it straight from our site. On your phone, open the [download section](https://getphoenixlabs.com/local-ai#download) and tap the Android download. It needs Android 8.0 or later on a 64-bit phone, which covers almost anything from the last several years.
+
+Open the downloaded file. Android asks once whether your browser is allowed to install apps. Say yes, go back, and tap **Install**. You only do this the first time; updates install over the top and keep your chats.
+
+The first 7 days are a free trial with everything unlocked. No account, no card.
+
+## 2. Pick a model that fits your phone
+
+The model is the part that actually thinks, and it lives in your phone's memory while it runs. So memory, not the processor, decides what you can use:
+
+- **4 GB of RAM:** stick to the small models, under 1B parameters. Fast, good for quick questions and rewording.
+- **8 GB or more:** Gemma 4 and other 2-4B models. Noticeably smarter, and the sweet spot for most recent phones.
+- **Something specific in mind:** paste a Hugging Face link to any GGUF model and the app imports it.
+
+Each model downloads from Hugging Face once, a few hundred MB to a few GB, so do it on Wi-Fi. After that it runs with no connection at all.
+
+Not sure? Start with the one the app suggests. If replies are slow or the app closes mid-answer, the model is too big for your phone; pick a smaller one.
+
+## 3. Chat, talk, attach
+
+Start a chat and type. Turn on airplane mode if you want to see it work with no signal: an on-device model doesn't need one.
+
+- Tap the microphone to dictate, or switch on voice mode for a spoken back-and-forth.
+- Attach a photo or document and ask about it, with a model that can see images.
+- Use a temporary chat for anything you don't want stored, even on the phone.
+
+## 4. Use an assistant
+
+The assistants are ready-made helpers for one kind of job: Ember keeps you on track with goals, Sage helps you think a problem through, Jinx gives blunt feedback on your writing, and Atlas explains things.
+
+They remember what you tell them, like your project's name or that you want short answers. That memory is a list kept on your phone. Open an assistant's memory to read every line, fix one, delete one or clear the lot.
+
+## 5. Add your own server (optional)
+
+Got a PC running Ollama or LM Studio? Add it as a server and chat with much bigger models from the same app, over your home network. Any OpenAI-compatible server works, and so do OpenRouter and Requesty with your own key.
+
+Messages go straight from your phone to the server you picked, never through us.
+
+## 6. Activate your licence
+
+When you're ready to keep it, [buy a key](https://getphoenixlabs.com/local-ai#price) ($9.99 once). It arrives by email. In the app, open the **Licence** screen, paste the key and tap **Unlock**. One key works on up to 3 phones.
+
+The app checks the key with our licence server about once a week. Being offline never locks you out.
+
+## 7. Moving to a new phone
+
+- On the old phone, make a backup file of your chats.
+- On the Licence screen, tap **Remove from this device** so the key frees up a slot.
+- Install the app on the new phone, restore the backup, and enter the same key.
+
+## If something goes wrong
+
+### Android says the app can't be installed
+
+Check the phone is 64-bit and on Android 8.0 or later. If you see a setting about installing unknown apps, allow it for the browser you downloaded with, then open the file again.
+
+### The model download failed or stopped
+
+Model files are large. Move to a steady Wi-Fi connection, make sure there's enough free storage for the model, and start the download again.
+
+### Replies are slow, or the app closes during an answer
+
+The model is probably too big for your phone's memory. Close other apps or pick a smaller model. A 1B model on a 4 GB phone is fine; a 4B one usually isn't.
+
+### My licence key isn't accepted
+
+Copy the key straight from your receipt email, with no spaces at either end. If it says the key is in use on too many phones, remove it from one you don't use any more. Still stuck? Email [support@phoenixlabs.space](mailto:support@phoenixlabs.space).
+
+### How do I update?
+
+The app can check for new versions itself (Settings, Check for updates). Or download the newest APK from the [download section](https://getphoenixlabs.com/local-ai#download) and install it over the old one. Your chats stay.
+
+## Your own AI, in your pocket
+
+[Download free for 7 days](https://getphoenixlabs.com/local-ai#download)
+
+---
+title: "Phoenix Motion guide: from a still image to a five-second clip"
+description: "How to make a good Phoenix Motion clip: choosing the image, writing a prompt that works, loops, seeds, adding balance, and what each clip costs."
+url: https://getphoenixlabs.com/motion-guide
+---
+
+# From a still to a five-second clip
+
+Everything you need to get a good clip on the first or second take: which images work, how to write the prompt, loops and seeds, and how paying works.
+
+[Open Phoenix Motion](https://getphoenixlabs.com/motion-app)
+
+## 1. Add some balance
+
+Open [Phoenix Motion](https://getphoenixlabs.com/motion-app) and press **Add balance**. Pick $10, $25, $50 or any amount from $5 to $200, enter an email for the receipt, and pay. There's no account: your balance lives behind a private wallet key your browser keeps.
+
+The receipt email links back to your balance, so you can open it on another device or after clearing your browser. Anyone with the key can spend the balance, so don't share it.
+
+## 2. Choose the image
+
+Any JPEG, PNG or WebP, any shape. Logos, product shots, concept art, portraits, paintings and old photos all work. A few things help:
+
+- A clear subject. The model animates what it can make out; a tiny figure in a busy scene gets less love.
+- Room to move. If you want a push-in or a head turn, leave some space around the subject.
+- The best copy you have. A sharper, larger image gives a sharper clip, especially at 720p.
+
+The photo's location data is removed in your browser before it uploads.
+
+## 3. Write the prompt
+
+Describe three things: **what moves, how it moves, and what the camera does**. Then add the sound. Plain, specific sentences beat adjectives.
+
+- Weak: “make it cinematic”.
+- Better: “Slow push-in. Wind moves through her hair and she turns to the camera and smiles. Soft wind and distant birdsong.”
+
+The chips under the prompt box (push-in, handheld, orbit, wind, rain, slow motion and so on) add a tested phrase for you. Mix them with your own words.
+
+If you want the camera still, say “static camera”. Otherwise the model often adds a little movement of its own.
+
+## 4. Loops and seeds
+
+Tick **Make it a loop** for cover art, logos and backgrounds. Only what you describe moves, the camera stays still, and the clip ends exactly where it starts so it can repeat forever.
+
+Every take is different. If you like one and want to try a small change to the prompt, copy its **seed** into the seed box. The same image, prompt and seed make the same clip, so you can change one thing at a time.
+
+## 5. Pick a quality and make it
+
+**480p** ($0.59) is fastest: use it to try ideas. **720p** ($0.99) is sharper: use it for the take you'll keep. Press **Make clip**. It's usually ready in well under a minute, with sound made in the same pass as the picture.
+
+The first clip after a quiet spell can take a minute or two longer while a GPU loads the model.
+
+## 6. Download it
+
+Finished clips sit under **Your clips** for two days, then they're deleted. Download the ones you want to keep. They're yours, with no watermark, and you can use them commercially within our [rules](https://getphoenixlabs.com/acceptable-use).
+
+## Questions
+
+### The motion is wrong or too small
+
+Be more literal. Name the part that should move and how far: “she turns her head toward the camera” rather than “she comes alive”. Then try another take; each one is different.
+
+### The face changed during the clip
+
+Small movements keep faces closest to the original. Ask for a slight head turn or a smile rather than big motion, and use the sharpest copy of the photo you have.
+
+### My prompt was refused
+
+Phoenix Motion doesn't make sexual or nude content, or anything involving a child in that way. A refused prompt costs nothing. Everything else, action, horror and the strange stuff, is fine.
+
+### A clip failed
+
+The price goes straight back to your balance automatically.
+
+### I lost my balance after clearing my browser
+
+Open the link in any top-up receipt email. It carries your wallet key and brings the balance back.
+
+### Can I get unused balance back?
+
+Yes, on request. Email [support@phoenixlabs.space](mailto:support@phoenixlabs.space). Animating family photos? There's a separate guide on [animating an old photo](https://getphoenixlabs.com/animate-old-photos).
+
+## Pick an image. Make it move.
+
+[Make a clip](https://getphoenixlabs.com/motion-app)
+
+---
+title: "Cloud Restore guide: restore an old video without a gaming PC"
+description: "How to restore an old video or photo with Phoenix Cloud Restore: what to upload, which quality to pick, how the price works, and getting your file back."
+url: https://getphoenixlabs.com/cloud-restore-guide
+---
+
+# Restore a video without a gaming PC
+
+Cloud Restore runs the same restoration as the desktop app on our GPUs, so it works from a Mac, a laptop or a phone. Here's how to get the best result for the least money.
+
+[Open the studio](https://getphoenixlabs.com/studio-app)
+
+## 1. Get the best copy you have
+
+The restore can only work with what's in the file, so start from the best source. A few minutes here matter more than any setting:
+
+- Use the original file, not a copy that's been through WhatsApp, Facebook or a screen recording. Each re-upload throws away detail.
+- For tapes, upload the capture file straight from the capture software.
+- Trim to the part you care about first. You pay by length, and a shorter clip finishes sooner.
+
+## 2. Open the studio and upload
+
+Open the [studio](https://getphoenixlabs.com/studio-app) and enter your email. It's where the receipt goes and how you get back to the download. There's no password or account.
+
+Drop in your video or photo. Uploads can be up to 2 GB. MP4, MOV, MKV and the other usual formats all work, as do JPG and PNG photos.
+
+## 3. Pick the quality
+
+- **Standard** (from $2.99): denoise, deinterlace and a 2× upscale. Good for footage that's in decent shape and just needs cleaning. Clips up to 30 minutes.
+- **Enhanced** (from $4.99): adds AI detail reconstruction. Pick this for badly degraded tape, old phone video or anything where Standard still looks soft. Clips up to 10 minutes.
+- **Studio Max** (from $4.99): the Enhanced restore, delivered at up to 4K for editing or a big screen. Clips up to 10 minutes.
+- **Photos**: a flat $1.49, back as a PNG at about twice the size.
+
+Not sure? Enhanced is the one most people want for old home video. Longer than 10 minutes? Split it into parts.
+
+## 4. Check the price and pay
+
+The exact dollar total shows before you pay. It depends on the clip's length and the quality you picked, and nothing else: no credits, no subscription, nothing recurring. Press **Confirm & pay** and pay by card. Card payments are handled by Creem, our merchant of record.
+
+## 5. Download the result
+
+The studio shows progress while it works. When it's done, download the file. Past jobs are under **History**, and the receipt email links back too.
+
+Your upload and the result are deleted automatically, typically within 48 hours, so download it soon. We don't look at it, share it or train on it.
+
+## If something goes wrong
+
+### The job failed
+
+You're refunded automatically. You only pay for a result you can download.
+
+### My video is longer than the limit
+
+Enhanced and Studio Max take up to 10 minutes per clip, a little less at very high resolution or frame rates. Standard takes up to 30. Split longer videos into parts and restore each one.
+
+### The result still looks soft
+
+If you used Standard, try Enhanced. If the source was very small (240p or so) or re-compressed many times, the restore will be much cleaner and steadier but can't invent detail that was never recorded.
+
+### I lost the download link
+
+Open the studio with the same email and look under History, or use the link in your receipt email. Files are deleted after about 48 hours.
+
+### Should I buy the desktop app instead?
+
+If you have an NVIDIA or AMD gaming GPU and a lot of footage, yes: [the desktop app](https://getphoenixlabs.com/upscaler) is $129 once with unlimited local restores. For a few clips, or no gaming PC, the cloud is cheaper. The [Upscaler guide](https://getphoenixlabs.com/upscaler-guide) covers the desktop side.
+
+## Try it on one clip
+
+[Open the cloud studio](https://getphoenixlabs.com/studio-app)
+
+---
+title: "How to auto-edit stream VODs into YouTube videos and Shorts"
+description: "Editing a three-hour stream by hand takes a day. How to cut the dead air and filler words automatically and pull captioned Shorts out of the best moments."
+url: https://getphoenixlabs.com/auto-edit-stream-vods
+---
+
+# Auto-edit your stream VODs
+
+A three-hour stream holds maybe forty minutes worth watching and a handful of moments worth a Short. Finding them by hand is the part that burns streamers out. Here's how to hand that part to software, and what to still check yourself.
+
+Updated 12 December 2026
+
+[Try Phoenix Editor free](https://getphoenixlabs.com/editor#download)
+
+## Why VOD editing takes so long
+
+Most of the time goes on two jobs that aren't creative at all: scrubbing through hours of footage to find the pauses, loading screens and “um, so, yeah” stretches, and then hunting for the thirty seconds that would work as a Short. Both are searching, not editing. That's what makes them a good fit for automation.
+
+## Step 1: record so the audio is easy to read
+
+Automatic editing works from what you said, so audio matters more than picture:
+
+- Put your mic on its own track in OBS if you can. Game audio and music on the same track make silences harder to find.
+- Keep the original recording (MKV or MP4 from OBS). Don't edit from a copy re-downloaded from Twitch or YouTube; it's lower quality.
+
+## Step 2: let it find the cuts
+
+A tool like [Phoenix Editor](https://getphoenixlabs.com/editor) transcribes the whole recording, then marks three things: silences longer than a set minimum, filler words, and scene changes. On a recent GPU this takes roughly a tenth of the recording's length, so a two-hour stream is a coffee break.
+
+On a 20-minute Let's Play we tested, it cut the pauses, ums and dead footage down to 14:51 without anyone touching the timeline.
+
+## Step 3: review, don't trust blindly
+
+Good auto-editors show you every cut before rendering. Spend five minutes here on your first VOD:
+
+- Keep pauses that are part of a joke. A beat before a punchline is not dead air.
+- Watch for cuts across a reaction: a long silence while you stare at a boss can be the best bit.
+- Once you know how it treats your voice and setup, later VODs need much less checking.
+
+## Step 4: Shorts from the same pass
+
+The transcript also tells software where whole sentences start and end, so it can cut Shorts that don't start mid-word. Phoenix Editor picks the moments, crops them to vertical (your facecam on top, gameplay underneath if you have one), and burns in captions a few words at a time. You can trim each one or drop the ones you don't like.
+
+## Step 5: render on your own machine
+
+Cloud editors upload your whole VOD, which is slow for multi-gigabyte files and means your footage sits on someone else's server. Phoenix Editor runs on your own AMD or NVIDIA GPU and uploads nothing. It's $99 once with a year of updates, and the first 7 days are a free trial with no watermark.
+
+## Questions
+
+### Will it cut my jokes?
+
+Only if a pause is long enough to count as dead air. Review the cut list before rendering and untick any you want to keep.
+
+### Does it work for reaction videos?
+
+Yes. The Reactor template puts your cam over the source video, cuts your own dead air, and ducks or mutes the source audio under your commentary.
+
+### Do I need a powerful PC?
+
+A GPU makes it much faster, AMD or NVIDIA. Without one it still runs on the processor, just slower.
+
+### Where's the step-by-step for the app itself?
+
+The [Editor guide](https://getphoenixlabs.com/editor-guide) walks through install, analysis, review and export.
+
+## Stop editing your VODs by hand
+
+[Try Phoenix Editor free for 7 days](https://getphoenixlabs.com/editor#download)
+
+---
+title: "How to run an AI chatbot offline on your Android phone"
+description: "Modern phones can run open AI models like Gemma, Qwen and Phi with no internet. Here's what your phone can handle, which model to pick, and how to set it up."
+url: https://getphoenixlabs.com/offline-ai-chat-android
+---
+
+# Run an AI chatbot offline on Android
+
+You don't need a cloud service to chat with an AI. Open models like Gemma, Qwen and Phi are small enough to run on a recent Android phone, with no account and no signal. Here's what to expect and how to set one up.
+
+Updated 12 December 2026
+
+[Try Phoenix Local AI free](https://getphoenixlabs.com/local-ai#download)
+
+## Why run it on the phone
+
+- **Privacy.** Your chats never leave the phone. Nothing to leak, nothing used for training.
+- **No signal needed.** On a plane, underground, or abroad without data.
+- **No monthly bill.** The phone does the work, so there are no servers to pay for.
+
+The trade-off is size. A phone model is smaller than the giant ones in the cloud, so it's great for writing help, explanations, brainstorming and summaries, and weaker at long, tricky reasoning.
+
+## What your phone can run
+
+The model sits in memory while it runs, so RAM is the number that matters:
+
+- **4 GB RAM:** small models under 1B parameters. Quick answers and rewording.
+- **8 GB RAM or more:** 2-4B models such as Gemma 4. A real step up in quality, and fine on most recent mid-range and flagship phones.
+
+Find your RAM under Settings, About phone. Models take a few hundred MB to a few GB of storage each.
+
+## Which model to start with
+
+Start with Gemma on an 8 GB phone, or the smallest Qwen or Gemma on a 4 GB one. Models come as GGUF files from Hugging Face; a good app gives you a ready list and also lets you paste a link to any other GGUF model you want to try. If replies crawl or the app closes mid-answer, the model is too big; step down a size.
+
+## How to set it up
+
+With [Phoenix Local AI](https://getphoenixlabs.com/local-ai): install the APK from our site (Android asks once to allow installs from your browser), pick a model from the list, and let it download once on Wi-Fi. Then turn on airplane mode and chat. The [Local AI guide](https://getphoenixlabs.com/local-ai-guide) has the full walk-through.
+
+## When you want a bigger model
+
+If you have a PC running Ollama or LM Studio, you can point the same app at it and chat with much larger models over your home network, still without any cloud service. Or connect OpenRouter with your own key when you do want a cloud model.
+
+## Questions
+
+### Does it really work in airplane mode?
+
+Yes, once the model is downloaded. It runs entirely on the phone's processor.
+
+### Will it drain my battery?
+
+It uses the processor hard while it's answering, like a game would, and nothing while it's idle. Short chats barely register.
+
+### Is there an iPhone version?
+
+Not yet. Phoenix Local AI is Android only for now.
+
+### What does it cost?
+
+$9.99 once, on up to 3 phones, after a 7-day free trial. No subscription and no account.
+
+## Your own AI, in your pocket
+
+[Download free for 7 days](https://getphoenixlabs.com/local-ai#download)
+
+---
+title: "Phoenix Labs guides"
+description: "Step-by-step guides for every Phoenix Labs product: restoring old video, cloud restores, image to video, auto-editing VODs and running AI offline on Android."
+url: https://getphoenixlabs.com/guides
+---
+
+# Guides
+
+Setup walk-throughs for each product, and plain-English guides to the problems they solve.
+
+Updated 12 December 2026
+
+[See all products](https://getphoenixlabs.com/)
+
+## Phoenix Upscaler
+
+- [Upscaler guide: setup, quality modes and fixes](https://getphoenixlabs.com/upscaler-guide)
+- [Restoring old video](https://getphoenixlabs.com/restore-old-video)
+- [VHS tapes](https://getphoenixlabs.com/vhs-restoration-software)
+- [Old phone video](https://getphoenixlabs.com/old-phone-video)
+- [Upscaling DVDs](https://getphoenixlabs.com/upscale-dvd-to-hd)
+- [Upscaling 240p video](https://getphoenixlabs.com/upscale-low-resolution-video)
+- [Deinterlacing video](https://getphoenixlabs.com/deinterlace-video)
+- [AI upscaling on AMD](https://getphoenixlabs.com/ai-video-upscaling-amd-gpu)
+- [Upscaling on Linux](https://getphoenixlabs.com/linux-video-upscaler)
+- [Topaz alternative](https://getphoenixlabs.com/topaz-video-ai-alternative)
+
+## Cloud Restore
+
+- [Cloud Restore guide: restore without a gaming PC](https://getphoenixlabs.com/cloud-restore-guide)
+
+## Phoenix Motion
+
+- [Motion guide: from a still to a clip](https://getphoenixlabs.com/motion-guide)
+- [Animating old photos](https://getphoenixlabs.com/animate-old-photos)
+- [Wan 2.2 on 8 GB](https://getphoenixlabs.com/wan-2-2-8gb-gpu)
+
+## Phoenix Editor
+
+- [Editor guide: setup and your first edit](https://getphoenixlabs.com/editor-guide)
+- [Auto-editing stream VODs](https://getphoenixlabs.com/auto-edit-stream-vods)
+
+## Phoenix Local AI
+
+- [Local AI guide: install, pick a model, chat](https://getphoenixlabs.com/local-ai-guide)
+- [Offline AI chat on Android](https://getphoenixlabs.com/offline-ai-chat-android)
+
+## Can't find what you need?
+
+[Email support](mailto:support@phoenixlabs.space)
