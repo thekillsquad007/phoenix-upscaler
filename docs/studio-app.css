@@ -288,3 +288,8 @@
     align-items: stretch;
   }
 }
+
+.preview-video { width: 100%; height: auto; margin: 12px 0; border-radius: 8px; background: #000; }
+.preview-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 12px; }
+.preview-labels { display: grid; grid-template-columns: 1fr 1fr; margin-top: 12px; font-size: 0.85rem; font-weight: 600; color: var(--ink-faint, #9aa); text-align: center; }
+.preview-labels + .preview-video { margin-top: 6px; }

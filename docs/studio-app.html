@@ -13,7 +13,7 @@
   <meta name="theme-color" content="#0b0c0e" />
   <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="styles.css?v=f7167d79" />
-  <link rel="stylesheet" href="studio-app.css?v=4537be02" />
+  <link rel="stylesheet" href="studio-app.css?v=9dbb51f7" />
 </head>
 <body class="studio-body"><!--email_off-->
   <div id="app">
@@ -84,7 +84,7 @@
               <p class="price-amount" id="priceAmount">$0.00</p>
               <p class="muted" id="priceNote">Select a file to see the price.</p>
             </div>
-            <button type="button" class="btn btn-primary btn-lg" id="payBtn" disabled>Confirm &amp; pay</button>
+            <button type="button" class="btn btn-primary btn-lg" id="payBtn" disabled>Upload &amp; preview free</button>
           </div>
 
           <div class="job hidden" id="jobPanel">
@@ -95,6 +95,19 @@
             <div class="progress"><div class="progress-fill" id="progressFill"></div></div>
             <p class="muted" id="jobMsg">Starting…</p>
             <div id="jobDone" class="hidden"></div>
+          </div>
+
+          <div class="job preview hidden" id="previewPanel">
+            <div class="job-head">
+              <strong id="previewTitle">Making your free preview…</strong>
+            </div>
+            <p class="muted" id="previewMsg">We're restoring 4 seconds of your own clip so you can see the result before you pay. This takes about a minute or two.</p>
+            <div class="preview-labels hidden" id="previewLabels"><span>Original</span><span>Phoenix</span></div>
+            <video id="previewVideo" width="1920" height="720" class="preview-video hidden" controls muted loop playsinline></video>
+            <div class="preview-actions">
+              <button type="button" class="btn btn-primary btn-lg" id="previewPayBtn">Restore the whole clip</button>
+              <button type="button" class="btn btn-ghost" id="previewSkipBtn">Skip the preview and pay now</button>
+            </div>
           </div>
         </div>
 
@@ -132,6 +145,6 @@
 
   <div id="toast" class="toast hidden"></div>
   <script src="site.js?v=3ce16d14"></script>
-  <script src="studio-app.js?v=029d7a32"></script>
+  <script src="studio-app.js?v=50b9eb58"></script>
 <!--/email_off--></body>
 </html>

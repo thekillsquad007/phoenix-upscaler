@@ -135,6 +135,7 @@ async function fetchQuote() {
       ? "Photo restore · one flat price per photo, PNG back · charged only when the job succeeds"
       : `${qLabel} · ~${durationSec}s video · charged only when the job succeeds`;
     $("#payBtn").disabled = false;
+    $("#payBtn").textContent = mediaKind === "image" ? "Confirm & pay" : "Upload & preview free";
   } catch (err) {
     currentQuote = null;
     $("#priceNote").textContent = err.message; // includes over-limit reasons
@@ -201,7 +202,69 @@ async function startJob() {
       await uploadTo(created.upload_url, selectedFile);
     }
 
+    if (mediaKind === "video") {
+      $("#jobPanel").classList.add("hidden");
+      showPreview(job.id);
+      return;
+    }
+    await goToCheckout(job.id);
+  } catch (err) {
+    showJob("Something went wrong", err.message);
+    $("#payBtn").disabled = false;
+    toast(err.message, true);
+  }
+}
+
+// Free preview: 4 seconds of the customer's own clip, restored, beside the original.
+let previewTimer = null;
+function showPreview(jobId) {
+  const panel = $("#previewPanel");
+  panel.classList.remove("hidden");
+  $("#previewTitle").textContent = "Making your free preview…";
+  $("#previewMsg").textContent = "We're restoring 4 seconds of your own clip so you can see the result before you pay. This takes about a minute or two.";
+  $("#previewVideo").classList.add("hidden");
+  $("#previewLabels").classList.add("hidden");
+  $("#previewPayBtn").textContent = `Restore the whole clip · ${currentQuote?.display || ""}`.trim();
+  $("#previewPayBtn").onclick = () => { stopPreview(); goToCheckout(jobId); };
+  $("#previewSkipBtn").onclick = () => { stopPreview(); goToCheckout(jobId); };
+  $("#previewSkipBtn").classList.remove("hidden");
+  const fail = (msg) => {
+    stopPreview();
+    $("#previewTitle").textContent = "No preview this time";
+    $("#previewMsg").textContent = msg;
+    $("#previewSkipBtn").classList.add("hidden");
+  };
+  api(`/cloud/jobs/${jobId}/preview`, { method: "POST" }).then(() => {
+    const started = Date.now();
+    previewTimer = setInterval(async () => {
+      try {
+        const p = await api(`/cloud/jobs/${jobId}/preview`);
+        if (p.status === "done" && p.preview_url) {
+          stopPreview();
+          $("#previewTitle").textContent = "Your preview is ready";
+          $("#previewMsg").textContent = "Original on the left, Phoenix on the right. The full restore uses the same settings on the whole clip.";
+          const v = $("#previewVideo");
+          v.src = p.preview_url;
+          v.classList.remove("hidden");
+          $("#previewLabels").classList.remove("hidden");
+          v.play().catch(() => {});
+          $("#previewSkipBtn").classList.add("hidden");
+        } else if (p.status === "failed") {
+          fail("The preview didn't work on this clip, but the full restore may still be fine. If it fails you're refunded automatically.");
+        } else if (Date.now() - started > 6 * 60 * 1000) {
+          fail("The preview is taking longer than usual. You can still restore the clip.");
+        }
+      } catch { /* keep trying */ }
+    }, 5000);
+  }).catch((err) => fail(err.message));
+}
+function stopPreview() { if (previewTimer) { clearInterval(previewTimer); previewTimer = null; } }
+
+async function goToCheckout(jobId) {
+  $("#previewPanel").classList.add("hidden");
+  try {
     showJob("Redirecting to payment…", "Opening secure checkout.");
+    const job = { id: jobId };
     const success = `${location.origin}${location.pathname}?paid=${job.id}`;
     const checkout = await api(`/cloud/jobs/${job.id}/checkout`, { method: "POST", body: { success_url: success } });
 
@@ -299,6 +362,8 @@ function jobDone(job) {
 }
 
 function resetForNewJob() {
+  stopPreview();
+  $("#previewPanel").classList.add("hidden");
   $("#jobPanel").classList.add("hidden");
   selectedFile = null;
   $("#fileName").textContent = "No file selected";
