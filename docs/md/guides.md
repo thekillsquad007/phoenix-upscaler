@@ -23,6 +23,7 @@ Updated 12 December 2026
 - [Deinterlacing video](https://getphoenixlabs.com/deinterlace-video)
 - [AI upscaling on AMD](https://getphoenixlabs.com/ai-video-upscaling-amd-gpu)
 - [Upscaling on Linux](https://getphoenixlabs.com/linux-video-upscaler)
+- [Best AI video upscalers compared](https://getphoenixlabs.com/best-ai-video-upscaler)
 - [Topaz alternative](https://getphoenixlabs.com/topaz-video-ai-alternative)
 - [AI video enhancer](https://getphoenixlabs.com/ai-video-enhancer)
 - [Upscaling AI-generated video](https://getphoenixlabs.com/upscale-ai-generated-video)
