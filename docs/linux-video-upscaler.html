@@ -16,7 +16,7 @@
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Phoenix Upscaler restoring old video" />
-  <meta property="article:modified_time" content="2026-11-20" />
+  <meta property="article:modified_time" content="2026-12-17" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="assets/brand/products/upscaler.ico" sizes="any" />
   <link rel="icon" type="image/png" href="assets/brand/products/upscaler-mark-64.png" />
@@ -34,7 +34,7 @@
         "description": "Topaz Video AI has no Linux version. The AI video upscalers that do run on Linux, free and paid, what each needs, and how they compare on old footage.",
         "image": "https://getphoenixlabs.com/assets/social/upscaler.jpg",
         "datePublished": "2026-11-20",
-        "dateModified": "2026-11-20",
+        "dateModified": "2026-12-17",
         "author": {
           "@type": "Organization",
           "@id": "https://getphoenixlabs.com/#org",
@@ -145,7 +145,7 @@
     <p class="badge">Linux</p>
     <h1>AI video upscaling on Linux: what actually runs</h1>
     <p class="lead">Search for a video upscaler and most of what comes up, Topaz Video AI included, is Windows and Mac only. Linux has real options, though. Some are free and some take an evening of setup. Here's what each one is good at, what hardware it wants, and which to pick for old home video in particular.</p>
-    <p class="muted page-date">Updated <time datetime="2026-11-20">20 November 2026</time></p>
+    <p class="muted page-date">Updated <time datetime="2026-12-17">17 December 2026</time></p>
 
     <h2>The short version</h2>
     <ul>
@@ -164,7 +164,7 @@
     <p><strong>chaiNNer</strong> is a free node editor for image models, with a Linux build. You wire up a chain of models visually, which makes it great for trying things. It's image-first, so for long videos you'll be splitting into frames and joining them back up.</p>
 
     <h2>Phoenix Upscaler</h2>
-    <p><a href="/upscaler">Phoenix Upscaler</a> ships as an AppImage. Its Linux version runs Generative mode: a video diffusion model that rebuilds texture in faces, fabric and hair instead of only sharpening edges, while a second, source-faithful pass keeps people looking like themselves. Before that it works out what each clip needs. It deinterlaces interlaced tape and DVD captures, and deblocks heavily compressed low-resolution clips before the detail model sees them. You pick a clip and a quality level, and it does the rest.</p>
+    <p><a href="/upscaler">Phoenix Upscaler</a> ships as an AppImage. Its Linux version runs Generative mode: a video diffusion model that rebuilds texture in faces, fabric and hair instead of only sharpening edges, while a second, source-faithful pass keeps people looking like themselves. Before that it works out what each clip needs. It deinterlaces interlaced tape and DVD captures, and deblocks heavily compressed low-resolution clips before the detail model sees them. You pick a clip and a quality level, and it does the rest. It can also smooth motion to 50 or 60 fps, and saves MP4, ProRes 422 HQ for editing, or lossless FFV1 for archiving.</p>
     <ul>
       <li><strong>Graphics card:</strong> AMD Radeon RX 6000 series or newer, or NVIDIA, with 8 GB of video memory or more.</li>
       <li><strong>Setup:</strong> the first time, the app downloads its own Python environment, PyTorch (ROCm or CUDA) and the model, about 25 GB, in 30 to 90 minutes. Nothing needs root. If your account isn't allowed to use the GPU for compute yet, the app shows the one command that fixes it.</li>

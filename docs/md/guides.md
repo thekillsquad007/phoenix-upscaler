@@ -24,6 +24,11 @@ Updated 12 December 2026
 - [AI upscaling on AMD](https://getphoenixlabs.com/ai-video-upscaling-amd-gpu)
 - [Upscaling on Linux](https://getphoenixlabs.com/linux-video-upscaler)
 - [Topaz alternative](https://getphoenixlabs.com/topaz-video-ai-alternative)
+- [AI video enhancer](https://getphoenixlabs.com/ai-video-enhancer)
+- [Upscaling AI-generated video](https://getphoenixlabs.com/upscale-ai-generated-video)
+- [Increasing frame rate to 60 fps](https://getphoenixlabs.com/increase-video-frame-rate)
+- [Digitizing VHS tapes](https://getphoenixlabs.com/digitize-vhs-tapes)
+- [SeedVR2 alternative](https://getphoenixlabs.com/seedvr2-alternative)
 
 ## Cloud Restore
 

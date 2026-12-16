@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to digitize VHS tapes at home (and restore them) | Phoenix Upscaler</title>
+  <meta name="description" content="What you need to convert VHS to digital at home: VCR, capture device, settings that keep quality, and how to clean up the capture afterwards." />
+  <link rel="canonical" href="https://getphoenixlabs.com/digitize-vhs-tapes" />
+  <meta name="robots" content="max-image-preview:large" />
+  <meta property="og:site_name" content="Phoenix Labs" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="How to digitize VHS tapes at home, then restore them" />
+  <meta property="og:description" content="What you need to convert VHS to digital at home: VCR, capture device, settings that keep quality, and how to clean up the capture afterwards." />
+  <meta property="og:url" content="https://getphoenixlabs.com/digitize-vhs-tapes" />
+  <meta property="og:image" content="https://getphoenixlabs.com/assets/social/upscaler.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Phoenix Upscaler restoring old video" />
+  <meta property="article:modified_time" content="2026-12-17" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="assets/brand/products/upscaler.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="assets/brand/products/upscaler-mark-64.png" />
+  <link rel="apple-touch-icon" href="assets/brand/products/upscaler-touch.png" />
+  <meta name="theme-color" content="#0b0c0e" />
+  <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css?v=f7167d79" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to digitize VHS tapes at home, then restore them",
+      "description": "What you need to convert VHS to digital at home: VCR, capture device, settings that keep quality, and how to clean up the capture afterwards.",
+      "image": "https://getphoenixlabs.com/assets/social/upscaler.jpg",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://getphoenixlabs.com/#org",
+        "name": "Phoenix Labs",
+        "url": "https://getphoenixlabs.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://getphoenixlabs.com/#org",
+        "name": "Phoenix Labs",
+        "url": "https://getphoenixlabs.com/"
+      },
+      "mainEntityOfPage": "https://getphoenixlabs.com/digitize-vhs-tapes",
+      "about": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Phoenix Upscaler",
+          "url": "https://getphoenixlabs.com/upscaler"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What's the cheapest way to digitize VHS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A working VCR, a $15 to $30 USB capture adapter and OBS Studio (free). The VCR's condition matters more than the adapter."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I use a VHS to USB converter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, that's the usual way. Avoid the ones that only record to their own compressed format, and capture in OBS or VirtualDub2 at the full 720×480 or 720×576 instead."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I deinterlace while capturing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Capture interlaced and deinterlace afterwards with a good deinterlacer. The software built into cheap capture devices is usually the worst option."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I make my VHS look HD?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Restoration makes a clean VHS capture look clearly sharper and cleaner at 1080p or 4K. It won't look like footage shot on a modern camera, because the tape never recorded that detail."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body><!--email_off-->
+  <header class="nav">
+  <a class="brand" href="/"><img class="brand-mark" src="assets/brand/phoenix-mark-96.png" alt="" width="30" height="30" /><span>Phoenix Labs</span></a>
+  <nav class="nav-links" id="site-menu" aria-label="Products">
+    <a href="/upscaler">Upscaler</a>
+    <a href="/studio">Cloud Restore</a>
+    <a href="/motion">Motion</a>
+    <a href="/editor">Editor</a>
+    <a href="/local-ai">Local AI</a>
+  </nav>
+  <a class="btn btn-sm nav-cta" href="/upscaler#download">Download Phoenix</a>
+  <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-menu"><span></span></button>
+</header>
+  <main class="content-page">
+    <p class="badge">VHS to digital</p>
+    <h1>How to digitize VHS tapes at home, then restore them</h1>
+    <p class="lead">Converting VHS to digital at home takes a working VCR, a capture device and an evening. The capture is where most quality is won or lost. Restoration can clean up a good capture, but it can't save a bad one.</p>
+    <p class="muted page-date">Updated <time datetime="2026-12-17">17 December 2026</time></p>
+
+    <h2>What you need</h2>
+    <ul>
+      <li><strong>A working VCR.</strong> Clean the heads first. A dirty head causes most snow and dropouts. If you can, use a better deck (S-VHS decks often play standard VHS more cleanly).</li>
+      <li><strong>A capture device.</strong> A USB video capture adapter with composite or S-Video input. S-Video gives a cleaner picture than the yellow composite plug when your deck has it.</li>
+      <li><strong>Capture software.</strong> OBS Studio or VirtualDub2 are free. Many cheap USB converters ship with their own software, which often compresses heavily. Use OBS instead if you can.</li>
+    </ul>
+
+    <h2>Capture settings that keep quality</h2>
+    <ul>
+      <li>Capture at the tape's native size: 720×480 (NTSC) or 720×576 (PAL). Don't upscale during capture.</li>
+      <li>Keep it interlaced. Don't let the capture software deinterlace. Do that later with a proper deinterlacer.</li>
+      <li>Use a high bitrate or a lossless codec. Files get big (about 20 to 30 GB per hour lossless), but you only capture once.</li>
+      <li>Record a few seconds before and after each recording so nothing gets cut off.</li>
+    </ul>
+
+    <h2>Common problems</h2>
+    <ul>
+      <li><strong>Jittery line at the bottom of the frame.</strong> That's head-switching noise, normal on every VHS. It can be masked or cleaned afterwards.</li>
+      <li><strong>Picture rolls or drops out.</strong> Try another VCR, or a capture device with a time base corrector (TBC).</li>
+      <li><strong>Colours bleed past edges.</strong> Chroma bleed is part of how VHS stores colour. It can be reduced in restoration.</li>
+    </ul>
+
+    <h2>Then restore it</h2>
+    <p>Once you have a clean capture, <a href="/upscaler">Phoenix Upscaler</a> deinterlaces it, removes noise, reduces chroma bleed and head-switching noise, and rebuilds detail up to 4K on your own PC. Keep the original capture as your archive master, and save the restore as MP4 for watching, or as ProRes or FFV1 for editing and archiving. See <a href="/vhs-restoration-software">VHS restoration</a> for the restoring side in detail.</p>
+
+    <h2>Questions</h2>
+    <div class="faq">
+      <details>
+        <summary>What's the cheapest way to digitize VHS?</summary>
+        <p>A working VCR, a $15 to $30 USB capture adapter and OBS Studio (free). The VCR's condition matters more than the adapter.</p>
+      </details>
+      <details>
+        <summary>Should I use a VHS to USB converter?</summary>
+        <p>Yes, that's the usual way. Avoid the ones that only record to their own compressed format, and capture in OBS or VirtualDub2 at the full 720×480 or 720×576 instead.</p>
+      </details>
+      <details>
+        <summary>Should I deinterlace while capturing?</summary>
+        <p>No. Capture interlaced and deinterlace afterwards with a good deinterlacer. The software built into cheap capture devices is usually the worst option.</p>
+      </details>
+      <details>
+        <summary>Can I make my VHS look HD?</summary>
+        <p>Restoration makes a clean VHS capture look clearly sharper and cleaner at 1080p or 4K. It won't look like footage shot on a modern camera, because the tape never recorded that detail.</p>
+      </details>
+    </div>
+    <div class="content-cta"><h2>Try it on your own footage</h2><p>The free download restores 60-second clips with a small watermark, Generative and 4× included. Judge the result on a clip you care about.</p><a class="btn btn-primary" href="/upscaler#download">Download Phoenix</a></div>
+  </main>
+  <footer class="site-foot">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="/"><img class="brand-mark" src="assets/brand/phoenix-mark-96.png" alt="" width="30" height="30" /><span>Phoenix Labs</span></a>
+      <p>Video tools that do the tedious part, on your own PC or in our cloud.</p><form class="foot-news" action="https://api.phoenixlabs.space/newsletter" method="post"><label for="news-email">Get new releases and restore tips, about once a month.</label><div class="foot-news-row"><input id="news-email" type="email" name="email" required maxlength="200" placeholder="you@example.com" autocomplete="email" /><input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp" /><input type="hidden" name="source" value="footer" /><button type="submit">Subscribe</button></div><p class="foot-news-msg" role="status" aria-live="polite"></p></form>
+    </div>
+    <div class="foot-col"><p class="foot-h">Restore</p><a href="/upscaler">Phoenix Upscaler</a><a href="/studio">Cloud Restore</a><a href="/upscaler-guide">Upscaler guide</a><a href="/cloud-restore-guide">Cloud Restore guide</a></div>
+    <div class="foot-col"><p class="foot-h">Create</p><a href="/motion">Phoenix Motion</a><a href="/motion-app">Make a clip</a><a href="/motion-guide">Motion guide</a><a href="/editor">Phoenix Editor</a><a href="/editor-guide">Editor guide</a><a href="/local-ai">Phoenix Local AI</a><a href="/local-ai-guide">Local AI guide</a></div>
+    <div class="foot-col"><p class="foot-h">Guides</p><a href="/restore-old-video">Restoring old video</a><a href="/vhs-restoration-software">VHS tapes</a><a href="/old-phone-video">Old phone video</a><a href="/topaz-video-ai-alternative">Topaz alternative</a><a href="/upscale-low-resolution-video">Upscaling 240p video</a><a href="/ai-video-upscaling-amd-gpu">AI upscaling on AMD</a><a href="/deinterlace-video">Deinterlacing video</a><a href="/upscale-dvd-to-hd">Upscaling DVDs</a><a href="/linux-video-upscaler">Upscaling on Linux</a><a href="/animate-old-photos">Animating old photos</a><a href="/wan-2-2-8gb-gpu">Wan 2.2 on 8 GB</a><a href="/auto-edit-stream-vods">Auto-editing VODs</a><a href="/offline-ai-chat-android">Offline AI on Android</a><a href="/guides">All guides</a></div>
+    <div class="foot-col"><p class="foot-h">Company</p><a href="/about">About</a><a href="/developers">API &amp; AI agents</a><a href="/affiliates">Affiliates</a><a href="mailto:support@phoenixlabs.space">Support</a><a href="https://www.instagram.com/phoenixlabs.space/" rel="me noopener">Instagram</a><a href="https://www.youtube.com/@phoenixlabsspace?sub_confirmation=1" rel="me noopener">YouTube</a><a href="https://x.com/Phoenix_Labs_" rel="me noopener">X</a><a href="https://www.linkedin.com/company/phoenixlabs-space/" rel="me noopener">LinkedIn</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/refund">Refunds</a><a href="/acceptable-use">Acceptable use</a></div>
+  </div>
+  <div class="foot-legal"><span>© 2026 Phoenix Labs</span><span>Payments handled by Creem, our Merchant of Record.</span></div>
+</footer>
+<script src="site.js?v=3ce16d14"></script>
+<!--/email_off--></body>
+</html>

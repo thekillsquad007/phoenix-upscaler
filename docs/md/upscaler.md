@@ -128,6 +128,14 @@ Hair, fabric, the lettering on a sign. Things the tape blurred into a smudge com
 
 Film should still look like film. Phoenix puts texture back so the result doesn't go plastic.
 
+### Smooths the motion
+
+Turn choppy 25 or 30 fps into smooth 50 or 60 fps, or just change the frame rate and leave the picture alone. [How it works](https://getphoenixlabs.com/increase-video-frame-rate).
+
+### Saves what you need
+
+MP4 to watch anywhere, ProRes 422 HQ to edit in Premiere or Resolve, or lossless FFV1 to archive.
+
 1. 1 Drag your video onto the window.
 2. 2 Phoenix reads the footage and picks its own settings.
 3. 3 Go and make a cup of tea.
@@ -158,7 +166,7 @@ The Business licence is for paid work on other people's footage: transfer servic
 
 ### Try it first
 
-The free download restores 60-second clips with a small watermark, so you can point it at your own tape and see the result before paying anything.
+The free download restores 60-second clips with a small watermark, with Generative and 4× included, so you can point it at your own tape and see the real result before paying anything.
 
 ### Compared to the alternative
 

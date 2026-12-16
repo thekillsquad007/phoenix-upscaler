@@ -10,7 +10,7 @@ Guide
 
 Tapes, DVDs, film scans and the phone clips you shot ten years ago all go soft in different ways. Fix the damage in the right order and they can look good on a modern screen. Fix it in the wrong order and you mostly get sharper noise.
 
-Updated 26 November 2026
+Updated 17 December 2026
 
 ## First, work out what's actually wrong
 
@@ -53,7 +53,7 @@ It can't recover detail the camera never recorded. A shot that was out of focus 
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) does steps two to six for you. It reads the footage, deinterlaces when it needs to, and picks its own settings for the source. It runs on your own PC for $129 once, and the free download restores 60-second clips so you can try your own footage first. No gaming PC? [Cloud Restore](https://getphoenixlabs.com/studio) does the same restoration on our GPUs, from $2.99 a clip.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) does steps two to six for you. It reads the footage, deinterlaces when it needs to, and picks its own settings for the source. It runs on your own PC for $129 once, and the free download restores 60-second clips so you can try your own footage first. No gaming PC? [Cloud Restore](https://getphoenixlabs.com/studio) does the same restoration on our GPUs, from $2.99 a clip. It can also smooth motion to 50 or 60 fps, and saves MP4, ProRes 422 HQ for editing, or lossless FFV1 for archiving.
 
 ## Questions
 
@@ -93,6 +93,6 @@ Related: [Deinterlacing video](https://getphoenixlabs.com/deinterlace-video) · 
 
 ## Try it on your own footage
 
-The free download restores 60-second clips with a small watermark. Pick a short section with a face in it and judge the result yourself.
+The free download restores 60-second clips with a small watermark, Generative and 4× included. Pick a short section with a face in it and judge the result yourself.
 
 [Download Phoenix](https://getphoenixlabs.com/upscaler#download)

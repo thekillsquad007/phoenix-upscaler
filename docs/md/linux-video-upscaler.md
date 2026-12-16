@@ -10,7 +10,7 @@ Linux
 
 Search for a video upscaler and most of what comes up, Topaz Video AI included, is Windows and Mac only. Linux has real options, though. Some are free and some take an evening of setup. Here's what each one is good at, what hardware it wants, and which to pick for old home video in particular.
 
-Updated 20 November 2026
+Updated 17 December 2026
 
 ## The short version
 
@@ -33,7 +33,7 @@ It works one frame at a time, with models trained mostly on still images and ani
 
 ## Phoenix Upscaler
 
-[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) ships as an AppImage. Its Linux version runs Generative mode: a video diffusion model that rebuilds texture in faces, fabric and hair instead of only sharpening edges, while a second, source-faithful pass keeps people looking like themselves. Before that it works out what each clip needs. It deinterlaces interlaced tape and DVD captures, and deblocks heavily compressed low-resolution clips before the detail model sees them. You pick a clip and a quality level, and it does the rest.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) ships as an AppImage. Its Linux version runs Generative mode: a video diffusion model that rebuilds texture in faces, fabric and hair instead of only sharpening edges, while a second, source-faithful pass keeps people looking like themselves. Before that it works out what each clip needs. It deinterlaces interlaced tape and DVD captures, and deblocks heavily compressed low-resolution clips before the detail model sees them. You pick a clip and a quality level, and it does the rest. It can also smooth motion to 50 or 60 fps, and saves MP4, ProRes 422 HQ for editing, or lossless FFV1 for archiving.
 
 - **Graphics card:** AMD Radeon RX 6000 series or newer, or NVIDIA, with 8 GB of video memory or more.
 - **Setup:** the first time, the app downloads its own Python environment, PyTorch (ROCm or CUDA) and the model, about 25 GB, in 30 to 90 minutes. Nothing needs root. If your account isn't allowed to use the GPU for compute yet, the app shows the one command that fixes it.

@@ -10,7 +10,7 @@ VHS restoration software
 
 Restoring a tape has two halves. First you capture it, playing it into a computer as cleanly as your VCR allows. Then restoration software fixes what the tape did to the picture: it deinterlaces, removes tape noise and rebuilds detail at a size that suits a modern screen. Phoenix Upscaler does the second half on your own Windows or Linux PC, for $129 once, and the tape never leaves your computer.
 
-Updated 26 November 2026
+Updated 17 December 2026
 
 ## What's wrong with the picture, and where it gets fixed
 
@@ -55,7 +55,7 @@ Old tapes hold things you may not want online: private conversations, addresses,
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) reads each capture, deinterlaces it, cleans up the tape noise and picks its own settings for the source. It opens MP4, MOV, MKV and AVI files, runs on Windows and Linux for $129 once with every update included, and the free download restores 60-second clips so you can test your own tape first. No suitable PC? [Cloud Restore](https://getphoenixlabs.com/studio) runs the same restoration on our GPUs, from $2.99 a clip.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) reads each capture, deinterlaces it, cleans up the tape noise, can reduce chroma bleed and the head-switching noise at the bottom of the frame, and picks its own settings for the source. New to capturing? Start with [how to digitize VHS tapes](https://getphoenixlabs.com/digitize-vhs-tapes). It opens MP4, MOV, MKV and AVI files, runs on Windows and Linux for $129 once with every update included, and the free download restores 60-second clips so you can test your own tape first. No suitable PC? [Cloud Restore](https://getphoenixlabs.com/studio) runs the same restoration on our GPUs, from $2.99 a clip. It can also smooth motion to 50 or 60 fps, and saves MP4, ProRes 422 HQ for editing, or lossless FFV1 for archiving.
 
 ## Questions
 
@@ -99,6 +99,6 @@ Related: [Deinterlacing video](https://getphoenixlabs.com/deinterlace-video) · 
 
 ## Try it on your own tape
 
-The free download restores 60-second clips with a small watermark. Restore a stretch with a face in it, then decide.
+The free download restores 60-second clips with a small watermark, Generative and 4× included. Restore a stretch with a face in it, then decide.
 
 [Download Phoenix](https://getphoenixlabs.com/upscaler#download)

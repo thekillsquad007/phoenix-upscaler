@@ -10,7 +10,7 @@ Deinterlacing
 
 You play an old tape capture or a DVD on your computer and everything that moves has fine horizontal stripes along its edges, like a comb. Nothing is broken. The video is interlaced, a trick from the days of tube TVs, and your screen is showing it the wrong way. A deinterlacer fixes it, and it's the first thing any restoration should do.
 
-Updated 20 November 2026
+Updated 17 December 2026
 
 ## What interlacing is
 
@@ -108,7 +108,7 @@ ffmpeg -i film_dvd.mkv -vf "fieldmatch,bwdif=deint=interlaced,decimate" \
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) handles this step for you. It checks each clip, deinterlaces only when the clip is interlaced, and keeps the original frame rate. In Generative mode it also measures the combing with idet, so a capture that's wrongly labelled progressive still gets fixed and a real progressive file is left alone. Then it denoises and restores detail, in that order. It doesn't undo 3:2 pulldown, so run the inverse telecine command above on a film-sourced NTSC disc first. Phoenix runs on your own Windows or Linux PC, NVIDIA or AMD, for $129 once, and the free download restores 60-second clips with a small watermark.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) handles this step for you. It checks each clip, deinterlaces only when the clip is interlaced, and keeps the original frame rate. In Generative mode it also measures the combing with idet, so a capture that's wrongly labelled progressive still gets fixed and a real progressive file is left alone. Then it denoises and restores detail, in that order. It doesn't undo 3:2 pulldown, so run the inverse telecine command above on a film-sourced NTSC disc first. Phoenix runs on your own Windows or Linux PC, NVIDIA or AMD, for $129 once, and the free download restores 60-second clips with a small watermark. It can also smooth motion to 50 or 60 fps, and saves MP4, ProRes 422 HQ for editing, or lossless FFV1 for archiving.
 
 ## Questions
 
@@ -136,6 +136,6 @@ Related: [Restoring VHS tapes at home](https://getphoenixlabs.com/vhs-restoratio
 
 ## Try it on your own tape
 
-The free download restores 60-second clips with a small watermark. Pick a stretch with plenty of movement and judge the result yourself.
+The free download restores 60-second clips with a small watermark, Generative and 4× included. Pick a stretch with plenty of movement and judge the result yourself.
 
 [Download Phoenix](https://getphoenixlabs.com/upscaler#download)

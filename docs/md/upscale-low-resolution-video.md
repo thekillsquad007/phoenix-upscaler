@@ -10,7 +10,7 @@ Low-resolution video
 
 Put a 240p download or an early phone clip straight into an upscaler and it often comes out bigger, sharper and somehow worse: faces turn into mosaics and flat walls grow a grid. The upscaler is doing its job. It's sharpening what you gave it, and most of what a tiny, heavily compressed clip holds is compression damage. Clean that up first, then upscale once.
 
-Updated 8 November 2026
+Updated 17 December 2026
 
 ## See the difference
 
@@ -87,7 +87,7 @@ Cleaned up and upscaled, a 240p clip looks like a soft but clean video: real fac
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) does this for you. It reads each clip, deinterlaces only when the clip is interlaced, and its restoration models are trained to repair compression damage rather than sharpen it. On clips 288 pixels tall or less, the Generative mode runs the same deblock pass shown above before the detail model sees the picture. It runs on your own Windows or Linux PC, NVIDIA or AMD, for $129 once. The free download restores 60-second clips with a small watermark, so try one of yours first.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) does this for you. It reads each clip, deinterlaces only when the clip is interlaced, and its restoration models are trained to repair compression damage rather than sharpen it. On clips 288 pixels tall or less, the Generative mode runs the same deblock pass shown above before the detail model sees the picture. It runs on your own Windows or Linux PC, NVIDIA or AMD, for $129 once. The free download restores 60-second clips with a small watermark, so try one of yours first. It can also smooth motion to 50 or 60 fps, and saves MP4, ProRes 422 HQ for editing, or lossless FFV1 for archiving.
 
 ## Questions
 
@@ -115,6 +115,6 @@ Related: [Deinterlacing video](https://getphoenixlabs.com/deinterlace-video) · 
 
 ## Try it on your own clip
 
-The free download restores 60-second clips with a small watermark. Pick the blockiest one you have and judge the result yourself.
+The free download restores 60-second clips with a small watermark, Generative and 4× included. Pick the blockiest one you have and judge the result yourself.
 
 [Download Phoenix](https://getphoenixlabs.com/upscaler#download)

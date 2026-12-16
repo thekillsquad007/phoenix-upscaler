@@ -16,7 +16,7 @@
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Phoenix Upscaler restoring old footage" />
-  <meta property="article:modified_time" content="2026-11-08" />
+  <meta property="article:modified_time" content="2026-12-17" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="assets/brand/products/upscaler.ico" sizes="any" />
   <link rel="icon" type="image/png" href="assets/brand/products/upscaler-mark-64.png" />
@@ -34,7 +34,7 @@
         "description": "Most AI video upscalers assume an NVIDIA card. What works on a Radeon, which cards run diffusion upscaling, how fast it is, and what we had to fix.",
         "image": "https://getphoenixlabs.com/assets/social/upscaler.jpg",
         "datePublished": "2026-11-08",
-        "dateModified": "2026-11-08",
+        "dateModified": "2026-12-17",
         "author": {
           "@type": "Organization",
           "@id": "https://getphoenixlabs.com/#org",
@@ -145,7 +145,7 @@
     <p class="badge">AMD and Radeon</p>
     <h1>AI video upscaling on an AMD Radeon GPU</h1>
     <p class="lead">Most AI video upscalers are written for NVIDIA cards first and AMD cards never. A Radeon can do the job. Lighter neural upscalers run on almost any recent card, and the heavy diffusion models run on the newer ones through AMD's ROCm. It takes more setup, and it's slower than NVIDIA. Here's what works, on which cards, and what we had to fix to get there.</p>
-    <p class="muted page-date">Updated <time datetime="2026-11-08">8 November 2026</time></p>
+    <p class="muted page-date">Updated <time datetime="2026-12-17">17 December 2026</time></p>
 
     <h2>Two kinds of AI upscaler, and why AMD support differs</h2>
     <ul>
@@ -186,7 +186,7 @@
     <p>Diffusion upscalers on their own tend to warp on fast motion: an edge drifts a few pixels from where it was, a face changes shape slightly from frame to frame. So Phoenix never delivers the diffusion picture as it is. A conventional restore holds the shape of everything, and the diffusion output only contributes fine detail where it lines up with that. Where they disagree, the steady version wins. You get the texture without the wobble.</p>
 
     <h2>Doing it with Phoenix</h2>
-    <p><a href="/upscaler">Phoenix Upscaler</a> is a desktop app for restoring old video (tapes, DVDs, film scans, early phone clips) on Windows and Linux, NVIDIA or AMD, for $129 once with every update included. It picks the best engine your card supports. The <a href="/upscaler-guide">setup guide</a> explains exactly what the Generative install adds. The free download restores 60-second clips with a small watermark, so you can see what your Radeon does with your footage before paying. Generative mode comes with the licence.</p>
+    <p><a href="/upscaler">Phoenix Upscaler</a> is a desktop app for restoring old video (tapes, DVDs, film scans, early phone clips) on Windows and Linux, NVIDIA or AMD, for $129 once with every update included. It picks the best engine your card supports. The <a href="/upscaler-guide">setup guide</a> explains exactly what the Generative install adds. The free download restores 60-second clips with a small watermark, so you can see what your Radeon does with your footage, Generative included, before paying. It can also smooth motion to 50 or 60 fps, and saves MP4, ProRes 422 HQ for editing, or lossless FFV1 for archiving.</p>
 
     <h2>Questions</h2>
     <div class="faq">
@@ -213,7 +213,7 @@
     </div>
 
     <p class="muted">Related: <a href="/linux-video-upscaler">AI video upscaling on Linux</a> &middot; <a href="/upscale-low-resolution-video">Upscaling 240p and 360p video</a> &middot; <a href="/wan-2-2-8gb-gpu">Wan 2.2 on an 8 GB GPU</a> &middot; <a href="/upscaler-guide">Phoenix Upscaler guide</a> &middot; <a href="/restore-old-video">How to restore old video</a> &middot; <a href="/vhs-restoration-software">Restoring VHS tapes at home</a> &middot; <a href="/old-phone-video">Making old phone video look better</a></p>
-    <div class="content-cta"><h2>See what your Radeon can do</h2><p>The free download restores 60-second clips with a small watermark. Generative mode comes with the licence.</p><a class="btn btn-primary" href="/upscaler#download">Download Phoenix</a></div>
+    <div class="content-cta"><h2>See what your Radeon can do</h2><p>The free download restores 60-second clips with a small watermark, Generative included.</p><a class="btn btn-primary" href="/upscaler#download">Download Phoenix</a></div>
   </main>
   <p class="muted" style="text-align:center;padding:0 16px 24px">Real-ESRGAN, FlashVSR, SeedVR and Video2X are named only to describe what Phoenix runs or compares against. They belong to their makers, and Phoenix Labs is independent and not affiliated with or endorsed by them.</p>
 <footer class="site-foot">

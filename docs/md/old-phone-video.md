@@ -10,7 +10,7 @@ Old phone video
 
 Find the original file, not a copy that went through a chat app. Clean up the compression and noise with a restoration model instead of a sharpening filter. Then upscale it once, to 1080p. Most clips from the early 2010s come out clean and steady enough for a modern screen, and faces that filled the frame improve the most.
 
-Updated 28 September 2026
+Updated 17 December 2026
 
 ## Why old phone videos look so bad now
 
@@ -53,7 +53,7 @@ It can clean up compression blocks, noise and softness, and give you a steady pi
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) handles the restoring and upscaling for you: it reads each clip, deinterlaces only when it needs to, and picks its own settings for the source. It runs on your own Windows or Linux PC for $129 once, nothing uploads, and the free download restores 60-second clips so you can try your own footage first. On a Mac, or straight from your phone's browser, [Cloud Restore](https://getphoenixlabs.com/studio) does the same restoration on our GPUs, from $2.99 a clip.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) handles the restoring and upscaling for you: it reads each clip, deinterlaces only when it needs to, and picks its own settings for the source. It runs on your own Windows or Linux PC for $129 once, nothing uploads, and the free download restores 60-second clips so you can try your own footage first. On a Mac, or straight from your phone's browser, [Cloud Restore](https://getphoenixlabs.com/studio) does the same restoration on our GPUs, from $2.99 a clip. It can also smooth motion to 50 or 60 fps, and saves MP4, ProRes 422 HQ for editing, or lossless FFV1 for archiving.
 
 ## Questions
 
@@ -85,6 +85,6 @@ Related: [Deinterlacing video](https://getphoenixlabs.com/deinterlace-video) · 
 
 ## Try it on one of your clips
 
-The free download restores 60-second clips with a small watermark. Pick one with a face in it and judge the result yourself.
+The free download restores 60-second clips with a small watermark, Generative and 4× included. Pick one with a face in it and judge the result yourself.
 
 [Download Phoenix](https://getphoenixlabs.com/upscaler#download)

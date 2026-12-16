@@ -10,7 +10,7 @@ DVD
 
 A wedding DVD, a tape transfer from the 2000s, a camcorder that burned straight to disc: on a modern TV they all look soft, smeared and a little blocky. A DVD is a better source than the tape it often came from, so it scales up well, but only if you copy it off the disc cleanly and fix two quirks first.
 
-Updated 20 November 2026
+Updated 17 December 2026
 
 ## What's on a DVD
 
@@ -82,7 +82,7 @@ Done this way, a home DVD at 1080p looks like a clean, steady, slightly soft HD 
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) takes the cleaned file from the steps above and does the rest. It checks for interlacing and only deinterlaces when it's there, and its restoration models are trained to repair compression damage rather than sharpen it. Generative mode rebuilds texture in faces and fabric, then finishes at up to 1080p. It runs on your own Windows or Linux PC, NVIDIA or AMD, for $129 once. It also reads the pixel shape the DVD declares and restores the picture at its proper 4:3 or 16:9 shape, so you can skip step 2. The free download restores 60-second clips with a small watermark, so try a chapter of yours before you buy.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) takes the cleaned file from the steps above and does the rest. It checks for interlacing and only deinterlaces when it's there, and its restoration models are trained to repair compression damage rather than sharpen it. Generative mode rebuilds texture in faces and fabric, then finishes at up to 1080p. It runs on your own Windows or Linux PC, NVIDIA or AMD, for $129 once. It also reads the pixel shape the DVD declares and restores the picture at its proper 4:3 or 16:9 shape, so you can skip step 2. The free download restores 60-second clips with a small watermark, so try a chapter of yours before you buy. It can also smooth motion to 50 or 60 fps, and saves MP4, ProRes 422 HQ for editing, or lossless FFV1 for archiving.
 
 ## Questions
 
@@ -110,6 +110,6 @@ Related: [Deinterlacing video](https://getphoenixlabs.com/deinterlace-video) · 
 
 ## Try it on one chapter
 
-The free download restores 60-second clips with a small watermark. Pick a scene with faces in it and judge the result yourself.
+The free download restores 60-second clips with a small watermark, Generative and 4× included. Pick a scene with faces in it and judge the result yourself.
 
 [Download Phoenix](https://getphoenixlabs.com/upscaler#download)

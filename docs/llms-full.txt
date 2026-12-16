@@ -383,6 +383,14 @@ Hair, fabric, the lettering on a sign. Things the tape blurred into a smudge com
 
 Film should still look like film. Phoenix puts texture back so the result doesn't go plastic.
 
+### Smooths the motion
+
+Turn choppy 25 or 30 fps into smooth 50 or 60 fps, or just change the frame rate and leave the picture alone. [How it works](https://getphoenixlabs.com/increase-video-frame-rate).
+
+### Saves what you need
+
+MP4 to watch anywhere, ProRes 422 HQ to edit in Premiere or Resolve, or lossless FFV1 to archive.
+
 1. 1 Drag your video onto the window.
 2. 2 Phoenix reads the footage and picks its own settings.
 3. 3 Go and make a cup of tea.
@@ -413,7 +421,7 @@ The Business licence is for paid work on other people's footage: transfer servic
 
 ### Try it first
 
-The free download restores 60-second clips with a small watermark, so you can point it at your own tape and see the result before paying anything.
+The free download restores 60-second clips with a small watermark, with Generative and 4× included, so you can point it at your own tape and see the real result before paying anything.
 
 ### Compared to the alternative
 
@@ -1055,7 +1063,7 @@ Guide
 
 Tapes, DVDs, film scans and the phone clips you shot ten years ago all go soft in different ways. Fix the damage in the right order and they can look good on a modern screen. Fix it in the wrong order and you mostly get sharper noise.
 
-Updated 26 November 2026
+Updated 17 December 2026
 
 ## First, work out what's actually wrong
 
@@ -1098,7 +1106,7 @@ It can't recover detail the camera never recorded. A shot that was out of focus 
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) does steps two to six for you. It reads the footage, deinterlaces when it needs to, and picks its own settings for the source. It runs on your own PC for $129 once, and the free download restores 60-second clips so you can try your own footage first. No gaming PC? [Cloud Restore](https://getphoenixlabs.com/studio) does the same restoration on our GPUs, from $2.99 a clip.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) does steps two to six for you. It reads the footage, deinterlaces when it needs to, and picks its own settings for the source. It runs on your own PC for $129 once, and the free download restores 60-second clips so you can try your own footage first. No gaming PC? [Cloud Restore](https://getphoenixlabs.com/studio) does the same restoration on our GPUs, from $2.99 a clip. It can also smooth motion to 50 or 60 fps, and saves MP4, ProRes 422 HQ for editing, or lossless FFV1 for archiving.
 
 ## Questions
 
@@ -1138,7 +1146,7 @@ Related: [Deinterlacing video](https://getphoenixlabs.com/deinterlace-video) · 
 
 ## Try it on your own footage
 
-The free download restores 60-second clips with a small watermark. Pick a short section with a face in it and judge the result yourself.
+The free download restores 60-second clips with a small watermark, Generative and 4× included. Pick a short section with a face in it and judge the result yourself.
 
 [Download Phoenix](https://getphoenixlabs.com/upscaler#download)
 
@@ -1154,7 +1162,7 @@ VHS restoration software
 
 Restoring a tape has two halves. First you capture it, playing it into a computer as cleanly as your VCR allows. Then restoration software fixes what the tape did to the picture: it deinterlaces, removes tape noise and rebuilds detail at a size that suits a modern screen. Phoenix Upscaler does the second half on your own Windows or Linux PC, for $129 once, and the tape never leaves your computer.
 
-Updated 26 November 2026
+Updated 17 December 2026
 
 ## What's wrong with the picture, and where it gets fixed
 
@@ -1199,7 +1207,7 @@ Old tapes hold things you may not want online: private conversations, addresses,
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) reads each capture, deinterlaces it, cleans up the tape noise and picks its own settings for the source. It opens MP4, MOV, MKV and AVI files, runs on Windows and Linux for $129 once with every update included, and the free download restores 60-second clips so you can test your own tape first. No suitable PC? [Cloud Restore](https://getphoenixlabs.com/studio) runs the same restoration on our GPUs, from $2.99 a clip.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) reads each capture, deinterlaces it, cleans up the tape noise, can reduce chroma bleed and the head-switching noise at the bottom of the frame, and picks its own settings for the source. New to capturing? Start with [how to digitize VHS tapes](https://getphoenixlabs.com/digitize-vhs-tapes). It opens MP4, MOV, MKV and AVI files, runs on Windows and Linux for $129 once with every update included, and the free download restores 60-second clips so you can test your own tape first. No suitable PC? [Cloud Restore](https://getphoenixlabs.com/studio) runs the same restoration on our GPUs, from $2.99 a clip. It can also smooth motion to 50 or 60 fps, and saves MP4, ProRes 422 HQ for editing, or lossless FFV1 for archiving.
 
 ## Questions
 
@@ -1243,7 +1251,7 @@ Related: [Deinterlacing video](https://getphoenixlabs.com/deinterlace-video) · 
 
 ## Try it on your own tape
 
-The free download restores 60-second clips with a small watermark. Restore a stretch with a face in it, then decide.
+The free download restores 60-second clips with a small watermark, Generative and 4× included. Restore a stretch with a face in it, then decide.
 
 [Download Phoenix](https://getphoenixlabs.com/upscaler#download)
 
@@ -1259,7 +1267,7 @@ Old phone video
 
 Find the original file, not a copy that went through a chat app. Clean up the compression and noise with a restoration model instead of a sharpening filter. Then upscale it once, to 1080p. Most clips from the early 2010s come out clean and steady enough for a modern screen, and faces that filled the frame improve the most.
 
-Updated 28 September 2026
+Updated 17 December 2026
 
 ## Why old phone videos look so bad now
 
@@ -1302,7 +1310,7 @@ It can clean up compression blocks, noise and softness, and give you a steady pi
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) handles the restoring and upscaling for you: it reads each clip, deinterlaces only when it needs to, and picks its own settings for the source. It runs on your own Windows or Linux PC for $129 once, nothing uploads, and the free download restores 60-second clips so you can try your own footage first. On a Mac, or straight from your phone's browser, [Cloud Restore](https://getphoenixlabs.com/studio) does the same restoration on our GPUs, from $2.99 a clip.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) handles the restoring and upscaling for you: it reads each clip, deinterlaces only when it needs to, and picks its own settings for the source. It runs on your own Windows or Linux PC for $129 once, nothing uploads, and the free download restores 60-second clips so you can try your own footage first. On a Mac, or straight from your phone's browser, [Cloud Restore](https://getphoenixlabs.com/studio) does the same restoration on our GPUs, from $2.99 a clip. It can also smooth motion to 50 or 60 fps, and saves MP4, ProRes 422 HQ for editing, or lossless FFV1 for archiving.
 
 ## Questions
 
@@ -1334,7 +1342,7 @@ Related: [Deinterlacing video](https://getphoenixlabs.com/deinterlace-video) · 
 
 ## Try it on one of your clips
 
-The free download restores 60-second clips with a small watermark. Pick one with a face in it and judge the result yourself.
+The free download restores 60-second clips with a small watermark, Generative and 4× included. Pick one with a face in it and judge the result yourself.
 
 [Download Phoenix](https://getphoenixlabs.com/upscaler#download)
 
@@ -1350,7 +1358,7 @@ Topaz alternative
 
 Topaz Video is a good tool. Since 2025 it's only sold as a subscription, and since September 2026 Topaz Labs has belonged to Adobe. If what you mostly need is to rescue old footage rather than finish commercial work, Phoenix Upscaler does that job on your own PC for $129, once, with every update included.
 
-Updated 26 November 2026
+Updated 17 December 2026
 
 ## Side by side
 
@@ -2433,7 +2441,7 @@ Low-resolution video
 
 Put a 240p download or an early phone clip straight into an upscaler and it often comes out bigger, sharper and somehow worse: faces turn into mosaics and flat walls grow a grid. The upscaler is doing its job. It's sharpening what you gave it, and most of what a tiny, heavily compressed clip holds is compression damage. Clean that up first, then upscale once.
 
-Updated 8 November 2026
+Updated 17 December 2026
 
 ## See the difference
 
@@ -2510,7 +2518,7 @@ Cleaned up and upscaled, a 240p clip looks like a soft but clean video: real fac
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) does this for you. It reads each clip, deinterlaces only when the clip is interlaced, and its restoration models are trained to repair compression damage rather than sharpen it. On clips 288 pixels tall or less, the Generative mode runs the same deblock pass shown above before the detail model sees the picture. It runs on your own Windows or Linux PC, NVIDIA or AMD, for $129 once. The free download restores 60-second clips with a small watermark, so try one of yours first.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) does this for you. It reads each clip, deinterlaces only when the clip is interlaced, and its restoration models are trained to repair compression damage rather than sharpen it. On clips 288 pixels tall or less, the Generative mode runs the same deblock pass shown above before the detail model sees the picture. It runs on your own Windows or Linux PC, NVIDIA or AMD, for $129 once. The free download restores 60-second clips with a small watermark, so try one of yours first. It can also smooth motion to 50 or 60 fps, and saves MP4, ProRes 422 HQ for editing, or lossless FFV1 for archiving.
 
 ## Questions
 
@@ -2538,7 +2546,7 @@ Related: [Deinterlacing video](https://getphoenixlabs.com/deinterlace-video) · 
 
 ## Try it on your own clip
 
-The free download restores 60-second clips with a small watermark. Pick the blockiest one you have and judge the result yourself.
+The free download restores 60-second clips with a small watermark, Generative and 4× included. Pick the blockiest one you have and judge the result yourself.
 
 [Download Phoenix](https://getphoenixlabs.com/upscaler#download)
 
@@ -2554,7 +2562,7 @@ AMD and Radeon
 
 Most AI video upscalers are written for NVIDIA cards first and AMD cards never. A Radeon can do the job. Lighter neural upscalers run on almost any recent card, and the heavy diffusion models run on the newer ones through AMD's ROCm. It takes more setup, and it's slower than NVIDIA. Here's what works, on which cards, and what we had to fix to get there.
 
-Updated 8 November 2026
+Updated 17 December 2026
 
 ## Two kinds of AI upscaler, and why AMD support differs
 
@@ -2595,7 +2603,7 @@ Diffusion upscalers on their own tend to warp on fast motion: an edge drifts a f
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) is a desktop app for restoring old video (tapes, DVDs, film scans, early phone clips) on Windows and Linux, NVIDIA or AMD, for $129 once with every update included. It picks the best engine your card supports. The [setup guide](https://getphoenixlabs.com/upscaler-guide) explains exactly what the Generative install adds. The free download restores 60-second clips with a small watermark, so you can see what your Radeon does with your footage before paying. Generative mode comes with the licence.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) is a desktop app for restoring old video (tapes, DVDs, film scans, early phone clips) on Windows and Linux, NVIDIA or AMD, for $129 once with every update included. It picks the best engine your card supports. The [setup guide](https://getphoenixlabs.com/upscaler-guide) explains exactly what the Generative install adds. The free download restores 60-second clips with a small watermark, so you can see what your Radeon does with your footage, Generative included, before paying. It can also smooth motion to 50 or 60 fps, and saves MP4, ProRes 422 HQ for editing, or lossless FFV1 for archiving.
 
 ## Questions
 
@@ -2623,7 +2631,7 @@ Related: [AI video upscaling on Linux](https://getphoenixlabs.com/linux-video-up
 
 ## See what your Radeon can do
 
-The free download restores 60-second clips with a small watermark. Generative mode comes with the licence.
+The free download restores 60-second clips with a small watermark, Generative included.
 
 [Download Phoenix](https://getphoenixlabs.com/upscaler#download)
 
@@ -2639,7 +2647,7 @@ Deinterlacing
 
 You play an old tape capture or a DVD on your computer and everything that moves has fine horizontal stripes along its edges, like a comb. Nothing is broken. The video is interlaced, a trick from the days of tube TVs, and your screen is showing it the wrong way. A deinterlacer fixes it, and it's the first thing any restoration should do.
 
-Updated 20 November 2026
+Updated 17 December 2026
 
 ## What interlacing is
 
@@ -2737,7 +2745,7 @@ ffmpeg -i film_dvd.mkv -vf "fieldmatch,bwdif=deint=interlaced,decimate" \
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) handles this step for you. It checks each clip, deinterlaces only when the clip is interlaced, and keeps the original frame rate. In Generative mode it also measures the combing with idet, so a capture that's wrongly labelled progressive still gets fixed and a real progressive file is left alone. Then it denoises and restores detail, in that order. It doesn't undo 3:2 pulldown, so run the inverse telecine command above on a film-sourced NTSC disc first. Phoenix runs on your own Windows or Linux PC, NVIDIA or AMD, for $129 once, and the free download restores 60-second clips with a small watermark.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) handles this step for you. It checks each clip, deinterlaces only when the clip is interlaced, and keeps the original frame rate. In Generative mode it also measures the combing with idet, so a capture that's wrongly labelled progressive still gets fixed and a real progressive file is left alone. Then it denoises and restores detail, in that order. It doesn't undo 3:2 pulldown, so run the inverse telecine command above on a film-sourced NTSC disc first. Phoenix runs on your own Windows or Linux PC, NVIDIA or AMD, for $129 once, and the free download restores 60-second clips with a small watermark. It can also smooth motion to 50 or 60 fps, and saves MP4, ProRes 422 HQ for editing, or lossless FFV1 for archiving.
 
 ## Questions
 
@@ -2765,7 +2773,7 @@ Related: [Restoring VHS tapes at home](https://getphoenixlabs.com/vhs-restoratio
 
 ## Try it on your own tape
 
-The free download restores 60-second clips with a small watermark. Pick a stretch with plenty of movement and judge the result yourself.
+The free download restores 60-second clips with a small watermark, Generative and 4× included. Pick a stretch with plenty of movement and judge the result yourself.
 
 [Download Phoenix](https://getphoenixlabs.com/upscaler#download)
 
@@ -2781,7 +2789,7 @@ DVD
 
 A wedding DVD, a tape transfer from the 2000s, a camcorder that burned straight to disc: on a modern TV they all look soft, smeared and a little blocky. A DVD is a better source than the tape it often came from, so it scales up well, but only if you copy it off the disc cleanly and fix two quirks first.
 
-Updated 20 November 2026
+Updated 17 December 2026
 
 ## What's on a DVD
 
@@ -2853,7 +2861,7 @@ Done this way, a home DVD at 1080p looks like a clean, steady, slightly soft HD 
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) takes the cleaned file from the steps above and does the rest. It checks for interlacing and only deinterlaces when it's there, and its restoration models are trained to repair compression damage rather than sharpen it. Generative mode rebuilds texture in faces and fabric, then finishes at up to 1080p. It runs on your own Windows or Linux PC, NVIDIA or AMD, for $129 once. It also reads the pixel shape the DVD declares and restores the picture at its proper 4:3 or 16:9 shape, so you can skip step 2. The free download restores 60-second clips with a small watermark, so try a chapter of yours before you buy.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) takes the cleaned file from the steps above and does the rest. It checks for interlacing and only deinterlaces when it's there, and its restoration models are trained to repair compression damage rather than sharpen it. Generative mode rebuilds texture in faces and fabric, then finishes at up to 1080p. It runs on your own Windows or Linux PC, NVIDIA or AMD, for $129 once. It also reads the pixel shape the DVD declares and restores the picture at its proper 4:3 or 16:9 shape, so you can skip step 2. The free download restores 60-second clips with a small watermark, so try a chapter of yours before you buy. It can also smooth motion to 50 or 60 fps, and saves MP4, ProRes 422 HQ for editing, or lossless FFV1 for archiving.
 
 ## Questions
 
@@ -2881,7 +2889,7 @@ Related: [Deinterlacing video](https://getphoenixlabs.com/deinterlace-video) · 
 
 ## Try it on one chapter
 
-The free download restores 60-second clips with a small watermark. Pick a scene with faces in it and judge the result yourself.
+The free download restores 60-second clips with a small watermark, Generative and 4× included. Pick a scene with faces in it and judge the result yourself.
 
 [Download Phoenix](https://getphoenixlabs.com/upscaler#download)
 
@@ -2897,7 +2905,7 @@ Linux
 
 Search for a video upscaler and most of what comes up, Topaz Video AI included, is Windows and Mac only. Linux has real options, though. Some are free and some take an evening of setup. Here's what each one is good at, what hardware it wants, and which to pick for old home video in particular.
 
-Updated 20 November 2026
+Updated 17 December 2026
 
 ## The short version
 
@@ -2920,7 +2928,7 @@ It works one frame at a time, with models trained mostly on still images and ani
 
 ## Phoenix Upscaler
 
-[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) ships as an AppImage. Its Linux version runs Generative mode: a video diffusion model that rebuilds texture in faces, fabric and hair instead of only sharpening edges, while a second, source-faithful pass keeps people looking like themselves. Before that it works out what each clip needs. It deinterlaces interlaced tape and DVD captures, and deblocks heavily compressed low-resolution clips before the detail model sees them. You pick a clip and a quality level, and it does the rest.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) ships as an AppImage. Its Linux version runs Generative mode: a video diffusion model that rebuilds texture in faces, fabric and hair instead of only sharpening edges, while a second, source-faithful pass keeps people looking like themselves. Before that it works out what each clip needs. It deinterlaces interlaced tape and DVD captures, and deblocks heavily compressed low-resolution clips before the detail model sees them. You pick a clip and a quality level, and it does the rest. It can also smooth motion to 50 or 60 fps, and saves MP4, ProRes 422 HQ for editing, or lossless FFV1 for archiving.
 
 - **Graphics card:** AMD Radeon RX 6000 series or newer, or NVIDIA, with 8 GB of video memory or more.
 - **Setup:** the first time, the app downloads its own Python environment, PyTorch (ROCm or CUDA) and the model, about 25 GB, in 30 to 90 minutes. Nothing needs root. If your account isn't allowed to use the GPU for compute yet, the app shows the one command that fixes it.
@@ -3460,6 +3468,11 @@ Updated 12 December 2026
 - [AI upscaling on AMD](https://getphoenixlabs.com/ai-video-upscaling-amd-gpu)
 - [Upscaling on Linux](https://getphoenixlabs.com/linux-video-upscaler)
 - [Topaz alternative](https://getphoenixlabs.com/topaz-video-ai-alternative)
+- [AI video enhancer](https://getphoenixlabs.com/ai-video-enhancer)
+- [Upscaling AI-generated video](https://getphoenixlabs.com/upscale-ai-generated-video)
+- [Increasing frame rate to 60 fps](https://getphoenixlabs.com/increase-video-frame-rate)
+- [Digitizing VHS tapes](https://getphoenixlabs.com/digitize-vhs-tapes)
+- [SeedVR2 alternative](https://getphoenixlabs.com/seedvr2-alternative)
 
 ## Cloud Restore
 
@@ -3484,3 +3497,304 @@ Updated 12 December 2026
 ## Can't find what you need?
 
 [Email support](mailto:support@phoenixlabs.space)
+
+---
+title: "AI video enhancer for old and low-quality video | Phoenix Upscaler"
+description: "What an AI video enhancer actually does to blurry, noisy or low-resolution video, how to pick one, and how to run one on your own PC without uploading anything."
+url: https://getphoenixlabs.com/ai-video-enhancer
+---
+
+Video enhancing
+
+# AI video enhancer: what it can fix, and what it can't
+
+An AI video enhancer takes a video that looks soft, noisy or blocky and makes it look cleaner and sharper. The good ones do it in a few separate steps, and the order matters more than the brand name on the box.
+
+Updated 17 December 2026
+
+## What a video enhancer does
+
+Under the hood, "enhance" is usually four jobs done in order:
+
+- **Fix the format.** Deinterlace tape and DVD footage so moving edges stop combing.
+- **Clean.** Remove noise, grain that isn't grain, compression blocks and colour bleed.
+- **Rebuild detail.** An AI model adds the fine texture that the low resolution or compression threw away, usually while upscaling 2× or 4×.
+- **Smooth motion** (optional). Frame interpolation adds in-between frames, so 25 or 30 fps footage plays at 50 or 60.
+
+Tools that skip the first two steps and go straight to "AI upscale" tend to sharpen the noise along with the picture.
+
+## Where the waxy look comes from
+
+Most complaints about AI enhancers are the same: skin turns to plastic and faces change shape. That happens when the model replaces the picture instead of adding to it. A better approach keeps the original frame as the base and only takes the fine detail from the AI, which keeps people looking like themselves.
+
+No enhancer can bring back detail the camera never recorded. It can only make a believable guess, so be wary of before/after shots that look too perfect.
+
+## Online or on your own PC?
+
+Online enhancers are easy, but you upload your video, wait in a queue, and usually pay per minute or by subscription. A desktop enhancer runs on your graphics card, keeps your footage private, and costs nothing per video once you own it. The trade-off is that you need a reasonably modern GPU.
+
+## Doing it with Phoenix
+
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) runs all four steps on your own Windows or Linux PC, on NVIDIA or AMD. It reads the clip, deinterlaces and cleans it only when needed, rebuilds detail up to 4K with a generative model that adds to the original frame, and can smooth motion to 50 or 60 fps. It saves MP4, ProRes 422 HQ or lossless FFV1. It costs $129 once, with no subscription.
+
+## Questions
+
+### What is the best AI video enhancer?
+
+It depends on the footage. For old tape, DVD and early phone video, pick one that deinterlaces and denoises before it upscales, and that keeps faces faithful. Try two or three on the same 30-second clip and compare them side by side.
+
+### Can an AI video enhancer fix a blurry video?
+
+It can make a soft or low-resolution video noticeably sharper and cleaner. It can't fix heavy motion blur or a badly out-of-focus shot, because that detail was never recorded.
+
+### Is there a free AI video enhancer?
+
+Phoenix's free download enhances 60-second clips with a small watermark. Open-source tools like Video2X and Real-ESRGAN are free but take more setup and don't clean tape damage.
+
+### Do I need a powerful computer?
+
+For AI detail, a graphics card with 8 GB of memory or more helps a lot. If you don't have one, [Phoenix Cloud Restore](https://getphoenixlabs.com/studio) runs the same restore in the cloud, priced per video.
+
+## Try it on your own footage
+
+The free download restores 60-second clips with a small watermark, Generative and 4× included. Judge the result on a clip you care about.
+
+[Download Phoenix](https://getphoenixlabs.com/upscaler#download)
+
+---
+title: "Upscale AI-generated video (Flow, Veo, Kling, Grok) | Phoenix Upscaler"
+description: "AI video tools export soft 480p or 720p clips. How to upscale AI-generated video from Google Flow, Veo, Kling, Grok or Wan to 1080p or 4K without the warping."
+url: https://getphoenixlabs.com/upscale-ai-generated-video
+---
+
+AI video
+
+# How to upscale AI-generated video to 1080p and 4K
+
+Clips from Google Flow, Veo, Kling, Grok, Wan and other AI video tools often come out at 480p or 720p, and even the 1080p ones are soft. Upscaling them is a different job from restoring old tape, and a few habits make a big difference.
+
+Updated 17 December 2026
+
+## Why AI clips look soft
+
+Video models render at a low size and stretch the result, and the export is compressed again on the way out. So you get smooth, slightly mushy textures, fine detail that shimmers from frame to frame, and hair and fabric that turn into blur when things move.
+
+## What to do before you upscale
+
+- **Download the best export.** Pick the highest resolution and quality the tool offers. Upscaling a re-compressed copy from social media gives worse results.
+- **Trim first.** Cut the clip to the part you'll use. It's faster and you don't waste a render on a bad tail.
+- **Keep the frame rate.** Many AI clips are 24 fps. If motion looks choppy, add frame interpolation after upscaling, not before.
+
+## Picking a scale
+
+2× is usually enough: 720p becomes 1440p, which looks clean on a 1080p or 4K timeline. Go to 4× for 480p clips, or when you need true 4K delivery. A video upscaler built for real footage keeps the look consistent from frame to frame, so details don't crawl.
+
+## Doing it with Phoenix
+
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) upscales AI clips on your own NVIDIA or AMD graphics card, up to 4K, with a generative model that keeps the clip's look instead of re-imagining it. It can also smooth 24 fps clips to 48 or 60 fps and save ProRes 422 HQ for editing. If you make the clips yourself, [Phoenix Motion](https://getphoenixlabs.com/motion) turns a still image into a five-second clip with sound.
+
+## Questions
+
+### Can I upscale a Veo or Flow clip to 4K?
+
+Yes. Export the highest quality the tool gives you, then upscale 2× or 4×. A clean 720p clip goes to 4K well. A heavily compressed one comes out sharper but keeps some of its artefacts.
+
+### Will upscaling fix warping or morphing in an AI video?
+
+No. Upscaling adds detail and sharpness, but it can't fix a hand with six fingers or a face that changes between frames. Fix that in the generation, then upscale.
+
+### Is it better to upscale or regenerate at a higher resolution?
+
+If the tool offers a higher-resolution mode, use it, then upscale on top. If not, upscaling is much cheaper than paying for more generations.
+
+### Does Phoenix upload my clips?
+
+No. Phoenix runs on your own computer, and your clips never leave it.
+
+## Try it on your own footage
+
+The free download restores 60-second clips with a small watermark, Generative and 4× included. Judge the result on a clip you care about.
+
+[Download Phoenix](https://getphoenixlabs.com/upscaler#download)
+
+---
+title: "Increase video frame rate to 60 fps with AI interpolation | Phoenix Upscaler"
+description: "Turn 24, 25 or 30 fps video into smooth 50 or 60 fps with AI frame interpolation on your NVIDIA or AMD GPU, without wobble or ghosting."
+url: https://getphoenixlabs.com/increase-video-frame-rate
+---
+
+Frame interpolation
+
+# How to increase a video's frame rate to 60 fps
+
+Frame interpolation makes video smoother by creating new frames between the real ones, so 25 or 30 fps plays at 50 or 60. AI interpolation does this far better than the old blending methods, but fast motion and scene cuts still need care.
+
+Updated 17 December 2026
+
+## How AI frame interpolation works
+
+The software looks at two neighbouring frames, works out how every part of the picture moved, and draws the frame halfway between. Do that for every pair and 30 fps becomes 60. Older methods just blended the two frames, which gives ghosting. Optical-flow AI models like RIFE draw a real in-between picture.
+
+## Where it goes wrong
+
+- **Scene cuts.** A frame "between" two different shots is a smeared mix. Good tools detect cuts and repeat a frame instead.
+- **Fast motion and thin parts.** A car's antenna, a spoiler or a swinging arm can wobble or ripple when the motion is large. A slower, higher-quality setting helps most here.
+- **Hands, text and fences.** Repeating patterns confuse motion estimation.
+
+Always check a few seconds of the hardest motion in your clip before you run the whole thing.
+
+## 24, 25, 30, 50 or 60?
+
+Pick the target that matches where the video will be watched. 60 fps for screens and online video in NTSC countries, 50 fps for PAL broadcast or European projects. 2× (24 to 48, 30 to 60) keeps every original frame and only adds new ones in between. That's the cleanest choice when it fits.
+
+## Keep the picture untouched
+
+If you only want smoother motion, use an interpolation-only mode, so the picture isn't re-processed, and save to an editing codec like ProRes 422 HQ so nothing is lost before your edit.
+
+## Doing it with Phoenix
+
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) interpolates to 2×, 50 or 60 fps on your own NVIDIA or AMD graphics card. Choose "Smooth motion only" to leave the picture untouched, pick Best for fast motion or Fast for quick jobs, and it detects scene cuts on its own. It saves 10-bit ProRes 422 HQ, MP4 or lossless FFV1. You can also restore and upscale in the same run.
+
+## Questions
+
+### Can I convert 30 fps to 60 fps without losing quality?
+
+Yes. 2× interpolation keeps every original frame and adds one new frame between each pair, and an interpolation-only mode leaves the picture itself untouched. Save to ProRes or a lossless codec to avoid another round of compression.
+
+### Why do moving objects wobble after interpolation?
+
+The model has to guess how parts of the picture moved, and with large, fast motion it sometimes guesses wrong on thin or small parts. Use the highest quality setting, and check the hardest shot first.
+
+### Does frame interpolation work on AMD graphics cards?
+
+Phoenix's interpolation runs on AMD Radeon and NVIDIA GeForce cards on Windows and Linux.
+
+### Should I interpolate before or after upscaling?
+
+Upscale first, then interpolate. The motion model works better on a cleaner picture. Phoenix does both in that order when you ask for both.
+
+## Try it on your own footage
+
+The free download restores 60-second clips with a small watermark, Generative and 4× included. Judge the result on a clip you care about.
+
+[Download Phoenix](https://getphoenixlabs.com/upscaler#download)
+
+---
+title: "How to digitize VHS tapes at home (and restore them) | Phoenix Upscaler"
+description: "What you need to convert VHS to digital at home: VCR, capture device, settings that keep quality, and how to clean up the capture afterwards."
+url: https://getphoenixlabs.com/digitize-vhs-tapes
+---
+
+VHS to digital
+
+# How to digitize VHS tapes at home, then restore them
+
+Converting VHS to digital at home takes a working VCR, a capture device and an evening. The capture is where most quality is won or lost. Restoration can clean up a good capture, but it can't save a bad one.
+
+Updated 17 December 2026
+
+## What you need
+
+- **A working VCR.** Clean the heads first. A dirty head causes most snow and dropouts. If you can, use a better deck (S-VHS decks often play standard VHS more cleanly).
+- **A capture device.** A USB video capture adapter with composite or S-Video input. S-Video gives a cleaner picture than the yellow composite plug when your deck has it.
+- **Capture software.** OBS Studio or VirtualDub2 are free. Many cheap USB converters ship with their own software, which often compresses heavily. Use OBS instead if you can.
+
+## Capture settings that keep quality
+
+- Capture at the tape's native size: 720×480 (NTSC) or 720×576 (PAL). Don't upscale during capture.
+- Keep it interlaced. Don't let the capture software deinterlace. Do that later with a proper deinterlacer.
+- Use a high bitrate or a lossless codec. Files get big (about 20 to 30 GB per hour lossless), but you only capture once.
+- Record a few seconds before and after each recording so nothing gets cut off.
+
+## Common problems
+
+- **Jittery line at the bottom of the frame.** That's head-switching noise, normal on every VHS. It can be masked or cleaned afterwards.
+- **Picture rolls or drops out.** Try another VCR, or a capture device with a time base corrector (TBC).
+- **Colours bleed past edges.** Chroma bleed is part of how VHS stores colour. It can be reduced in restoration.
+
+## Then restore it
+
+Once you have a clean capture, [Phoenix Upscaler](https://getphoenixlabs.com/upscaler) deinterlaces it, removes noise, reduces chroma bleed and head-switching noise, and rebuilds detail up to 4K on your own PC. Keep the original capture as your archive master, and save the restore as MP4 for watching, or as ProRes or FFV1 for editing and archiving. See [VHS restoration](https://getphoenixlabs.com/vhs-restoration-software) for the restoring side in detail.
+
+## Questions
+
+### What's the cheapest way to digitize VHS?
+
+A working VCR, a $15 to $30 USB capture adapter and OBS Studio (free). The VCR's condition matters more than the adapter.
+
+### Should I use a VHS to USB converter?
+
+Yes, that's the usual way. Avoid the ones that only record to their own compressed format, and capture in OBS or VirtualDub2 at the full 720×480 or 720×576 instead.
+
+### Should I deinterlace while capturing?
+
+No. Capture interlaced and deinterlace afterwards with a good deinterlacer. The software built into cheap capture devices is usually the worst option.
+
+### Can I make my VHS look HD?
+
+Restoration makes a clean VHS capture look clearly sharper and cleaner at 1080p or 4K. It won't look like footage shot on a modern camera, because the tape never recorded that detail.
+
+## Try it on your own footage
+
+The free download restores 60-second clips with a small watermark, Generative and 4× included. Judge the result on a clip you care about.
+
+[Download Phoenix](https://getphoenixlabs.com/upscaler#download)
+
+---
+title: "SeedVR2 alternative without ComfyUI | Phoenix Upscaler"
+description: "SeedVR2 needs ComfyUI, lots of VRAM and an NVIDIA card. How to get diffusion-quality video upscaling in a normal app, including on AMD GPUs."
+url: https://getphoenixlabs.com/seedvr2-alternative
+---
+
+SeedVR2
+
+# SeedVR2 alternatives: diffusion video upscaling without ComfyUI
+
+SeedVR2 is one of the best open video restoration models, and plenty of people find it through ComfyUI workflows. Then they hit the setup, the VRAM limits and the out-of-memory errors. Here's what you're getting with SeedVR2, and what else gives a similar result with less fuss.
+
+Updated 17 December 2026
+
+## What SeedVR2 is good at
+
+SeedVR2 is a diffusion model made for video restoration. It rebuilds detail convincingly, it's strong on compressed and low-resolution footage, and the 3B and 7B versions are free to download. In ComfyUI you can tune everything.
+
+## Where people get stuck
+
+- **Memory.** The 7B model wants a lot of VRAM. On 8 to 12 GB cards you're into tiling, block swap and quantised versions, and long clips run out of memory.
+- **Setup.** Custom nodes, model downloads, Python versions and workflow JSON files, all before you've restored a frame.
+- **AMD.** Most SeedVR2 setups assume NVIDIA CUDA.
+- **Tape damage.** SeedVR2 restores detail, but it doesn't deinterlace or fix VHS problems by itself, so you still need those steps first.
+
+## Alternatives
+
+- **FlashVSR.** A newer, faster diffusion video upscaler, built for long clips with less memory.
+- **Topaz Video AI.** Polished and fast, but a subscription, and NVIDIA-first.
+- **Video2X / Real-ESRGAN.** Free and light, but not diffusion: less real detail, more of a sharpened look.
+
+## Doing it with Phoenix
+
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) puts diffusion video restoration in a normal desktop app: drop in a video, pick how much detail you want, press Start. It runs a FlashVSR-based generative engine, splits long videos so they fit in memory, deinterlaces and cleans tape damage first, and blends the AI detail onto the original frame so faces stay faithful. It works on AMD Radeon as well as NVIDIA, on Windows and Linux, for $129 once.
+
+## Questions
+
+### Is SeedVR2 better than Topaz?
+
+On heavily degraded footage, many people prefer SeedVR2's detail, but it's slower and harder to run. Try both on the same short clip.
+
+### Can I run SeedVR2 on 8 GB of VRAM?
+
+Yes, with quantised models, tiling and block swap in ComfyUI, but it's slow and long clips are tricky. A model built for low memory, like FlashVSR, is easier on 8 GB cards.
+
+### Does SeedVR2 work on AMD?
+
+Some people run it through ROCm on Linux, but it isn't straightforward. Phoenix's generative engine runs on AMD Radeon cards on Windows and Linux out of the box.
+
+### Do I need ComfyUI for Phoenix?
+
+No. Phoenix is a normal app with an installer. No nodes, workflows or Python setup.
+
+## Try it on your own footage
+
+The free download restores 60-second clips with a small watermark, Generative and 4× included. Judge the result on a clip you care about.
+
+[Download Phoenix](https://getphoenixlabs.com/upscaler#download)

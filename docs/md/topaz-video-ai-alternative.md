@@ -10,7 +10,7 @@ Topaz alternative
 
 Topaz Video is a good tool. Since 2025 it's only sold as a subscription, and since September 2026 Topaz Labs has belonged to Adobe. If what you mostly need is to rescue old footage rather than finish commercial work, Phoenix Upscaler does that job on your own PC for $129, once, with every update included.
 
-Updated 26 November 2026
+Updated 17 December 2026
 
 ## Side by side
 

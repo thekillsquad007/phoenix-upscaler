@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Increase video frame rate to 60 fps with AI interpolation | Phoenix Upscaler</title>
+  <meta name="description" content="Turn 24, 25 or 30 fps video into smooth 50 or 60 fps with AI frame interpolation on your NVIDIA or AMD GPU, without wobble or ghosting." />
+  <link rel="canonical" href="https://getphoenixlabs.com/increase-video-frame-rate" />
+  <meta name="robots" content="max-image-preview:large" />
+  <meta property="og:site_name" content="Phoenix Labs" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="How to increase a video's frame rate to 60 fps" />
+  <meta property="og:description" content="Turn 24, 25 or 30 fps video into smooth 50 or 60 fps with AI frame interpolation on your NVIDIA or AMD GPU, without wobble or ghosting." />
+  <meta property="og:url" content="https://getphoenixlabs.com/increase-video-frame-rate" />
+  <meta property="og:image" content="https://getphoenixlabs.com/assets/social/upscaler.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Phoenix Upscaler restoring old video" />
+  <meta property="article:modified_time" content="2026-12-17" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="assets/brand/products/upscaler.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="assets/brand/products/upscaler-mark-64.png" />
+  <link rel="apple-touch-icon" href="assets/brand/products/upscaler-touch.png" />
+  <meta name="theme-color" content="#0b0c0e" />
+  <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="styles.css?v=f7167d79" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to increase a video's frame rate to 60 fps",
+      "description": "Turn 24, 25 or 30 fps video into smooth 50 or 60 fps with AI frame interpolation on your NVIDIA or AMD GPU, without wobble or ghosting.",
+      "image": "https://getphoenixlabs.com/assets/social/upscaler.jpg",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://getphoenixlabs.com/#org",
+        "name": "Phoenix Labs",
+        "url": "https://getphoenixlabs.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://getphoenixlabs.com/#org",
+        "name": "Phoenix Labs",
+        "url": "https://getphoenixlabs.com/"
+      },
+      "mainEntityOfPage": "https://getphoenixlabs.com/increase-video-frame-rate",
+      "about": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "Phoenix Upscaler",
+          "url": "https://getphoenixlabs.com/upscaler"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I convert 30 fps to 60 fps without losing quality?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. 2× interpolation keeps every original frame and adds one new frame between each pair, and an interpolation-only mode leaves the picture itself untouched. Save to ProRes or a lossless codec to avoid another round of compression."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do moving objects wobble after interpolation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The model has to guess how parts of the picture moved, and with large, fast motion it sometimes guesses wrong on thin or small parts. Use the highest quality setting, and check the hardest shot first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does frame interpolation work on AMD graphics cards?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Phoenix's interpolation runs on AMD Radeon and NVIDIA GeForce cards on Windows and Linux."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I interpolate before or after upscaling?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Upscale first, then interpolate. The motion model works better on a cleaner picture. Phoenix does both in that order when you ask for both."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body><!--email_off-->
+  <header class="nav">
+  <a class="brand" href="/"><img class="brand-mark" src="assets/brand/phoenix-mark-96.png" alt="" width="30" height="30" /><span>Phoenix Labs</span></a>
+  <nav class="nav-links" id="site-menu" aria-label="Products">
+    <a href="/upscaler">Upscaler</a>
+    <a href="/studio">Cloud Restore</a>
+    <a href="/motion">Motion</a>
+    <a href="/editor">Editor</a>
+    <a href="/local-ai">Local AI</a>
+  </nav>
+  <a class="btn btn-sm nav-cta" href="/upscaler#download">Download Phoenix</a>
+  <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-menu"><span></span></button>
+</header>
+  <main class="content-page">
+    <p class="badge">Frame interpolation</p>
+    <h1>How to increase a video's frame rate to 60 fps</h1>
+    <p class="lead">Frame interpolation makes video smoother by creating new frames between the real ones, so 25 or 30 fps plays at 50 or 60. AI interpolation does this far better than the old blending methods, but fast motion and scene cuts still need care.</p>
+    <p class="muted page-date">Updated <time datetime="2026-12-17">17 December 2026</time></p>
+
+    <h2>How AI frame interpolation works</h2>
+    <p>The software looks at two neighbouring frames, works out how every part of the picture moved, and draws the frame halfway between. Do that for every pair and 30 fps becomes 60. Older methods just blended the two frames, which gives ghosting. Optical-flow AI models like RIFE draw a real in-between picture.</p>
+
+    <h2>Where it goes wrong</h2>
+    <ul>
+      <li><strong>Scene cuts.</strong> A frame &quot;between&quot; two different shots is a smeared mix. Good tools detect cuts and repeat a frame instead.</li>
+      <li><strong>Fast motion and thin parts.</strong> A car's antenna, a spoiler or a swinging arm can wobble or ripple when the motion is large. A slower, higher-quality setting helps most here.</li>
+      <li><strong>Hands, text and fences.</strong> Repeating patterns confuse motion estimation.</li>
+    </ul>
+    <p>Always check a few seconds of the hardest motion in your clip before you run the whole thing.</p>
+
+    <h2>24, 25, 30, 50 or 60?</h2>
+    <p>Pick the target that matches where the video will be watched. 60 fps for screens and online video in NTSC countries, 50 fps for PAL broadcast or European projects. 2× (24 to 48, 30 to 60) keeps every original frame and only adds new ones in between. That's the cleanest choice when it fits.</p>
+
+    <h2>Keep the picture untouched</h2>
+    <p>If you only want smoother motion, use an interpolation-only mode, so the picture isn't re-processed, and save to an editing codec like ProRes 422 HQ so nothing is lost before your edit.</p>
+
+    <h2>Doing it with Phoenix</h2>
+<a href="/upscaler">Phoenix Upscaler</a> interpolates to 2×, 50 or 60 fps on your own NVIDIA or AMD graphics card. Choose &quot;Smooth motion only&quot; to leave the picture untouched, pick Best for fast motion or Fast for quick jobs, and it detects scene cuts on its own. It saves 10-bit ProRes 422 HQ, MP4 or lossless FFV1. You can also restore and upscale in the same run.
+
+    <h2>Questions</h2>
+    <div class="faq">
+      <details>
+        <summary>Can I convert 30 fps to 60 fps without losing quality?</summary>
+        <p>Yes. 2× interpolation keeps every original frame and adds one new frame between each pair, and an interpolation-only mode leaves the picture itself untouched. Save to ProRes or a lossless codec to avoid another round of compression.</p>
+      </details>
+      <details>
+        <summary>Why do moving objects wobble after interpolation?</summary>
+        <p>The model has to guess how parts of the picture moved, and with large, fast motion it sometimes guesses wrong on thin or small parts. Use the highest quality setting, and check the hardest shot first.</p>
+      </details>
+      <details>
+        <summary>Does frame interpolation work on AMD graphics cards?</summary>
+        <p>Phoenix's interpolation runs on AMD Radeon and NVIDIA GeForce cards on Windows and Linux.</p>
+      </details>
+      <details>
+        <summary>Should I interpolate before or after upscaling?</summary>
+        <p>Upscale first, then interpolate. The motion model works better on a cleaner picture. Phoenix does both in that order when you ask for both.</p>
+      </details>
+    </div>
+    <div class="content-cta"><h2>Try it on your own footage</h2><p>The free download restores 60-second clips with a small watermark, Generative and 4× included. Judge the result on a clip you care about.</p><a class="btn btn-primary" href="/upscaler#download">Download Phoenix</a></div>
+  </main>
+  <footer class="site-foot">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="/"><img class="brand-mark" src="assets/brand/phoenix-mark-96.png" alt="" width="30" height="30" /><span>Phoenix Labs</span></a>
+      <p>Video tools that do the tedious part, on your own PC or in our cloud.</p><form class="foot-news" action="https://api.phoenixlabs.space/newsletter" method="post"><label for="news-email">Get new releases and restore tips, about once a month.</label><div class="foot-news-row"><input id="news-email" type="email" name="email" required maxlength="200" placeholder="you@example.com" autocomplete="email" /><input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp" /><input type="hidden" name="source" value="footer" /><button type="submit">Subscribe</button></div><p class="foot-news-msg" role="status" aria-live="polite"></p></form>
+    </div>
+    <div class="foot-col"><p class="foot-h">Restore</p><a href="/upscaler">Phoenix Upscaler</a><a href="/studio">Cloud Restore</a><a href="/upscaler-guide">Upscaler guide</a><a href="/cloud-restore-guide">Cloud Restore guide</a></div>
+    <div class="foot-col"><p class="foot-h">Create</p><a href="/motion">Phoenix Motion</a><a href="/motion-app">Make a clip</a><a href="/motion-guide">Motion guide</a><a href="/editor">Phoenix Editor</a><a href="/editor-guide">Editor guide</a><a href="/local-ai">Phoenix Local AI</a><a href="/local-ai-guide">Local AI guide</a></div>
+    <div class="foot-col"><p class="foot-h">Guides</p><a href="/restore-old-video">Restoring old video</a><a href="/vhs-restoration-software">VHS tapes</a><a href="/old-phone-video">Old phone video</a><a href="/topaz-video-ai-alternative">Topaz alternative</a><a href="/upscale-low-resolution-video">Upscaling 240p video</a><a href="/ai-video-upscaling-amd-gpu">AI upscaling on AMD</a><a href="/deinterlace-video">Deinterlacing video</a><a href="/upscale-dvd-to-hd">Upscaling DVDs</a><a href="/linux-video-upscaler">Upscaling on Linux</a><a href="/animate-old-photos">Animating old photos</a><a href="/wan-2-2-8gb-gpu">Wan 2.2 on 8 GB</a><a href="/auto-edit-stream-vods">Auto-editing VODs</a><a href="/offline-ai-chat-android">Offline AI on Android</a><a href="/guides">All guides</a></div>
+    <div class="foot-col"><p class="foot-h">Company</p><a href="/about">About</a><a href="/developers">API &amp; AI agents</a><a href="/affiliates">Affiliates</a><a href="mailto:support@phoenixlabs.space">Support</a><a href="https://www.instagram.com/phoenixlabs.space/" rel="me noopener">Instagram</a><a href="https://www.youtube.com/@phoenixlabsspace?sub_confirmation=1" rel="me noopener">YouTube</a><a href="https://x.com/Phoenix_Labs_" rel="me noopener">X</a><a href="https://www.linkedin.com/company/phoenixlabs-space/" rel="me noopener">LinkedIn</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/refund">Refunds</a><a href="/acceptable-use">Acceptable use</a></div>
+  </div>
+  <div class="foot-legal"><span>© 2026 Phoenix Labs</span><span>Payments handled by Creem, our Merchant of Record.</span></div>
+</footer>
+<script src="site.js?v=3ce16d14"></script>
+<!--/email_off--></body>
+</html>
