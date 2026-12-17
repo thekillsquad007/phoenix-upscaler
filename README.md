@@ -2,13 +2,13 @@
 
 **Restore and upscale old video on your own PC.**
 
-Phoenix Upscaler is a desktop app for Windows and Linux that makes old footage watchable on a modern screen. It removes tape and sensor noise, fixes the combed edges of interlaced video, and rebuilds the detail that compression threw away, then upscales up to 4K. It runs on your own graphics card, so nothing uploads. $129 once, every update included. Made by [Phoenix Labs](https://getphoenixlabs.com/).
+Phoenix Upscaler is a desktop app for Windows and Linux that makes old footage watchable on a modern screen. It removes tape and sensor noise, fixes the combed edges of interlaced video, and rebuilds the detail that compression threw away, then upscales up to 4K. It runs on your own graphics card, so nothing uploads. $129 once, every update included. Made by [Phoenix Labs](https://phoenixlabs.space/).
 
-**[Download it free](https://github.com/thekillsquad007/phoenix-upscaler/releases/latest)** · **[Website](https://getphoenixlabs.com/upscaler)** · **[No suitable PC? Restore in the cloud](https://getphoenixlabs.com/studio)**
+**[Download it free](https://github.com/thekillsquad007/phoenix-upscaler/releases/latest)** · **[Website](https://phoenixlabs.space/upscaler)** · **[No suitable PC? Restore in the cloud](https://phoenixlabs.space/studio)**
 
 ![A frame from a 1952 home movie, restored with Phoenix Upscaler](docs/assets/demo/enhanced_after.jpg)
 
-*A frame from* Texas Farm Family *(1952, public domain, via the Prelinger Archives), restored with Phoenix. Drag-to-compare before and afters are on the [website](https://getphoenixlabs.com/upscaler#proof).*
+*A frame from* Texas Farm Family *(1952, public domain, via the Prelinger Archives), restored with Phoenix. Drag-to-compare before and afters are on the [website](https://phoenixlabs.space/upscaler#proof).*
 
 ---
 
@@ -26,11 +26,11 @@ Phoenix Upscaler is a desktop app for Windows and Linux that makes old footage w
 
 ## Why pay once
 
-Topaz Video, the best-known tool for this job, has been sold only as a subscription since 2025: $299 a year. Phoenix does one job, making old footage look right again, and it costs $129 once. The [side-by-side comparison](https://getphoenixlabs.com/topaz-video-ai-alternative) covers price, platforms and when Topaz is the better pick.
+Topaz Video, the best-known tool for this job, has been sold only as a subscription since 2025: $299 a year. Phoenix does one job, making old footage look right again, and it costs $129 once. The [side-by-side comparison](https://phoenixlabs.space/topaz-video-ai-alternative) covers price, platforms and when Topaz is the better pick.
 
 ## No suitable PC?
 
-[Phoenix Cloud Restore](https://getphoenixlabs.com/studio) runs the same restoration on our GPUs, so it works from a Mac, a laptop or a phone. Upload a clip, see the price in dollars, pay for that one job, and download the result. From $2.99 a clip, and a job that fails is refunded.
+[Phoenix Cloud Restore](https://phoenixlabs.space/studio) runs the same restoration on our GPUs, so it works from a Mac, a laptop or a phone. Upload a clip, see the price in dollars, pay for that one job, and download the result. From $2.99 a clip, and a job that fails is refunded.
 
 ## What it won't do
 
@@ -38,14 +38,14 @@ Phoenix restores what the camera recorded. It can't bring back detail that was n
 
 ## Guides
 
-- [How to restore old video](https://getphoenixlabs.com/restore-old-video): working out what's wrong and fixing it in the right order
-- [How to restore VHS tapes at home](https://getphoenixlabs.com/vhs-restoration-software): capturing well, and what software can and can't fix
-- [How to make old phone videos look better](https://getphoenixlabs.com/old-phone-video): finding the best copy and what size to export
-- [Phoenix Upscaler guide](https://getphoenixlabs.com/upscaler-guide): setup, quality modes and troubleshooting
+- [How to restore old video](https://phoenixlabs.space/restore-old-video): working out what's wrong and fixing it in the right order
+- [How to restore VHS tapes at home](https://phoenixlabs.space/vhs-restoration-software): capturing well, and what software can and can't fix
+- [How to make old phone videos look better](https://phoenixlabs.space/old-phone-video): finding the best copy and what size to export
+- [Phoenix Upscaler guide](https://phoenixlabs.space/upscaler-guide): setup, quality modes and troubleshooting
 
 ## Download
 
-Get the latest build from **[Releases](https://github.com/thekillsquad007/phoenix-upscaler/releases/latest)**: a Windows installer and a Linux AppImage. No Python or command line needed. System requirements are on the [website](https://getphoenixlabs.com/upscaler#download).
+Get the latest build from **[Releases](https://github.com/thekillsquad007/phoenix-upscaler/releases/latest)**: a Windows installer and a Linux AppImage. No Python or command line needed. System requirements are on the [website](https://phoenixlabs.space/upscaler#download).
 
 ## Questions
 
@@ -63,11 +63,11 @@ On Windows, any modern NVIDIA, AMD or Intel card runs it. Generative, the mode t
 
 ## Also from Phoenix Labs
 
-- **[Phoenix Motion](https://getphoenixlabs.com/motion)** turns a still image into a five-second video with sound, from $0.59 a clip.
-- **[Phoenix Editor](https://getphoenixlabs.com/editor)** cuts the dead air out of streams and recordings and makes captioned Shorts, $99 with a year of updates.
-- AI assistants such as Claude, ChatGPT and Cursor can use Cloud Restore and Phoenix Motion through our MCP server, with a spending limit you set: [getphoenixlabs.com/developers](https://getphoenixlabs.com/developers).
+- **[Phoenix Motion](https://phoenixlabs.space/motion)** turns a still image into a five-second video with sound, from $0.59 a clip.
+- **[Phoenix Editor](https://phoenixlabs.space/editor)** cuts the dead air out of streams and recordings and makes captioned Shorts, $99 with a year of updates.
+- AI assistants such as Claude, ChatGPT and Cursor can use Cloud Restore and Phoenix Motion through our MCP server, with a spending limit you set: [phoenixlabs.space/developers](https://phoenixlabs.space/developers).
 
-(Phoenix Labs here is the video software company at getphoenixlabs.com, not the video game studio of the same name.)
+(Phoenix Labs here is the video software company at phoenixlabs.space, not the video game studio of the same name.)
 
 ---
 

@@ -15,7 +15,7 @@ Phoenix tools are listed in a handful of independent software directories. If yo
 - [![Featured on AILaunchSpace](https://ailaunch.space/assets/badges/featured.svg)](https://ailaunch.space/)
 - [![Featured on DeepLaunch.io](https://deeplaunch.io/badge/badge_light.svg)](https://deeplaunch.io/)
 - [![Featured on BestskyTools](https://assets.bestsky.tools/badges/featured-light.svg)](https://bestsky.tools?utm_source=badge)
-- [![Featured on Nick Launches](https://nicklaunches.com/badges/featured.png)](https://nicklaunches.com/)
+- [![Phoenix Labs on Nick Launches](https://nicklaunches.com/badges/featured.png)](https://nicklaunches.com/products/phoenix-labs/)
 - [![Launch List Badge](https://www.launch-list.org/badges/svg/launch_list_badge_live.svg)](https://launch-list.org/product/phoenix-labs)
 - [![Listed on CurlShip](https://curlship.com/badge.svg)](https://curlship.com)
 - [![Listed on Appa List](https://appalist.com/assets/images/badge.png)](https://appalist.com/ai/phoenix-labs)
