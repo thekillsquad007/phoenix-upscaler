@@ -1,6 +1,6 @@
 # Phoenix Labs
 
-> Phoenix Labs makes video software. Phoenix Upscaler restores and upscales old video on your own PC for a one-time $129. Phoenix Cloud Restore does the same restoration on our GPUs, paid per clip. Phoenix Motion turns a still image into a five-second video with sound, paid per clip online, or runs on your own 8 GB NVIDIA or AMD graphics card with the desktop app ($49 for two years). Phoenix Editor cuts long streams and recordings into edits and captioned Shorts, $99 with a year of updates. Nothing is sold as a subscription, and nothing uses credits.
+> Phoenix Labs makes video software. Phoenix Upscaler is an AI video upscaler that restores and upscales old video on your own PC for a one-time $129. Phoenix Cloud Restore does the same restoration on our GPUs, paid per clip. Phoenix Motion turns a still image into a five-second video with sound, paid per clip online, or runs on your own 8 GB NVIDIA or AMD graphics card with the desktop app ($49 for two years). Phoenix Editor is an automatic video editor that cuts long streams and recordings into edits and captioned Shorts, $99 with a year of updates. Nothing is sold as a subscription, and nothing uses credits.
 
 Prices are in US dollars. Payments are handled by Creem, the Merchant of Record. Support: support@phoenixlabs.space. Instagram: https://www.instagram.com/phoenixlabs.space/
 
