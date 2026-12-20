@@ -413,6 +413,8 @@ $129once
 
 Card payment handled by Creem. Your key arrives by email immediately.
 
+[Microsoft Store](https://apps.microsoft.com/detail/9MZ5X1KL22NF)[itch.io](https://phoenixlabsgames.itch.io/phoenix-upscaler)
+
 ### Restoring footage for clients?
 
 The Business licence is for paid work on other people's footage: transfer services, videographers, archivists. Same app, $299 once, on up to five computers, with priority email support. Your own and your family's videos are covered by the $129 licence, including a channel that earns money.
@@ -431,7 +433,9 @@ Topaz Video AI is where most people end up. It's good, and it's built for film c
 
 [**Windows**10 and 11, 64-bit](https://github.com/thekillsquad007/phoenix-upscaler/releases/latest)   [**Linux**AppImage](https://github.com/thekillsquad007/phoenix-upscaler/releases/latest)  **macOS**Coming later
 
-Windows 10 and 11 users can also install Phoenix Upscaler from the [Microsoft Store](https://apps.microsoft.com/detail/9MZ5X1KL22NF), or buy it on [itch.io](https://phoenixlabsgames.itch.io/phoenix-upscaler).
+### Also available from
+
+[**Microsoft Store**Windows 10 and 11](https://apps.microsoft.com/detail/9MZ5X1KL22NF)   [**itch.io**Windows and Linux · $129](https://phoenixlabsgames.itch.io/phoenix-upscaler)
 
 ### System requirements
 
@@ -714,7 +718,9 @@ Your balance lives behind a private wallet key that your browser keeps. Every to
 
 ### On your own PC
 
-Prefer to run it on your own graphics card? [Phoenix Motion desktop is on itch.io](https://phoenixlabsgames.itch.io/phoenix-motion-desktop).
+Prefer to run it on your own graphics card?
+
+ [**Phoenix Motion desktop**Windows · on itch.io](https://phoenixlabsgames.itch.io/phoenix-motion-desktop)
 
 ## What you can make
 
@@ -837,6 +843,8 @@ $99 first year
 
 $99 once, with a full year of updates included. Nothing renews: you keep using it, full quality, no watermark, no expiry. Billed and handled by Creem.
 
+[itch.io](https://phoenixlabsgames.itch.io/phoenix-editor)
+
 ### Not a subscription trap
 
 It runs on your own GPU, so you're not paying for our hosting or compute — $99 unlocks everything and includes a year of new detection models and templates (Reactor was the first). Nothing renews: Phoenix Editor keeps working exactly as it is, full quality, no watermark, forever.
@@ -851,7 +859,9 @@ Detection, transcription and rendering all happen on your own GPU. Your footage 
 
 The download is the full app. The first 7 days are a free trial with every feature unlocked and no watermark, so you can put a real VOD through it before deciding. New to it? Start with the [setup and first edit guide](https://getphoenixlabs.com/editor-guide).
 
-Also available on [itch.io](https://phoenixlabsgames.itch.io/phoenix-editor).
+### Also available from
+
+[**itch.io**Windows and Linux · $99](https://phoenixlabsgames.itch.io/phoenix-editor)
 
 ### What it needs
 
@@ -1003,6 +1013,8 @@ $9.99 once
 
 **Try it free for 7 days first**, everything unlocked and no card needed. Your licence key arrives by email; paste it into the app's Licence screen. Not right for you? [Full refund within 14 days](https://getphoenixlabs.com/refund). Billed and handled by Creem.
 
+[itch.io](https://phoenixlabsgames.itch.io/phoenix-local-ai)
+
 ### Why it costs once
 
 The models run on your phone, so you aren't paying for our servers. There is nothing for us to charge you monthly for.
@@ -1017,7 +1029,9 @@ Remove the key from the old phone in the app's Licence screen and enter it on th
 
 New to it? The [setup guide](https://getphoenixlabs.com/local-ai-guide) walks through installing, picking a model and activating your key. The download is the full app with a 7-day free trial. Open the APK on your phone; Android asks once whether your browser may install apps, then installs it. To update, download the new version here and install it over the old one; your chats stay.
 
-Also available on [itch.io](https://phoenixlabsgames.itch.io/phoenix-local-ai).
+### Also available from
+
+[**itch.io**Android APK · $9.99](https://phoenixlabsgames.itch.io/phoenix-local-ai)
 
 ### What it needs
 

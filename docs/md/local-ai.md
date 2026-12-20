@@ -105,6 +105,8 @@ $9.99 once
 
 **Try it free for 7 days first**, everything unlocked and no card needed. Your licence key arrives by email; paste it into the app's Licence screen. Not right for you? [Full refund within 14 days](https://getphoenixlabs.com/refund). Billed and handled by Creem.
 
+[itch.io](https://phoenixlabsgames.itch.io/phoenix-local-ai)
+
 ### Why it costs once
 
 The models run on your phone, so you aren't paying for our servers. There is nothing for us to charge you monthly for.
@@ -119,7 +121,9 @@ Remove the key from the old phone in the app's Licence screen and enter it on th
 
 New to it? The [setup guide](https://getphoenixlabs.com/local-ai-guide) walks through installing, picking a model and activating your key. The download is the full app with a 7-day free trial. Open the APK on your phone; Android asks once whether your browser may install apps, then installs it. To update, download the new version here and install it over the old one; your chats stay.
 
-Also available on [itch.io](https://phoenixlabsgames.itch.io/phoenix-local-ai).
+### Also available from
+
+[**itch.io**Android APK · $9.99](https://phoenixlabsgames.itch.io/phoenix-local-ai)
 
 ### What it needs
 

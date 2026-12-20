@@ -92,7 +92,9 @@ Your balance lives behind a private wallet key that your browser keeps. Every to
 
 ### On your own PC
 
-Prefer to run it on your own graphics card? [Phoenix Motion desktop is on itch.io](https://phoenixlabsgames.itch.io/phoenix-motion-desktop).
+Prefer to run it on your own graphics card?
+
+ [**Phoenix Motion desktop**Windows · on itch.io](https://phoenixlabsgames.itch.io/phoenix-motion-desktop)
 
 ## What you can make
 

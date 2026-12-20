@@ -158,6 +158,8 @@ $129once
 
 Card payment handled by Creem. Your key arrives by email immediately.
 
+[Microsoft Store](https://apps.microsoft.com/detail/9MZ5X1KL22NF)[itch.io](https://phoenixlabsgames.itch.io/phoenix-upscaler)
+
 ### Restoring footage for clients?
 
 The Business licence is for paid work on other people's footage: transfer services, videographers, archivists. Same app, $299 once, on up to five computers, with priority email support. Your own and your family's videos are covered by the $129 licence, including a channel that earns money.
@@ -176,7 +178,9 @@ Topaz Video AI is where most people end up. It's good, and it's built for film c
 
 [**Windows**10 and 11, 64-bit](https://github.com/thekillsquad007/phoenix-upscaler/releases/latest)   [**Linux**AppImage](https://github.com/thekillsquad007/phoenix-upscaler/releases/latest)  **macOS**Coming later
 
-Windows 10 and 11 users can also install Phoenix Upscaler from the [Microsoft Store](https://apps.microsoft.com/detail/9MZ5X1KL22NF), or buy it on [itch.io](https://phoenixlabsgames.itch.io/phoenix-upscaler).
+### Also available from
+
+[**Microsoft Store**Windows 10 and 11](https://apps.microsoft.com/detail/9MZ5X1KL22NF)   [**itch.io**Windows and Linux · $129](https://phoenixlabsgames.itch.io/phoenix-upscaler)
 
 ### System requirements
 

@@ -73,6 +73,8 @@ $99 first year
 
 $99 once, with a full year of updates included. Nothing renews: you keep using it, full quality, no watermark, no expiry. Billed and handled by Creem.
 
+[itch.io](https://phoenixlabsgames.itch.io/phoenix-editor)
+
 ### Not a subscription trap
 
 It runs on your own GPU, so you're not paying for our hosting or compute — $99 unlocks everything and includes a year of new detection models and templates (Reactor was the first). Nothing renews: Phoenix Editor keeps working exactly as it is, full quality, no watermark, forever.
@@ -87,7 +89,9 @@ Detection, transcription and rendering all happen on your own GPU. Your footage 
 
 The download is the full app. The first 7 days are a free trial with every feature unlocked and no watermark, so you can put a real VOD through it before deciding. New to it? Start with the [setup and first edit guide](https://getphoenixlabs.com/editor-guide).
 
-Also available on [itch.io](https://phoenixlabsgames.itch.io/phoenix-editor).
+### Also available from
+
+[**itch.io**Windows and Linux · $99](https://phoenixlabsgames.itch.io/phoenix-editor)
 
 ### What it needs
 
