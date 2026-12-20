@@ -6,7 +6,7 @@ url: https://getphoenixlabs.com/privacy
 
 # Privacy Policy
 
-Last updated 13 November 2026. Phoenix Upscaler, Phoenix Cloud Studio and Phoenix Motion are products of Phoenix Labs (“we”, “us”).
+Last updated 20 December 2026. Phoenix Upscaler, Phoenix Cloud Studio and Phoenix Motion are products of Phoenix Labs ("we", "us").
 
 ## The short version
 
@@ -56,9 +56,7 @@ If you subscribe in the site footer, we keep your email address, the date and yo
 
 ## Affiliate links
 
-If you arrive through a partner's link (an address ending in `?via=` and a code), your browser keeps that code in local storage for 60 days, and it is passed to checkout if you buy Phoenix Upscaler. We then tell our affiliate platform, Klibon, about that purchase only: the code, the amount before tax, an order and customer number, and your email address, which Klibon stores as a hash and uses to stop people referring themselves. Purchases that didn't come through a partner's link are never sent. Clearing your browser's site data removes the code.
-
-Partners in our [affiliate program](https://getphoenixlabs.com/affiliates) use links with their own code. When you arrive through one, the page keeps that code in your browser for 60 days and sends it with a purchase so the partner is credited. No third-party script is loaded and no cookie is set.
+Partners in our [affiliate program](https://getphoenixlabs.com/affiliates) use links with their own code. When you arrive through one, the page keeps that code in your browser for 60 days and sends it with a purchase so the partner is credited. Creem, our payment provider, tracks the sale and pays the partner directly. No third-party script is loaded and no cookie is set.
 
 Some pages have a walkthrough video hosted on YouTube. The page shows our own picture of it and contacts YouTube only when you press play; from then on, [Google's privacy policy](https://policies.google.com/privacy) covers that video.
 

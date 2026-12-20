@@ -32,32 +32,13 @@ const LEMON_BUSINESS_CHECKOUT_URL = "https://api.phoenixlabs.space/buy/upscaler-
 // Phoenix Local AI (Android) is $9.99 once.
 const LOCAL_AI_CHECKOUT_URL = "https://api.phoenixlabs.space/buy/local-ai";
 
-// ── Affiliate links (Klibon) ───────────────────────────────────────────────
-// An affiliate's link lands with ?via=<code>. Keep it in this browser for 60
-// days (last click wins), take it out of the address bar, and hand it to the
-// Upscaler checkouts as custom data; the Worker reports the sale to Klibon
-// (studio_worker/src/affiliate.ts). No third-party script, no cookie.
-const AFFILIATE_DAYS = 60;
-const affiliateCode = (() => {
-  const key = "phoenix_via";
-  try {
-    const params = new URLSearchParams(location.search);
-    const via = params.get("via");
-    if (via && /^[A-Za-z0-9_-]{1,64}$/.test(via)) {
-      localStorage.setItem(key, JSON.stringify({ code: via, at: Date.now() }));
-      params.delete("via");
-      const rest = params.toString();
-      history.replaceState(null, "", location.pathname + (rest ? `?${rest}` : "") + location.hash);
-    }
-    const saved = JSON.parse(localStorage.getItem(key) || "null");
-    if (saved && Date.now() - saved.at < AFFILIATE_DAYS * 86400000) return saved.code;
-  } catch { /* storage blocked: no attribution, the page still works */ }
-  return null;
-})();
+// ── Affiliate links (Creem) ───────────────────────────────────────────────
 // Creem's own affiliate program (affiliates.creem.io/join/phoenixlabs): its
-// links land here with ?creem_ref=<signed token>. Keep it 60 days and pass it
-// to /buy, which adds it to the Creem checkout link (Creem's cookie on its
-// own domain usually attributes the sale too; this covers blocked cookies).
+// links land here with ?creem_ref=<signed token>. Keep it in this browser for
+// 60 days and pass it to /buy, which adds it to the Creem checkout link
+// (Creem's cookie on its own domain usually attributes the sale too; this
+// covers blocked cookies). Creem tracks sales and pays affiliates directly.
+const AFFILIATE_DAYS = 60;
 const creemRef = (() => {
   const key = "phoenix_creem_ref";
   try {
@@ -71,15 +52,14 @@ const creemRef = (() => {
   return null;
 })();
 
-const withAffiliate = (url) => {
-  if (!url || (!affiliateCode && !creemRef)) return url;
+const withCreemRef = (url) => {
+  if (!url || !creemRef) return url;
   const u = new URL(url);
-  if (affiliateCode) u.searchParams.set("via", affiliateCode);
-  if (creemRef) u.searchParams.set("creem_ref", creemRef);
+  u.searchParams.set("creem_ref", creemRef);
   return u.toString();
 };
 
-for (const [attr, url] of [["data-ls-checkout", withAffiliate(LEMON_CHECKOUT_URL)], ["data-ls-checkout-editor", withAffiliate(LEMON_EDITOR_CHECKOUT_URL)], ["data-ls-checkout-business", withAffiliate(LEMON_BUSINESS_CHECKOUT_URL)], ["data-ls-checkout-local-ai", withAffiliate(LOCAL_AI_CHECKOUT_URL)]]) {
+for (const [attr, url] of [["data-ls-checkout", withCreemRef(LEMON_CHECKOUT_URL)], ["data-ls-checkout-editor", withCreemRef(LEMON_EDITOR_CHECKOUT_URL)], ["data-ls-checkout-business", withCreemRef(LEMON_BUSINESS_CHECKOUT_URL)], ["data-ls-checkout-local-ai", withCreemRef(LOCAL_AI_CHECKOUT_URL)]]) {
   document.querySelectorAll(`[${attr}]`).forEach((btn) => {
     if (!url) return;
     btn.href = url;
