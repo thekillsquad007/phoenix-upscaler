@@ -61,6 +61,7 @@ The full text of every page, in one file: https://getphoenixlabs.com/llms-full.t
 - Where it runs: Windows 10 and 11, and Linux (.deb and .rpm), GPU-accelerated on AMD and NVIDIA. A macOS version is planned. Footage is not uploaded.
 - Price: $99 once, including a year of updates. Nothing renews; the app keeps working after that year. 7-day free trial with every feature and no watermark.
 - [Phoenix Editor](https://getphoenixlabs.com/editor)
+- Microsoft Store: https://apps.microsoft.com/detail/9PKDKHW5X0QN (Windows 10 and 11, 64-bit; 7-day free trial, $99 licence bought from Phoenix Labs).
 - itch.io: https://phoenixlabsgames.itch.io/phoenix-editor (Windows and Linux; $99 licence, 7-day free trial).
 - [Phoenix Editor guide](https://getphoenixlabs.com/editor-guide): setup and a first edit
 

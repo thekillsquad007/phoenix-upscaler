@@ -73,7 +73,7 @@ $99 first year
 
 $99 once, with a full year of updates included. Nothing renews: you keep using it, full quality, no watermark, no expiry. Billed and handled by Creem.
 
-[itch.io](https://phoenixlabsgames.itch.io/phoenix-editor)
+[Microsoft Store](https://apps.microsoft.com/detail/9PKDKHW5X0QN)[itch.io](https://phoenixlabsgames.itch.io/phoenix-editor)
 
 ### Not a subscription trap
 
@@ -91,7 +91,7 @@ The download is the full app. The first 7 days are a free trial with every featu
 
 ### Also available from
 
-[**itch.io**Windows and Linux · $99](https://phoenixlabsgames.itch.io/phoenix-editor)
+[**Microsoft Store**Windows 10 and 11](https://apps.microsoft.com/detail/9PKDKHW5X0QN)   [**itch.io**Windows and Linux · $99](https://phoenixlabsgames.itch.io/phoenix-editor)
 
 ### What it needs
 
@@ -110,7 +110,7 @@ No GPU at all? It still runs on the processor, just slower. Nothing is uploaded 
 
 ### Is Phoenix Editor available yet?
 
-Yes. Phoenix Editor is available now for Windows and Linux. A macOS version is planned.
+Yes. Phoenix Editor is available now for Windows and Linux, and on the Microsoft Store for Windows 10 and 11. A macOS version is planned.
 
 ### Can I try Phoenix Editor before buying?
 
