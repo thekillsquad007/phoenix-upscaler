@@ -87,6 +87,8 @@ Detection, transcription and rendering all happen on your own GPU. Your footage 
 
 The download is the full app. The first 7 days are a free trial with every feature unlocked and no watermark, so you can put a real VOD through it before deciding. New to it? Start with the [setup and first edit guide](https://getphoenixlabs.com/editor-guide).
 
+Also available on [itch.io](https://phoenixlabsgames.itch.io/phoenix-editor).
+
 ### What it needs
 
 Transcription and rendering both lean on the GPU, so that is what matters most. A long stream is still a long job, and most people set it going and come back to it.

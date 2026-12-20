@@ -90,6 +90,10 @@ You rarely keep the first take. A card payment per 59-cent clip would cost more 
 
 Your balance lives behind a private wallet key that your browser keeps. Every top-up receipt has a link back to it, so you can pick it up on another device or after clearing your browser.
 
+### On your own PC
+
+Prefer to run it on your own graphics card? [Phoenix Motion desktop is on itch.io](https://phoenixlabsgames.itch.io/phoenix-motion-desktop).
+
 ## What you can make
 
 Almost anything. Fight scenes, monsters, fantasy, dark and strange ideas, parody. We don't police taste, and we don't water down prompts behind your back.

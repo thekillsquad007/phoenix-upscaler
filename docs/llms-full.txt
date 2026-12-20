@@ -431,7 +431,7 @@ Topaz Video AI is where most people end up. It's good, and it's built for film c
 
 [**Windows**10 and 11, 64-bit](https://github.com/thekillsquad007/phoenix-upscaler/releases/latest)   [**Linux**AppImage](https://github.com/thekillsquad007/phoenix-upscaler/releases/latest)  **macOS**Coming later
 
-Windows 10 and 11 users can also install Phoenix Upscaler from the [Microsoft Store](https://apps.microsoft.com/detail/9MZ5X1KL22NF).
+Windows 10 and 11 users can also install Phoenix Upscaler from the [Microsoft Store](https://apps.microsoft.com/detail/9MZ5X1KL22NF), or buy it on [itch.io](https://phoenixlabsgames.itch.io/phoenix-upscaler).
 
 ### System requirements
 
@@ -712,6 +712,10 @@ You rarely keep the first take. A card payment per 59-cent clip would cost more 
 
 Your balance lives behind a private wallet key that your browser keeps. Every top-up receipt has a link back to it, so you can pick it up on another device or after clearing your browser.
 
+### On your own PC
+
+Prefer to run it on your own graphics card? [Phoenix Motion desktop is on itch.io](https://phoenixlabsgames.itch.io/phoenix-motion-desktop).
+
 ## What you can make
 
 Almost anything. Fight scenes, monsters, fantasy, dark and strange ideas, parody. We don't police taste, and we don't water down prompts behind your back.
@@ -846,6 +850,8 @@ Detection, transcription and rendering all happen on your own GPU. Your footage 
 [**Windows**10 and 11, 64-bit](https://github.com/thekillsquad007/phoenix-editor-releases/releases/latest)   [**Linux**.deb and .rpm, 64-bit](https://github.com/thekillsquad007/phoenix-editor-releases/releases/latest)  **macOS**Coming later
 
 The download is the full app. The first 7 days are a free trial with every feature unlocked and no watermark, so you can put a real VOD through it before deciding. New to it? Start with the [setup and first edit guide](https://getphoenixlabs.com/editor-guide).
+
+Also available on [itch.io](https://phoenixlabsgames.itch.io/phoenix-editor).
 
 ### What it needs
 
@@ -1010,6 +1016,8 @@ Remove the key from the old phone in the app's Licence screen and enter it on th
 [**Android**APK, 8.0 or later, 64-bit](https://github.com/thekillsquad007/phoenix-local-ai-releases/releases/latest)  **iPhone**Not yet
 
 New to it? The [setup guide](https://getphoenixlabs.com/local-ai-guide) walks through installing, picking a model and activating your key. The download is the full app with a 7-day free trial. Open the APK on your phone; Android asks once whether your browser may install apps, then installs it. To update, download the new version here and install it over the old one; your chats stay.
+
+Also available on [itch.io](https://phoenixlabsgames.itch.io/phoenix-local-ai).
 
 ### What it needs
 
@@ -1963,6 +1971,30 @@ Email [support@phoenixlabs.space](mailto:support@phoenixlabs.space). If it's abo
 The free download restores 60-second clips with a small watermark, so you can judge Phoenix on the video you care about before paying anything.
 
 [Download Phoenix](https://getphoenixlabs.com/upscaler#download)
+
+---
+title: "As seen in | Phoenix Labs"
+description: "Phoenix Labs tools are listed in independent software directories. These are the directories that feature Phoenix Upscaler and our other tools."
+url: https://getphoenixlabs.com/as-seen-in
+---
+
+Phoenix Labs
+
+# As seen in
+
+Phoenix tools are listed in a handful of independent software directories. If you found us through one of them, thanks for stopping by. These are the directories that have featured us.
+
+- [Listed on twelve.tools](https://twelve.tools)
+- [![Featured on Findly.tools](https://findly.tools/badges/findly-tools-badge-light.svg)](https://findly.tools/phoenix-upscaler)
+- [![Featured on AILaunchSpace](https://ailaunch.space/assets/badges/featured.svg)](https://ailaunch.space/)
+- [![Featured on DeepLaunch.io](https://deeplaunch.io/badge/badge_light.svg)](https://deeplaunch.io/)
+- [![Featured on BestskyTools](https://assets.bestsky.tools/badges/featured-light.svg)](https://bestsky.tools?utm_source=badge)
+- [![Phoenix Labs on Nick Launches](https://nicklaunches.com/badges/featured.png)](https://nicklaunches.com/products/phoenix-labs/)
+- [![Launch List Badge](https://www.launch-list.org/badges/svg/launch_list_badge_live.svg)](https://launch-list.org/product/phoenix-labs)
+- [![Listed on CurlShip](https://curlship.com/badge.svg)](https://curlship.com)
+- [![Listed on Appa List](https://appalist.com/assets/images/badge.png)](https://appalist.com/ai/phoenix-labs)
+
+Listings are a way for people to find us, not an endorsement. Phoenix Upscaler, Motion, Editor and Local AI are made by Phoenix Labs and are not affiliated with the directories above.
 
 ---
 title: "Privacy Policy | Phoenix Labs"
@@ -3043,30 +3075,6 @@ Phoenix Motion clips are made by AI and are marked as AI-generated in their file
 To report content made with our tools, email [support@phoenixlabs.space](mailto:support@phoenixlabs.space). In Phoenix Local AI you can also use Report reply on any answer.
 
 [← Back to Phoenix Labs](https://getphoenixlabs.com/)
-
----
-title: "As seen in | Phoenix Labs"
-description: "Phoenix Labs tools are listed in independent software directories. These are the directories that feature Phoenix Upscaler and our other tools."
-url: https://getphoenixlabs.com/as-seen-in
----
-
-Phoenix Labs
-
-# As seen in
-
-Phoenix tools are listed in a handful of independent software directories. If you found us through one of them, thanks for stopping by. These are the directories that have featured us.
-
-- [Listed on twelve.tools](https://twelve.tools)
-- [![Featured on Findly.tools](https://findly.tools/badges/findly-tools-badge-light.svg)](https://findly.tools/phoenix-upscaler)
-- [![Featured on AILaunchSpace](https://ailaunch.space/assets/badges/featured.svg)](https://ailaunch.space/)
-- [![Featured on DeepLaunch.io](https://deeplaunch.io/badge/badge_light.svg)](https://deeplaunch.io/)
-- [![Featured on BestskyTools](https://assets.bestsky.tools/badges/featured-light.svg)](https://bestsky.tools?utm_source=badge)
-- [![Phoenix Labs on Nick Launches](https://nicklaunches.com/badges/featured.png)](https://nicklaunches.com/products/phoenix-labs/)
-- [![Launch List Badge](https://www.launch-list.org/badges/svg/launch_list_badge_live.svg)](https://launch-list.org/product/phoenix-labs)
-- [![Listed on CurlShip](https://curlship.com/badge.svg)](https://curlship.com)
-- [![Listed on Appa List](https://appalist.com/assets/images/badge.png)](https://appalist.com/ai/phoenix-labs)
-
-Listings are a way for people to find us, not an endorsement. Phoenix Upscaler, Motion, Editor and Local AI are made by Phoenix Labs and are not affiliated with the directories above.
 
 ---
 title: "Phoenix Local AI guide: install, pick a model, start chatting"

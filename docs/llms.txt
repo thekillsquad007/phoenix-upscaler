@@ -27,6 +27,7 @@ The full text of every page, in one file: https://getphoenixlabs.com/llms-full.t
 - Price: $129 once. Every future update is included, nothing renews, and it installs on up to three of your own computers. That Personal licence covers your own and your family's footage, including a channel that earns money. Paid work on other people's footage (transfer services, videographers) needs the Business licence: $299 once, five computers, priority support. The free download restores 60-second clips with a small watermark. Refundable within 14 days.
 - Opens MP4, MOV, MKV and AVI.
 - Microsoft Store: https://apps.microsoft.com/detail/9MZ5X1KL22NF (Windows 10 and 11, 64-bit; free trial, $129 licence bought from Phoenix Labs).
+- itch.io: https://phoenixlabsgames.itch.io/phoenix-upscaler (Windows and Linux installers; $129 licence, free trial).
 - What it won't do: invent detail the camera never recorded. Out-of-focus footage stays out of focus.
 - [Phoenix Upscaler](https://getphoenixlabs.com/upscaler): features, before/after demos, price, download, system requirements, FAQ
 - [Phoenix Upscaler guide](https://getphoenixlabs.com/upscaler-guide): setup, quality modes and troubleshooting
@@ -49,6 +50,7 @@ The full text of every page, in one file: https://getphoenixlabs.com/llms-full.t
 - Content rules: no sexual or nude content, and nothing sexual or suggestive involving a minor. Other themes, including action, horror and fantasy, are allowed.
 - Uploaded images are deleted as soon as the clip is made; finished clips are deleted after about two days.
 - [Phoenix Motion](https://getphoenixlabs.com/motion): examples with their prompts, prices, rules, FAQ
+- Phoenix Motion desktop on itch.io: https://phoenixlabsgames.itch.io/phoenix-motion-desktop (Windows; $49.99 one-time, free 480p trial, runs locally).
 - [How to animate an old photo](https://getphoenixlabs.com/animate-old-photos): scanning, cropping, prompts that keep the face true, what goes wrong
 
 - [Running Wan 2.2 on an 8 GB GPU, AMD included](https://getphoenixlabs.com/wan-2-2-8gb-gpu): engineering notes: int4 weights streamed per block (4.2 GB peak VRAM), native Windows ROCm, the attention layout fix, measured times
@@ -59,13 +61,15 @@ The full text of every page, in one file: https://getphoenixlabs.com/llms-full.t
 - Where it runs: Windows 10 and 11, and Linux (.deb and .rpm), GPU-accelerated on AMD and NVIDIA. A macOS version is planned. Footage is not uploaded.
 - Price: $99 once, including a year of updates. Nothing renews; the app keeps working after that year. 7-day free trial with every feature and no watermark.
 - [Phoenix Editor](https://getphoenixlabs.com/editor)
+- itch.io: https://phoenixlabsgames.itch.io/phoenix-editor (Windows and Linux; $99 licence, 7-day free trial).
 - [Phoenix Editor guide](https://getphoenixlabs.com/editor-guide): setup and a first edit
 
 ## Phoenix Local AI (Android, private AI chat)
 
 - A private AI chat app for Android 8.0+. Runs open models (Gemma 4, Gemma 3, Qwen, Phi-4 Mini, a DeepSeek R1 distill, or any GGUF from Hugging Face) on the phone itself, offline, with no account and no analytics. Also connects to your own Ollama, LM Studio or OpenAI-compatible server, or OpenRouter and Requesty with your own key. Voice in and out, photo and file attachments for vision models, MCP tools.
-- Sold directly as an APK, not on Google Play. Price: $9.99 once, every update included, up to 3 phones. 7-day free trial.
+- Sold directly as an APK, and on itch.io. Not on Google Play. Price: $9.99 once, every update included, up to 3 phones. 7-day free trial.
 - [Phoenix Local AI](https://getphoenixlabs.com/local-ai)
+- itch.io: https://phoenixlabsgames.itch.io/phoenix-local-ai (Android APK).
 
 ## Guides and comparisons
 

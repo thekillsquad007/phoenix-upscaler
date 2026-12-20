@@ -176,7 +176,7 @@ Topaz Video AI is where most people end up. It's good, and it's built for film c
 
 [**Windows**10 and 11, 64-bit](https://github.com/thekillsquad007/phoenix-upscaler/releases/latest)   [**Linux**AppImage](https://github.com/thekillsquad007/phoenix-upscaler/releases/latest)  **macOS**Coming later
 
-Windows 10 and 11 users can also install Phoenix Upscaler from the [Microsoft Store](https://apps.microsoft.com/detail/9MZ5X1KL22NF).
+Windows 10 and 11 users can also install Phoenix Upscaler from the [Microsoft Store](https://apps.microsoft.com/detail/9MZ5X1KL22NF), or buy it on [itch.io](https://phoenixlabsgames.itch.io/phoenix-upscaler).
 
 ### System requirements
 
