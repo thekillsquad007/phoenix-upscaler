@@ -269,9 +269,9 @@ Tapes, DVDs, film scans, and the phone videos you shot in 2012 that looked fine 
 
 It runs on your own computer. The footage never leaves it.
 
-[Get Phoenix, $129](https://getphoenixlabs.com/upscaler#price) [Watch a before & after](https://getphoenixlabs.com/upscaler#proof)
+[Get Phoenix, $129](https://api.phoenixlabs.space/buy/upscaler) [Watch a before & after](https://getphoenixlabs.com/upscaler#proof)
 
-One payment. Every update included. Try it free on 60-second clips first.
+One payment. Every update included. [Try it free on 60-second clips first](https://getphoenixlabs.com/upscaler#download).
 
 Drag across it. A 1952 home movie, restored with Phoenix Enhanced.
 
@@ -319,7 +319,7 @@ For gaming PC owners
 
 Install it, drag in your footage, and restore as much as you like: forever, with no per-clip cost. Everything runs on your own graphics card, so nothing ever leaves your computer. Best if you've got a backlog to get through, or you just don't want your footage touching the internet.
 
-[Get the desktop app](https://getphoenixlabs.com/upscaler#price)
+[Get the desktop app](https://api.phoenixlabs.space/buy/upscaler)
 
 For everyone else
 
@@ -409,7 +409,7 @@ $129once
 - Install on 3 of your own computers.
 - Works offline once activated.
 
-[Buy Phoenix, $129](https://getphoenixlabs.com/upscaler#download) [Or try it free first](https://getphoenixlabs.com/upscaler#download)
+[Buy Phoenix, $129](https://api.phoenixlabs.space/buy/upscaler) [Or try it free first](https://github.com/thekillsquad007/phoenix-upscaler/releases/latest)
 
 Card payment handled by Creem. Your key arrives by email immediately.
 
@@ -492,7 +492,7 @@ Depends on your source. Most VHS is 4:3, so a 4K pass lands around 2880×2160 �
 
 ## Give your old footage a second life
 
-[Get Phoenix, $129](https://getphoenixlabs.com/upscaler#price)
+[Get Phoenix, $129](https://api.phoenixlabs.space/buy/upscaler)
 
 ---
 title: "Phoenix Cloud Restore: restore old video online, pay per clip"
@@ -776,9 +776,9 @@ Phoenix Editor watches your Let's Play or stream recording, cuts the dead air an
 
 Reacting to someone else's video? The [Reactor template](https://getphoenixlabs.com/editor#reactor) composites your cam over their footage, cuts your own dead air, and ducks their audio under your commentary — no manual timeline work.
 
-[Get Phoenix Editor, $99](https://getphoenixlabs.com/editor#price) [See what it does](https://getphoenixlabs.com/editor#features)
+[Get Phoenix Editor, $99](https://api.phoenixlabs.space/buy/editor) [See what it does](https://getphoenixlabs.com/editor#features)
 
-Available now for Windows and Linux. GPU-accelerated on AMD and NVIDIA.
+Available now for Windows and Linux. GPU-accelerated on AMD and NVIDIA. [Try it free for 7 days](https://github.com/thekillsquad007/phoenix-editor-releases/releases/latest).
 
  ![Phoenix Editor's review screen: video preview, waveform timeline with detected cuts and Shorts highlights, and a checklist of what will render](https://getphoenixlabs.com/assets/demo/editor_review_ui.webp)
 
@@ -831,7 +831,7 @@ $99 first year
 - GPU-accelerated on AMD or NVIDIA.
 - Nothing uploads — runs on your machine.
 
-[Get Phoenix Editor](mailto:support@phoenixlabs.space?subject=Phoenix%20Editor)
+[Get Phoenix Editor](https://api.phoenixlabs.space/buy/editor)
 
 **Try it free for 7 days first** — every feature unlocked, exports with no watermark, no card needed. After that it keeps working; exports just carry a small mark until you buy.
 
@@ -894,7 +894,7 @@ Windows 10 and 11, and Linux (.deb and .rpm packages). A macOS version is planne
 
 ## Stop editing your VODs by hand
 
-[Get Phoenix Editor, $99](mailto:support@phoenixlabs.space?subject=Phoenix%20Editor)
+[Get Phoenix Editor, $99](https://api.phoenixlabs.space/buy/editor)
 
 ---
 title: "Phoenix Local AI: private AI chat that runs on your phone"
@@ -910,7 +910,7 @@ Phoenix Local AI runs open models like Gemma, Qwen and Phi on your Android phone
 
 Got a PC running Ollama or LM Studio, or an OpenRouter key? Add it and chat with bigger models from the same app.
 
-[Download free for 7 days](https://getphoenixlabs.com/local-ai#download) [$9.99 once](https://getphoenixlabs.com/local-ai#price)
+[Download free for 7 days](https://github.com/thekillsquad007/phoenix-local-ai-releases/releases/latest) [$9.99 once](https://api.phoenixlabs.space/buy/local-ai)
 
 Android 8.0 or later. Not on Google Play: you install it straight from this page.
 
@@ -1057,7 +1057,7 @@ Three things, and only these: model downloads from Hugging Face when you pick a 
 
 ## Your own AI, in your pocket
 
-[Download free for 7 days](https://getphoenixlabs.com/local-ai#download)
+[Download free for 7 days](https://github.com/thekillsquad007/phoenix-local-ai-releases/releases/latest)
 
 Model names such as Gemma, Qwen and Phi belong to their makers. Phoenix Labs is independent and not affiliated with or endorsed by them.
 

@@ -618,3 +618,12 @@ code { font-family: ui-monospace, "Cascadia Code", "SFMono-Regular", Consolas, "
 .companions { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 56px; align-items: center; }
 .companions .how-grid { margin-bottom: 0; }
 @media (max-width: 900px) { .companions { grid-template-columns: 1fr; gap: 40px; } }
+
+/* Post-checkout confirmation banner (site.js, when returning with ?bought=1). */
+.post-buy { max-width: var(--max); margin: 0 auto; padding: 28px 28px 0; }
+.post-buy-box { border: 1px solid rgba(232, 112, 58, 0.55); background: var(--accent-soft); border-radius: var(--radius); padding: 22px 24px; }
+.post-buy-box h2 { margin: 0 0 6px; font-size: 22px; }
+.post-buy-box p { margin: 0 0 10px; color: var(--ink-dim); }
+.post-buy-box .hero-actions { margin: 14px 0 0; }
+.post-buy-box .fineprint { margin-top: 10px; }
+.post-buy-box a:not(.btn) { color: var(--accent-2); }

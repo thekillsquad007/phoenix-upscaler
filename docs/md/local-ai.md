@@ -12,7 +12,7 @@ Phoenix Local AI runs open models like Gemma, Qwen and Phi on your Android phone
 
 Got a PC running Ollama or LM Studio, or an OpenRouter key? Add it and chat with bigger models from the same app.
 
-[Download free for 7 days](https://getphoenixlabs.com/local-ai#download) [$9.99 once](https://getphoenixlabs.com/local-ai#price)
+[Download free for 7 days](https://github.com/thekillsquad007/phoenix-local-ai-releases/releases/latest) [$9.99 once](https://api.phoenixlabs.space/buy/local-ai)
 
 Android 8.0 or later. Not on Google Play: you install it straight from this page.
 
@@ -159,6 +159,6 @@ Three things, and only these: model downloads from Hugging Face when you pick a 
 
 ## Your own AI, in your pocket
 
-[Download free for 7 days](https://getphoenixlabs.com/local-ai#download)
+[Download free for 7 days](https://github.com/thekillsquad007/phoenix-local-ai-releases/releases/latest)
 
 Model names such as Gemma, Qwen and Phi belong to their makers. Phoenix Labs is independent and not affiliated with or endorsed by them.

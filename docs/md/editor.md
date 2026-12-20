@@ -12,9 +12,9 @@ Phoenix Editor watches your Let's Play or stream recording, cuts the dead air an
 
 Reacting to someone else's video? The [Reactor template](https://getphoenixlabs.com/editor#reactor) composites your cam over their footage, cuts your own dead air, and ducks their audio under your commentary — no manual timeline work.
 
-[Get Phoenix Editor, $99](https://getphoenixlabs.com/editor#price) [See what it does](https://getphoenixlabs.com/editor#features)
+[Get Phoenix Editor, $99](https://api.phoenixlabs.space/buy/editor) [See what it does](https://getphoenixlabs.com/editor#features)
 
-Available now for Windows and Linux. GPU-accelerated on AMD and NVIDIA.
+Available now for Windows and Linux. GPU-accelerated on AMD and NVIDIA. [Try it free for 7 days](https://github.com/thekillsquad007/phoenix-editor-releases/releases/latest).
 
  ![Phoenix Editor's review screen: video preview, waveform timeline with detected cuts and Shorts highlights, and a checklist of what will render](https://getphoenixlabs.com/assets/demo/editor_review_ui.webp)
 
@@ -67,7 +67,7 @@ $99 first year
 - GPU-accelerated on AMD or NVIDIA.
 - Nothing uploads — runs on your machine.
 
-[Get Phoenix Editor](mailto:support@phoenixlabs.space?subject=Phoenix%20Editor)
+[Get Phoenix Editor](https://api.phoenixlabs.space/buy/editor)
 
 **Try it free for 7 days first** — every feature unlocked, exports with no watermark, no card needed. After that it keeps working; exports just carry a small mark until you buy.
 
@@ -130,4 +130,4 @@ Windows 10 and 11, and Linux (.deb and .rpm packages). A macOS version is planne
 
 ## Stop editing your VODs by hand
 
-[Get Phoenix Editor, $99](mailto:support@phoenixlabs.space?subject=Phoenix%20Editor)
+[Get Phoenix Editor, $99](https://api.phoenixlabs.space/buy/editor)

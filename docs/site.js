@@ -29,6 +29,9 @@ const LEMON_EDITOR_CHECKOUT_URL = "https://api.phoenixlabs.space/buy/editor";
 // box; the licence is a usage right, not a feature tier.
 const LEMON_BUSINESS_CHECKOUT_URL = "https://api.phoenixlabs.space/buy/upscaler-business";
 
+// Phoenix Local AI (Android) is $9.99 once.
+const LOCAL_AI_CHECKOUT_URL = "https://api.phoenixlabs.space/buy/local-ai";
+
 // ── Affiliate links (Klibon) ───────────────────────────────────────────────
 // An affiliate's link lands with ?via=<code>. Keep it in this browser for 60
 // days (last click wins), take it out of the address bar, and hand it to the
@@ -76,7 +79,7 @@ const withAffiliate = (url) => {
   return u.toString();
 };
 
-for (const [attr, url] of [["data-ls-checkout", withAffiliate(LEMON_CHECKOUT_URL)], ["data-ls-checkout-editor", withAffiliate(LEMON_EDITOR_CHECKOUT_URL)], ["data-ls-checkout-business", withAffiliate(LEMON_BUSINESS_CHECKOUT_URL)]]) {
+for (const [attr, url] of [["data-ls-checkout", withAffiliate(LEMON_CHECKOUT_URL)], ["data-ls-checkout-editor", withAffiliate(LEMON_EDITOR_CHECKOUT_URL)], ["data-ls-checkout-business", withAffiliate(LEMON_BUSINESS_CHECKOUT_URL)], ["data-ls-checkout-local-ai", withAffiliate(LOCAL_AI_CHECKOUT_URL)]]) {
   document.querySelectorAll(`[${attr}]`).forEach((btn) => {
     if (!url) return;
     btn.href = url;
@@ -84,6 +87,152 @@ for (const [attr, url] of [["data-ls-checkout", withAffiliate(LEMON_CHECKOUT_URL
     btn.setAttribute("rel", "noopener");
   });
 }
+
+// ── Direct downloads: resolve the latest installer asset on GitHub ─────────
+// A click on [data-download-latest] goes straight to the current installer
+// (matched to the visitor's OS), instead of stopping at the releases page.
+const RELEASE_REPOS = {
+  upscaler: "thekillsquad007/phoenix-upscaler",
+  editor: "thekillsquad007/phoenix-editor-releases",
+  "local-ai": "thekillsquad007/phoenix-local-ai-releases",
+};
+const RELEASE_PATTERNS = {
+  upscaler: { windows: /\.exe$/i, linux: /\.AppImage$/i },
+  editor: { windows: /\.exe$/i, linux: /\.deb$/i, linuxRpm: /\.rpm$/i },
+  "local-ai": { android: /\.apk$/i },
+};
+const preferredDownloadKind = () => {
+  const ua = navigator.userAgent || "";
+  const mac = /Macintosh|Mac OS X/i.test(ua) && navigator.maxTouchPoints <= 1;
+  if (mac) return "mac";
+  if (/Linux/i.test(ua) && !/Android/i.test(ua)) return "linux";
+  return "windows";
+};
+async function latestDownload(product, kind) {
+  const matcher = RELEASE_PATTERNS[product]?.[kind];
+  const repo = RELEASE_REPOS[product];
+  if (!matcher || !repo) return null;
+  const cacheKey = `phoenix_latest_${product}_${kind}`;
+  try {
+    const cached = JSON.parse(sessionStorage.getItem(cacheKey) || "null");
+    if (cached && Date.now() - cached.at < 3600000 && cached.url) return cached;
+  } catch { /* storage blocked */ }
+  try {
+    const r = await fetch(`https://api.github.com/repos/${repo}/releases/latest`, {
+      headers: { Accept: "application/vnd.github+json" },
+    });
+    if (!r.ok) return null;
+    const rel = await r.json();
+    const asset = (rel.assets || []).find((a) => matcher.test(a.name || ""));
+    if (!asset || !asset.browser_download_url) return null;
+    const out = { url: asset.browser_download_url, name: asset.name, at: Date.now() };
+    try { sessionStorage.setItem(cacheKey, JSON.stringify(out)); } catch { /* storage blocked */ }
+    return out;
+  } catch { return null; }
+}
+function clickDownload(url) {
+  const a = document.createElement("a");
+  a.href = url;
+  a.rel = "noopener";
+  a.style.display = "none";
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+}
+document.querySelectorAll("[data-download-latest]").forEach((el) => {
+  el.addEventListener("click", async (e) => {
+    if (el.dataset.downloadBusy === "1") { e.preventDefault(); return; }
+    const product = el.dataset.downloadLatest;
+    const productKind = el.dataset.downloadKind || (product === "local-ai" ? "android" : preferredDownloadKind());
+    if (productKind === "mac") return; // no desktop build for Mac; follow the fallback link
+    e.preventDefault();
+    el.dataset.downloadBusy = "1";
+    let asset = await latestDownload(product, productKind);
+    if (!asset && product === "editor" && productKind === "linux") asset = await latestDownload(product, "linuxRpm");
+    delete el.dataset.downloadBusy;
+    if (asset && asset.url) {
+      clickDownload(asset.url);
+    } else {
+      window.location.href = el.getAttribute("href") || `https://github.com/${RELEASE_REPOS[product]}/releases/latest`;
+    }
+  });
+});
+
+// After Creem checkout, the success URL comes back with ?bought=1. Tell the
+// buyer it worked, start the right installer/APK downloading automatically,
+// and leave manual buttons in case the browser blocks automatic downloads.
+function startDownload(url) {
+  const frame = document.createElement("iframe");
+  frame.style.display = "none";
+  frame.setAttribute("aria-hidden", "true");
+  frame.src = url;
+  document.body.appendChild(frame);
+  setTimeout(() => frame.remove(), 60000);
+}
+(() => {
+  const params = new URLSearchParams(location.search);
+  if (!params.has("bought")) return;
+  const path = location.pathname.replace(/\/index\.html$/, "/").replace(/\.html$/, "").replace(/\/+$/, "") || "/";
+  const info = {
+    "/upscaler": { key: "upscaler", name: "Phoenix Upscaler", guide: "/upscaler-guide", desktop: true },
+    "/upscaler-guide": { key: "upscaler", name: "Phoenix Upscaler", guide: "/upscaler-guide", desktop: true },
+    "/editor": { key: "editor", name: "Phoenix Editor", guide: "/editor-guide", desktop: true },
+    "/editor-guide": { key: "editor", name: "Phoenix Editor", guide: "/editor-guide", desktop: true },
+    "/local-ai": { key: "local-ai", name: "Phoenix Local AI", guide: "/local-ai-guide", desktop: false },
+    "/local-ai-guide": { key: "local-ai", name: "Phoenix Local AI", guide: "/local-ai-guide", desktop: false },
+  }[path];
+  if (!info) return;
+  const main = document.querySelector("main");
+  if (!main) return;
+  const box = document.createElement("section");
+  box.className = "post-buy";
+  box.setAttribute("role", "status");
+  box.innerHTML = `<div class="post-buy-box"><h2>Payment received — thank you.</h2>
+    <p>Your download is starting automatically. Your licence key is on its way by email; check spam if it has not arrived in a couple of minutes.</p>
+    <div class="hero-actions" data-post-buy-actions></div>
+    <p class="fineprint">Download didn't start? Use a button above, or <a href="https://github.com/${RELEASE_REPOS[info.key]}/releases/latest" target="_blank" rel="noopener">open the latest release page</a>. Need help? <a href="mailto:support@phoenixlabs.space">support@phoenixlabs.space</a>.</p></div>`;
+  main.prepend(box);
+  const actions = box.querySelector("[data-post-buy-actions]");
+  const addButton = (label, href, primary = false) => {
+    const a = document.createElement("a");
+    a.className = `btn${primary ? "" : " btn-ghost"}`;
+    a.href = href;
+    a.textContent = label;
+    a.rel = "noopener";
+    actions.appendChild(a);
+  };
+  (async () => {
+    if (!info.desktop) {
+      const asset = await latestDownload("local-ai", "android");
+      if (asset && asset.url) {
+        addButton("Download Phoenix Local AI (APK)", asset.url, true);
+        startDownload(asset.url);
+      } else {
+        addButton("Download the APK", `https://github.com/${RELEASE_REPOS["local-ai"]}/releases/latest`, true);
+      }
+      addButton("Setup guide", info.guide);
+      return;
+    }
+    const kinds = ["windows", "linux"];
+    const assets = await Promise.all(kinds.map((k) => latestDownload(info.key, k)));
+    const labels = { windows: "Download for Windows", linux: info.key === "editor" ? "Download for Linux (.deb)" : "Download for Linux" };
+    const preferred = preferredDownloadKind();
+    kinds.forEach((kind, i) => {
+      const asset = assets[i];
+      addButton(labels[kind], asset?.url || `https://github.com/${RELEASE_REPOS[info.key]}/releases/latest`, kind === (preferred === "linux" ? "linux" : "windows"));
+    });
+    addButton("Setup guide", info.guide);
+    if (preferred !== "mac") {
+      const url = assets[kinds.indexOf(preferred === "linux" ? "linux" : "windows")]?.url;
+      if (url) startDownload(url);
+    }
+  })();
+  try {
+    params.delete("bought");
+    const q = params.toString();
+    history.replaceState(null, "", location.pathname + (q ? `?${q}` : "") + location.hash);
+  } catch { /* history blocked */ }
+})();
 
 // ── Nav: mobile menu, and the see-through nav over the home video ─────────
 (() => {

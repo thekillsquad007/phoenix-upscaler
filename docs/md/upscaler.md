@@ -14,9 +14,9 @@ Tapes, DVDs, film scans, and the phone videos you shot in 2012 that looked fine 
 
 It runs on your own computer. The footage never leaves it.
 
-[Get Phoenix, $129](https://getphoenixlabs.com/upscaler#price) [Watch a before & after](https://getphoenixlabs.com/upscaler#proof)
+[Get Phoenix, $129](https://api.phoenixlabs.space/buy/upscaler) [Watch a before & after](https://getphoenixlabs.com/upscaler#proof)
 
-One payment. Every update included. Try it free on 60-second clips first.
+One payment. Every update included. [Try it free on 60-second clips first](https://getphoenixlabs.com/upscaler#download).
 
 Drag across it. A 1952 home movie, restored with Phoenix Enhanced.
 
@@ -64,7 +64,7 @@ For gaming PC owners
 
 Install it, drag in your footage, and restore as much as you like: forever, with no per-clip cost. Everything runs on your own graphics card, so nothing ever leaves your computer. Best if you've got a backlog to get through, or you just don't want your footage touching the internet.
 
-[Get the desktop app](https://getphoenixlabs.com/upscaler#price)
+[Get the desktop app](https://api.phoenixlabs.space/buy/upscaler)
 
 For everyone else
 
@@ -154,7 +154,7 @@ $129once
 - Install on 3 of your own computers.
 - Works offline once activated.
 
-[Buy Phoenix, $129](https://getphoenixlabs.com/upscaler#download) [Or try it free first](https://getphoenixlabs.com/upscaler#download)
+[Buy Phoenix, $129](https://api.phoenixlabs.space/buy/upscaler) [Or try it free first](https://github.com/thekillsquad007/phoenix-upscaler/releases/latest)
 
 Card payment handled by Creem. Your key arrives by email immediately.
 
@@ -237,4 +237,4 @@ Depends on your source. Most VHS is 4:3, so a 4K pass lands around 2880Ã—2160 â€
 
 ## Give your old footage a second life
 
-[Get Phoenix, $129](https://getphoenixlabs.com/upscaler#price)
+[Get Phoenix, $129](https://api.phoenixlabs.space/buy/upscaler)
