@@ -26,6 +26,7 @@ The full text of every page, in one file: https://getphoenixlabs.com/llms-full.t
 - Where it runs: Windows 10 and 11, and Linux, on your own graphics card. On Windows any modern card works; Generative, the mode that rebuilds the most detail, needs a stronger NVIDIA or AMD card. Video never leaves your computer, and it works offline once activated. There is no macOS version; Mac users can use Cloud Restore.
 - Price: $129 once. Every future update is included, nothing renews, and it installs on up to three of your own computers. That Personal licence covers your own and your family's footage, including a channel that earns money. Paid work on other people's footage (transfer services, videographers) needs the Business licence: $299 once, five computers, priority support. The free download restores 60-second clips with a small watermark. Refundable within 14 days.
 - Opens MP4, MOV, MKV and AVI.
+- Microsoft Store: https://apps.microsoft.com/detail/9MZ5X1KL22NF (Windows 10 and 11, 64-bit; free trial, $129 licence bought from Phoenix Labs).
 - What it won't do: invent detail the camera never recorded. Out-of-focus footage stays out of focus.
 - [Phoenix Upscaler](https://getphoenixlabs.com/upscaler): features, before/after demos, price, download, system requirements, FAQ
 - [Phoenix Upscaler guide](https://getphoenixlabs.com/upscaler-guide): setup, quality modes and troubleshooting
