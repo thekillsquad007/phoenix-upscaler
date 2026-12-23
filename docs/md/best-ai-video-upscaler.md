@@ -46,7 +46,7 @@ Pick one 30-second clip with a face, some motion and a dark area. Run it through
 
 ## Where Phoenix fits
 
-[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) is a desktop app for restoring old and low-quality video on your own Windows or Linux PC, on NVIDIA or AMD. It deinterlaces and cleans tape damage first, rebuilds detail up to 4K with a FlashVSR-based generative engine that adds to the original frame instead of replacing it, can smooth motion to 50 or 60 fps, and saves MP4, ProRes 422 HQ or lossless FFV1. It's $129 once, with no subscription. If you mainly finish commercial work and want dozens of model choices, Topaz is the stronger fit. See also [Phoenix vs Topaz](https://getphoenixlabs.com/topaz-video-ai-alternative) and [SeedVR2 alternatives](https://getphoenixlabs.com/seedvr2-alternative).
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) is a desktop app for restoring old and low-quality video on your own Windows or Linux PC, on NVIDIA or AMD. It deinterlaces and cleans tape damage first, rebuilds detail up to 4K with a FlashVSR-based generative engine that adds to the original frame instead of replacing it, can smooth motion to 50 or 60 fps, and saves MP4, ProRes 422 HQ or lossless FFV1. It's $129 once, or $19 a month if you only need it for a while. If you mainly finish commercial work and want dozens of model choices, Topaz is the stronger fit. See also [Phoenix vs Topaz](https://getphoenixlabs.com/topaz-video-ai-alternative) and [SeedVR2 alternatives](https://getphoenixlabs.com/seedvr2-alternative).
 
 ## Questions
 
@@ -64,7 +64,7 @@ Phoenix Upscaler runs its full generative engine on AMD Radeon cards on Windows 
 
 ### Is there a good Topaz Video alternative without a subscription?
 
-Yes. Phoenix Upscaler is $129 once with every update included. Video2X is free. The Phoenix vs Topaz page compares the two in detail.
+Yes. Phoenix Upscaler can be bought once for $129 with every update included. Video2X is free. The Phoenix vs Topaz page compares the two in detail.
 
 ### Can AI upscaling make 480p look like real 4K?
 

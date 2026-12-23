@@ -6,11 +6,15 @@ url: https://getphoenixlabs.com/terms
 
 # Terms of Service
 
-Last updated 27 November 2026. By buying or using Phoenix Upscaler, Phoenix Cloud Studio or Phoenix Motion (“the products”), you agree to these terms with Phoenix Labs (“we”, “us”).
+Last updated 23 December 2026. By buying or using Phoenix Upscaler, Phoenix Cloud Studio or Phoenix Motion (“the products”), you agree to these terms with Phoenix Labs (“we”, “us”).
 
 ## Desktop licence
 
-The desktop app is sold as a one-time purchase for a perpetual licence, including future updates, activatable on up to three computers you own or control at a time. There are two Phoenix Upscaler licences. The **Personal** licence covers footage that is yours or your family's, including videos you publish on your own channels, even if those channels earn money. The **Business** licence additionally covers paid work on footage that belongs to someone else, such as a transfer service, a videographer or an archivist working for clients, and can be activated on up to five computers your business owns or controls at a time. If you bought a Personal licence before 8 November 2026 and already used it for client work, you may keep doing so; you don't need to upgrade. You may not resell, redistribute, or share your licence key. We grant you a non-exclusive, non-transferable right to use the software; we retain all intellectual-property rights in it.
+The desktop app is sold as a one-time purchase for a perpetual licence, including future updates, or as a monthly licence (see below), activatable on up to three computers you own or control at a time. There are two Phoenix Upscaler licences. The **Personal** licence covers footage that is yours or your family's, including videos you publish on your own channels, even if those channels earn money. The **Business** licence additionally covers paid work on footage that belongs to someone else, such as a transfer service, a videographer or an archivist working for clients, and can be activated on up to five computers your business owns or controls at a time. If you bought a Personal licence before 8 November 2026 and already used it for client work, you may keep doing so; you don't need to upgrade. You may not resell, redistribute, or share your licence key. We grant you a non-exclusive, non-transferable right to use the software; we retain all intellectual-property rights in it.
+
+## Monthly licences
+
+Phoenix Upscaler and Phoenix Editor can also be licensed by the month. A monthly licence covers the same uses and the same number of computers as the one-time licence of the same name, with updates included while it runs. It renews automatically each month, at the price shown when you subscribed, until you cancel. You can cancel any time from the link in your receipt or at [creem.io/portal](https://creem.io/portal/login); the licence then works until the end of the month you have paid for. Monthly payments are not refundable except as set out in our [refund policy](https://getphoenixlabs.com/refund) or where the law requires it. If a renewal payment fails, we keep the licence working for five more days while the payment is retried. When a monthly licence ends, the app goes back to what it does without a licence, and your files are not affected. The app needs to reach the internet about once a month to confirm the renewal. If we ever change the price, we will tell you by email before it applies to you.
 
 ## Phoenix Local AI
 

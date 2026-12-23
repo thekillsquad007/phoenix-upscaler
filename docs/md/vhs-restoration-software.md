@@ -61,7 +61,7 @@ Old tapes hold things you may not want online: private conversations, addresses,
 
 ### What is the best software for restoring VHS tapes?
 
-It depends on what you want to pay and how much you want to tinker. Phoenix Upscaler runs on your own Windows or Linux PC for $129 once and picks its settings for you. Topaz Video is the best-known alternative, on Windows and Mac, and is sold only as a subscription, $299 a year. If you're happy with scripts, free tools such as QTGMC for deinterlacing and Video2X for upscaling do a lot, with more setup. Whichever you choose, a good capture matters as much as the software.
+It depends on what you want to pay and how much you want to tinker. Phoenix Upscaler runs on your own Windows or Linux PC for $129 once, or $19 a month, and picks its settings for you. Topaz Video is the best-known alternative, on Windows and Mac, and is sold only as a subscription, $299 a year. If you're happy with scripts, free tools such as QTGMC for deinterlacing and Video2X for upscaling do a lot, with more setup. Whichever you choose, a good capture matters as much as the software.
 
 ### Can VHS be upscaled to 4K?
 

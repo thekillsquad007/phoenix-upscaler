@@ -38,7 +38,7 @@ It works one frame at a time, with models trained mostly on still images and ani
 - **Graphics card:** AMD Radeon RX 6000 series or newer, or NVIDIA, with 8 GB of video memory or more.
 - **Setup:** the first time, the app downloads its own Python environment, PyTorch (ROCm or CUDA) and the model, about 25 GB, in 30 to 90 minutes. Nothing needs root. If your account isn't allowed to use the GPU for compute yet, the app shows the one command that fixes it.
 - **Distribution:** built and tested on Ubuntu 24.04. Other current 64-bit distributions from 2024 on should work.
-- **Price:** $129 once, no subscription. The free download restores 60-second clips with a small watermark.
+- **Price:** $129 once, or $19 a month. The free download restores 60-second clips with a small watermark.
 
 It's honest to say what it isn't. The Linux version has no lighter mode for small cards (the Windows version does), so a card under 8 GB can't run it. And it's built for old footage. For clean HD or anime, Video2X is free and very good.
 

@@ -28,7 +28,7 @@ Nothing is uploaded at any point. Transcription, detection and rendering all hap
 
 ## 3. Let it analyze
 
-Press **Detect cuts + highlights**. Phoenix transcribes the audio, then looks for three things: dead air, filler words like “um” and “uh”, and the points where the picture changes.
+Press **Make the first cut**, or **Do it all for me** to have it export the video and Shorts as well. Phoenix transcribes the audio, then looks for three things: dead air, filler words like “um” and “uh”, and the points where the picture changes.
 
 This is the slow part, and it scales with the length of your recording and the speed of your GPU. The progress bar shows elapsed time and an estimate once it has enough to go on. You can leave it running and come back.
 

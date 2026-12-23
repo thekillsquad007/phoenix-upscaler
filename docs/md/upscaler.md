@@ -22,7 +22,7 @@ Drag across it. A 1952 home movie, restored with Phoenix Enhanced.
 
 **Nothing uploads.** Your video stays on your machine.
 
-**No subscription.** Pay once, keep it.
+**Own it for $129.** Or pay $19 a month.
 
 **Runs on your own GPU.** NVIDIA or AMD. No gaming PC? Use the [cloud studio](https://getphoenixlabs.com/studio).
 
@@ -141,30 +141,38 @@ MP4 to watch anywhere, ProRes 422 HQ to edit in Premiere or Resolve, or lossless
 3. 3 Go and make a cup of tea.
 4. 4 Save the result wherever you like.
 
-## One price
+## Own it, or pay by the month
 
 Phoenix Upscaler
 
 $129once
 
-- Yours permanently. Nothing renews.
+**or $19 a month**, cancel any time
+
+- Buy it once and it's yours for good.
 - Every future update included, free.
 - No watermark, any clip length.
 - Upscale up to 4K resolution.
 - Install on 3 of your own computers.
-- Works offline once activated.
+- Works offline. The monthly plan checks in once a month.
 
-[Buy Phoenix, $129](https://api.phoenixlabs.space/buy/upscaler) [Or try it free first](https://github.com/thekillsquad007/phoenix-upscaler/releases/latest)
+[Buy it once, $129](https://api.phoenixlabs.space/buy/upscaler) [Pay monthly, $19](https://api.phoenixlabs.space/buy/upscaler-monthly)
 
-Card payment handled by Creem. Your key arrives by email immediately.
+[Try it free first](https://github.com/thekillsquad007/phoenix-upscaler/releases/latest)
+
+Same app either way. The monthly plan renews at $19 until you cancel, and works until the end of the month you paid for. Monthly payments aren't refundable. Card payment handled by Creem. Your key arrives by email immediately.
 
 [Microsoft Store](https://apps.microsoft.com/detail/9MZ5X1KL22NF)[itch.io](https://phoenixlabsgames.itch.io/phoenix-upscaler)
 
+### Which one?
+
+One box of tapes to get through? Take a month. If you'll still be using it after half a year, buying it once is cheaper.
+
 ### Restoring footage for clients?
 
-The Business licence is for paid work on other people's footage: transfer services, videographers, archivists. Same app, $299 once, on up to five computers, with priority email support. Your own and your family's videos are covered by the $129 licence, including a channel that earns money.
+The Business licence is for paid work on other people's footage: transfer services, videographers, archivists. Same app, $299 once or $39 a month, on up to five computers, with priority email support. Your own and your family's videos are covered by the personal licence, including a channel that earns money.
 
-[Buy Business, $299](mailto:support@phoenixlabs.space)
+[Buy Business, $299](mailto:support@phoenixlabs.space) [Business monthly, $39](https://api.phoenixlabs.space/buy/upscaler-business-monthly)
 
 ### Try it first
 
@@ -209,7 +217,7 @@ No. Everything happens on your machine. Once activated, Phoenix doesn't need an 
 
 ### Is this a subscription?
 
-No. You pay $129 once and it's yours, including every update afterwards. Nothing expires, nothing renews.
+Only if you want it to be. Pay $129 once and it's yours, including every update afterwards. Or pay $19 a month and cancel any time: it works until the end of the month you paid for, then goes back to the free trial.
 
 ### What files can it open?
 

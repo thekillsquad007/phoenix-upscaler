@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Phoenix Editor: automatic video editing for streamers</title>
-  <meta name="description" content="Phoenix Editor cuts dead air and filler words from long recordings and turns the best moments into captioned Shorts, on your own GPU. $99 with updates." />
+  <meta name="description" content="Phoenix Editor cuts dead air and filler words from long recordings and drafts captioned Shorts for you to pick from, on your own GPU. $99 with updates." />
   <link rel="canonical" href="https://getphoenixlabs.com/editor" />
   <meta name="robots" content="max-image-preview:large" />
   <meta property="og:site_name" content="Phoenix Labs" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Phoenix Editor: automatic video editing for streamers" />
-  <meta property="og:description" content="Phoenix Editor cuts dead air and filler words from long recordings and turns the best moments into captioned Shorts, on your own GPU. $99 with updates." />
+  <meta property="og:description" content="Phoenix Editor cuts dead air and filler words from long recordings and drafts captioned Shorts for you to pick from, on your own GPU. $99 with updates." />
   <meta property="og:url" content="https://getphoenixlabs.com/editor" />
   <meta property="og:image" content="https://getphoenixlabs.com/assets/social/editor.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -22,7 +22,7 @@
   <link rel="apple-touch-icon" href="assets/brand/products/editor-touch.png" />
   <meta name="theme-color" content="#0b0c0e" />
   <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=a6b6a0db" />
+  <link rel="stylesheet" href="styles.css?v=f97ec3ed" />
   <link rel="manifest" href="site.webmanifest" />
   <script type="application/ld+json">
   {
@@ -35,12 +35,27 @@
         "operatingSystem": "Windows 10, Windows 11, Linux",
         "installUrl": "https://apps.microsoft.com/detail/9PKDKHW5X0QN",
         "sameAs": "https://phoenixlabsgames.itch.io/phoenix-editor",
-        "description": "Automatic video editor for streamers and Let's Players: cuts dead air and filler words, generates captioned vertical Shorts from detected highlights, and composites reaction videos with the Reactor template. GPU-accelerated on AMD and NVIDIA.",
-        "offers": {
-          "@type": "Offer",
-          "price": "99.00",
-          "priceCurrency": "USD"
-        },
+        "description": "Automatic video editor for streamers and Let's Players: cuts dead air and filler words, drafts captioned vertical Shorts for you to pick from, and composites reaction videos with the Reactor template. GPU-accelerated on AMD and NVIDIA.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "One-time licence",
+            "price": "99.00",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Monthly",
+            "price": "12.00",
+            "priceCurrency": "USD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "12.00",
+              "priceCurrency": "USD",
+              "billingDuration": "P1M"
+            }
+          }
+        ],
         "publisher": {
           "@type": "Organization",
           "@id": "https://getphoenixlabs.com/#org",
@@ -81,7 +96,7 @@
             "name": "Can I try Phoenix Editor before buying?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. The first 7 days are a full free trial — every feature unlocked and exports carry no watermark, with no card required. After the trial Phoenix Editor keeps working; exports just carry a small “Made with Phoenix Editor” mark until you buy."
+              "text": "Yes. The first 7 days are a full free trial — every feature unlocked and exports carry no watermark, with no card required. After the trial Phoenix Editor keeps working; exports just carry a small “Made with Phoenix Editor” mark until you buy, and sending the edit to Premiere, Resolve or Vegas needs a licence."
             }
           },
           {
@@ -89,7 +104,7 @@
             "name": "Is this a subscription?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "It's a $99 one-time payment that includes a full year of updates. After that it keeps working exactly as it is: full quality, no watermark, no expiry."
+              "text": "It's your choice. Pay $99 once, with a full year of updates, and it keeps working after that: full quality, no watermark, no expiry. Or pay $12 a month with every update included, and cancel any time."
             }
           },
           {
@@ -157,8 +172,8 @@
       <h1>Stop editing your VODs by hand.</h1>
       <p class="lede">
         Phoenix Editor watches your Let's Play or stream recording, cuts the
-        dead air and filler words, and turns your best moments into
-        captioned, vertically-cropped Shorts automatically.
+        dead air and filler words, and drafts captioned, vertical Shorts
+        for you to pick from.
       </p>
       <p class="lede">
         Reacting to someone else's video? The <a href="#reactor">Reactor template</a>
@@ -202,7 +217,15 @@
       </div>
       <div>
         <h3>Auto-generate Shorts</h3>
-        <p>Finds the moments worth a Short, in whole sentences, then builds the vertical clip for Shorts, TikTok or Reels. If you have a facecam, it sits on top with the gameplay underneath; if not, the crop follows the action. Captions are burned in a few words at a time.</p>
+        <p>Suggests moments from across the recording, in whole sentences. Keep the ones you like, and it builds the vertical clip for Shorts, TikTok or Reels. If you have a facecam, it sits on top with the gameplay underneath; if not, the crop follows the action. Captions are burned in a few words at a time.</p>
+      </div>
+      <div>
+        <h3>Tell it what to do</h3>
+        <p>Type &ldquo;cut the first 2 minutes&rdquo; or &ldquo;make a Short from the bit about the dragon&rdquo; and the edit is made. One Undo takes it back. The AI runs on your own computer, as an optional one-time 5&nbsp;GB download.</p>
+      </div>
+      <div>
+        <h3>Take over, or let it finish</h3>
+        <p>Let it do the tedious first cut and carry on yourself, or press one button and get the finished video and Shorts. You can also send the edit to Premiere Pro, DaVinci Resolve or Vegas, with subtitles.</p>
       </div>
       <div>
         <h3 id="reactor">Reactor template</h3>
@@ -216,7 +239,7 @@
 
     <ol class="steps">
       <li><span>1</span> Drop in your recording (or your reaction cam + source, for Reactor).</li>
-      <li><span>2</span> Phoenix detects dead air, filler words and highlight moments.</li>
+      <li><span>2</span> Phoenix detects dead air, filler words and moments that could make a Short.</li>
       <li><span>3</span> Review the detected cuts and Shorts before anything renders.</li>
       <li><span>4</span> Render — GPU-accelerated, on your own machine.</li>
     </ol>
@@ -227,7 +250,8 @@
     <div class="price-wrap">
       <div class="price-card">
         <p class="price-eyebrow">Phoenix Editor</p>
-        <p class="price-amount">$99<span> first year</span></p>
+        <p class="price-amount">$99<span>once</span></p>
+        <p class="price-or"><strong>or $12 a month</strong>, cancel any time</p>
         <ul>
           <li>Auto-cut long-form VODs.</li>
           <li>Auto-generate captioned Shorts.</li>
@@ -235,19 +259,19 @@
           <li>GPU-accelerated on AMD or NVIDIA.</li>
           <li>Nothing uploads — runs on your machine.</li>
         </ul>
-        <a class="btn btn-lg btn-block" data-ls-checkout-editor href="https://api.phoenixlabs.space/buy/editor">Get Phoenix Editor</a>
-        <p class="fineprint"><strong>Try it free for 7 days first</strong> — every feature unlocked, exports with no watermark, no card needed. After that it keeps working; exports just carry a small mark until you buy.</p>
-        <p class="fineprint">$99 once, with a full year of updates included. Nothing renews: you keep using it, full quality, no watermark, no expiry. Billed and handled by Creem.</p>
+        <a class="btn btn-lg btn-block" data-ls-checkout-editor href="https://api.phoenixlabs.space/buy/editor">Buy it once, $99</a>
+        <a class="btn btn-ghost btn-block" data-ls-checkout-editor-monthly href="https://api.phoenixlabs.space/buy/editor-monthly">Pay monthly, $12</a>
+        <p class="fineprint"><strong>Try it free for 7 days first</strong> — every feature unlocked, exports with no watermark, no card needed. After that it keeps working; exports just carry a small mark until you buy, and sending the edit to Premiere, Resolve or Vegas needs a licence.</p>
+        <p class="fineprint">$99 once includes a full year of updates, and the app is yours to keep after that. $12 a month includes every update, renews until you cancel, and works until the end of the month you paid for. Monthly payments aren't refundable. Billed and handled by Creem.</p>
         <div class="store-links"><a class="store-chip" href="https://apps.microsoft.com/detail/9PKDKHW5X0QN" target="_blank" rel="noopener"><img class="" src="assets/brand/platforms/microsoft-store.svg" alt="" width="20" height="20" aria-hidden="true" loading="lazy">Microsoft Store</a><a class="store-chip" href="https://phoenixlabsgames.itch.io/phoenix-editor" target="_blank" rel="noopener"><img class="" src="assets/brand/platforms/itch-io.svg" alt="" width="20" height="20" aria-hidden="true" loading="lazy">itch.io</a></div>
       </div>
       <div class="price-aside">
-        <h3>Not a subscription trap</h3>
+        <h3>No subscription trap</h3>
         <p>
-          It runs on your own GPU, so you're not paying for our hosting or
-          compute — $99 unlocks everything and includes a year of new
-          detection models and templates (Reactor was the first). Nothing renews:
-          Phoenix Editor keeps working exactly as it is, full quality, no
-          watermark, forever.
+          Buy it for $99 and it keeps working exactly as it is, full quality, no
+          watermark, forever. Rather pay as you go? $12 a month, and you can cancel
+          from your receipt whenever you like. Everything runs on your own GPU, so
+          there are no upload limits or minutes to count on either plan.
         </p>
         <h3>Same house rules</h3>
         <p>
@@ -330,11 +354,11 @@
       </details>
       <details>
         <summary>Can I try Phoenix Editor before buying?</summary>
-        <p>Yes. The first 7 days are a full free trial — every feature unlocked and exports carry no watermark, with no card required. After the trial Phoenix Editor keeps working; exports just carry a small &ldquo;Made with Phoenix Editor&rdquo; mark until you buy.</p>
+        <p>Yes. The first 7 days are a full free trial — every feature unlocked and exports carry no watermark, with no card required. After the trial Phoenix Editor keeps working; exports just carry a small &ldquo;Made with Phoenix Editor&rdquo; mark until you buy, and sending the edit to Premiere, Resolve or Vegas needs a licence.</p>
       </details>
       <details>
         <summary>Is this a subscription?</summary>
-        <p>It's a $99 one-time payment that includes a full year of updates. After that it keeps working exactly as it is: full quality, no watermark, no expiry.</p>
+        <p>It's your choice. Pay $99 once, with a full year of updates, and it keeps working after that: full quality, no watermark, no expiry. Or pay $12 a month with every update included, and cancel any time.</p>
       </details>
       <details>
         <summary>Does my footage get uploaded anywhere?</summary>
@@ -372,6 +396,6 @@
   <div class="foot-legal"><span>© 2026 Phoenix Labs</span><span>Payments handled by Creem, our Merchant of Record.</span></div>
 </footer>
 
-<script src="site.js?v=af3a29dd"></script>
+<script src="site.js?v=2fd4b9ca"></script>
 <!--/email_off--></body>
 </html>

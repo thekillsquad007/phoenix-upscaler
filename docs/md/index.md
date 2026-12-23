@@ -36,7 +36,7 @@ $129 once, every update included[Explore](https://getphoenixlabs.com/upscaler)
 
 Automatic video editor
 
-Phoenix Editor is the automatic video editor for streamers and Let's Players. Give it a VOD or a Let's Play: it cuts the dead air and filler words, finds the moments worth clipping, and turns them into captioned vertical Shorts. You check every cut before anything renders.
+Phoenix Editor is the automatic video editor for streamers and Let's Players. Give it a VOD or a Let's Play: it cuts the dead air and filler words, and drafts captioned vertical Shorts for you to pick from. You check every cut before anything renders.
 
 $99 with a year of updates[Explore](https://getphoenixlabs.com/editor)
 
@@ -138,7 +138,7 @@ $129
 
 ### A Topaz Video AI alternative you buy once
 
-Topaz Video is now a yearly subscription. Phoenix Upscaler is $129 once, with every update included, and a free trial on 60-second clips. [Phoenix vs Topaz Video AI](https://getphoenixlabs.com/topaz-video-ai-alternative)
+Topaz Video is now a yearly subscription. Phoenix Upscaler is $129 once, with every update included, or $19 a month, and has a free trial on 60-second clips. [Phoenix vs Topaz Video AI](https://getphoenixlabs.com/topaz-video-ai-alternative)
 
 Online
 
@@ -179,13 +179,13 @@ Phoenix Editor is an automatic video editor that listens to your recording, mark
 
 How we work
 
-## No subscription. Your footage stays yours.
+## Own it if you like. Your footage stays yours.
 
 Own it
 
 ### Desktop apps you keep
 
-The Upscaler is $129 once, with every update. Editor is $99 once, with a year of updates, and keeps working after that. No monthly rent.
+The Upscaler is $129 once, with every update. Editor is $99 once, with a year of updates, and keeps working after that. Only need it for a while? Pay by the month instead.
 
 Pay per use
 
@@ -225,7 +225,7 @@ Four video tools and an Android app. Phoenix Upscaler restores and upscales old 
 
 ### Is anything a subscription?
 
-No. The Upscaler is $129 once, with every update included. Editor is $99 once, with a year of updates, and keeps working after that year. Cloud Restore and Motion are paid per clip in dollars, with no credits and no monthly plan.
+Only if you want it to be. The Upscaler is $129 once with every update, or $19 a month. Editor is $99 once with a year of updates, and keeps working after that, or $12 a month. Cancel any time. Cloud Restore and Motion are paid per clip in dollars, with no credits.
 
 ### Upscaler or Cloud Restore: which one do I need?
 

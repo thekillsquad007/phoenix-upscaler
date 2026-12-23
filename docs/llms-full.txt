@@ -40,7 +40,7 @@ $129 once, every update included[Explore](https://getphoenixlabs.com/upscaler)
 
 Automatic video editor
 
-Phoenix Editor is the automatic video editor for streamers and Let's Players. Give it a VOD or a Let's Play: it cuts the dead air and filler words, finds the moments worth clipping, and turns them into captioned vertical Shorts. You check every cut before anything renders.
+Phoenix Editor is the automatic video editor for streamers and Let's Players. Give it a VOD or a Let's Play: it cuts the dead air and filler words, and drafts captioned vertical Shorts for you to pick from. You check every cut before anything renders.
 
 $99 with a year of updates[Explore](https://getphoenixlabs.com/editor)
 
@@ -142,7 +142,7 @@ $129
 
 ### A Topaz Video AI alternative you buy once
 
-Topaz Video is now a yearly subscription. Phoenix Upscaler is $129 once, with every update included, and a free trial on 60-second clips. [Phoenix vs Topaz Video AI](https://getphoenixlabs.com/topaz-video-ai-alternative)
+Topaz Video is now a yearly subscription. Phoenix Upscaler is $129 once, with every update included, or $19 a month, and has a free trial on 60-second clips. [Phoenix vs Topaz Video AI](https://getphoenixlabs.com/topaz-video-ai-alternative)
 
 Online
 
@@ -183,13 +183,13 @@ Phoenix Editor is an automatic video editor that listens to your recording, mark
 
 How we work
 
-## No subscription. Your footage stays yours.
+## Own it if you like. Your footage stays yours.
 
 Own it
 
 ### Desktop apps you keep
 
-The Upscaler is $129 once, with every update. Editor is $99 once, with a year of updates, and keeps working after that. No monthly rent.
+The Upscaler is $129 once, with every update. Editor is $99 once, with a year of updates, and keeps working after that. Only need it for a while? Pay by the month instead.
 
 Pay per use
 
@@ -229,7 +229,7 @@ Four video tools and an Android app. Phoenix Upscaler restores and upscales old 
 
 ### Is anything a subscription?
 
-No. The Upscaler is $129 once, with every update included. Editor is $99 once, with a year of updates, and keeps working after that year. Cloud Restore and Motion are paid per clip in dollars, with no credits and no monthly plan.
+Only if you want it to be. The Upscaler is $129 once with every update, or $19 a month. Editor is $99 once with a year of updates, and keeps working after that, or $12 a month. Cancel any time. Cloud Restore and Motion are paid per clip in dollars, with no credits.
 
 ### Upscaler or Cloud Restore: which one do I need?
 
@@ -277,7 +277,7 @@ Drag across it. A 1952 home movie, restored with Phoenix Enhanced.
 
 **Nothing uploads.** Your video stays on your machine.
 
-**No subscription.** Pay once, keep it.
+**Own it for $129.** Or pay $19 a month.
 
 **Runs on your own GPU.** NVIDIA or AMD. No gaming PC? Use the [cloud studio](https://getphoenixlabs.com/studio).
 
@@ -396,30 +396,38 @@ MP4 to watch anywhere, ProRes 422 HQ to edit in Premiere or Resolve, or lossless
 3. 3 Go and make a cup of tea.
 4. 4 Save the result wherever you like.
 
-## One price
+## Own it, or pay by the month
 
 Phoenix Upscaler
 
 $129once
 
-- Yours permanently. Nothing renews.
+**or $19 a month**, cancel any time
+
+- Buy it once and it's yours for good.
 - Every future update included, free.
 - No watermark, any clip length.
 - Upscale up to 4K resolution.
 - Install on 3 of your own computers.
-- Works offline once activated.
+- Works offline. The monthly plan checks in once a month.
 
-[Buy Phoenix, $129](https://api.phoenixlabs.space/buy/upscaler) [Or try it free first](https://github.com/thekillsquad007/phoenix-upscaler/releases/latest)
+[Buy it once, $129](https://api.phoenixlabs.space/buy/upscaler) [Pay monthly, $19](https://api.phoenixlabs.space/buy/upscaler-monthly)
 
-Card payment handled by Creem. Your key arrives by email immediately.
+[Try it free first](https://github.com/thekillsquad007/phoenix-upscaler/releases/latest)
+
+Same app either way. The monthly plan renews at $19 until you cancel, and works until the end of the month you paid for. Monthly payments aren't refundable. Card payment handled by Creem. Your key arrives by email immediately.
 
 [Microsoft Store](https://apps.microsoft.com/detail/9MZ5X1KL22NF)[itch.io](https://phoenixlabsgames.itch.io/phoenix-upscaler)
 
+### Which one?
+
+One box of tapes to get through? Take a month. If you'll still be using it after half a year, buying it once is cheaper.
+
 ### Restoring footage for clients?
 
-The Business licence is for paid work on other people's footage: transfer services, videographers, archivists. Same app, $299 once, on up to five computers, with priority email support. Your own and your family's videos are covered by the $129 licence, including a channel that earns money.
+The Business licence is for paid work on other people's footage: transfer services, videographers, archivists. Same app, $299 once or $39 a month, on up to five computers, with priority email support. Your own and your family's videos are covered by the personal licence, including a channel that earns money.
 
-[Buy Business, $299](mailto:support@phoenixlabs.space)
+[Buy Business, $299](mailto:support@phoenixlabs.space) [Business monthly, $39](https://api.phoenixlabs.space/buy/upscaler-business-monthly)
 
 ### Try it first
 
@@ -464,7 +472,7 @@ No. Everything happens on your machine. Once activated, Phoenix doesn't need an 
 
 ### Is this a subscription?
 
-No. You pay $129 once and it's yours, including every update afterwards. Nothing expires, nothing renews.
+Only if you want it to be. Pay $129 once and it's yours, including every update afterwards. Or pay $19 a month and cancel any time: it works until the end of the month you paid for, then goes back to the free trial.
 
 ### What files can it open?
 
@@ -770,7 +778,7 @@ Yes. Add our MCP server to your assistant and approve it once with a spending li
 
 ---
 title: "Phoenix Editor: automatic video editing for streamers"
-description: "Phoenix Editor cuts dead air and filler words from long recordings and turns the best moments into captioned Shorts, on your own GPU. $99 with updates."
+description: "Phoenix Editor cuts dead air and filler words from long recordings and drafts captioned Shorts for you to pick from, on your own GPU. $99 with updates."
 url: https://getphoenixlabs.com/editor
 ---
 
@@ -778,7 +786,7 @@ url: https://getphoenixlabs.com/editor
 
 # Stop editing your VODs by hand.
 
-Phoenix Editor watches your Let's Play or stream recording, cuts the dead air and filler words, and turns your best moments into captioned, vertically-cropped Shorts automatically.
+Phoenix Editor watches your Let's Play or stream recording, cuts the dead air and filler words, and drafts captioned, vertical Shorts for you to pick from.
 
 Reacting to someone else's video? The [Reactor template](https://getphoenixlabs.com/editor#reactor) composites your cam over their footage, cuts your own dead air, and ducks their audio under your commentary — no manual timeline work.
 
@@ -810,7 +818,15 @@ Transcribes your recording, then removes silence, dead air and filler words auto
 
 ### Auto-generate Shorts
 
-Finds the moments worth a Short, in whole sentences, then builds the vertical clip for Shorts, TikTok or Reels. If you have a facecam, it sits on top with the gameplay underneath; if not, the crop follows the action. Captions are burned in a few words at a time.
+Suggests moments from across the recording, in whole sentences. Keep the ones you like, and it builds the vertical clip for Shorts, TikTok or Reels. If you have a facecam, it sits on top with the gameplay underneath; if not, the crop follows the action. Captions are burned in a few words at a time.
+
+### Tell it what to do
+
+Type “cut the first 2 minutes” or “make a Short from the bit about the dragon” and the edit is made. One Undo takes it back. The AI runs on your own computer, as an optional one-time 5 GB download.
+
+### Take over, or let it finish
+
+Let it do the tedious first cut and carry on yourself, or press one button and get the finished video and Shorts. You can also send the edit to Premiere Pro, DaVinci Resolve or Vegas, with subtitles.
 
 ### Reactor template
 
@@ -821,7 +837,7 @@ Give it your reaction cam and the source video. It composites your cam as a posi
 Hardware encode/decode and transcription on AMD (VAAPI/Vulkan) or NVIDIA (NVENC/CUDA) — picked automatically for your machine.
 
 1. 1 Drop in your recording (or your reaction cam + source, for Reactor).
-2. 2 Phoenix detects dead air, filler words and highlight moments.
+2. 2 Phoenix detects dead air, filler words and moments that could make a Short.
 3. 3 Review the detected cuts and Shorts before anything renders.
 4. 4 Render — GPU-accelerated, on your own machine.
 
@@ -829,7 +845,9 @@ Hardware encode/decode and transcription on AMD (VAAPI/Vulkan) or NVIDIA (NVENC/
 
 Phoenix Editor
 
-$99 first year
+$99once
+
+**or $12 a month**, cancel any time
 
 - Auto-cut long-form VODs.
 - Auto-generate captioned Shorts.
@@ -837,17 +855,17 @@ $99 first year
 - GPU-accelerated on AMD or NVIDIA.
 - Nothing uploads — runs on your machine.
 
-[Get Phoenix Editor](https://api.phoenixlabs.space/buy/editor)
+[Buy it once, $99](https://api.phoenixlabs.space/buy/editor) [Pay monthly, $12](https://api.phoenixlabs.space/buy/editor-monthly)
 
-**Try it free for 7 days first** — every feature unlocked, exports with no watermark, no card needed. After that it keeps working; exports just carry a small mark until you buy.
+**Try it free for 7 days first** — every feature unlocked, exports with no watermark, no card needed. After that it keeps working; exports just carry a small mark until you buy, and sending the edit to Premiere, Resolve or Vegas needs a licence.
 
-$99 once, with a full year of updates included. Nothing renews: you keep using it, full quality, no watermark, no expiry. Billed and handled by Creem.
+$99 once includes a full year of updates, and the app is yours to keep after that. $12 a month includes every update, renews until you cancel, and works until the end of the month you paid for. Monthly payments aren't refundable. Billed and handled by Creem.
 
 [Microsoft Store](https://apps.microsoft.com/detail/9PKDKHW5X0QN)[itch.io](https://phoenixlabsgames.itch.io/phoenix-editor)
 
-### Not a subscription trap
+### No subscription trap
 
-It runs on your own GPU, so you're not paying for our hosting or compute — $99 unlocks everything and includes a year of new detection models and templates (Reactor was the first). Nothing renews: Phoenix Editor keeps working exactly as it is, full quality, no watermark, forever.
+Buy it for $99 and it keeps working exactly as it is, full quality, no watermark, forever. Rather pay as you go? $12 a month, and you can cancel from your receipt whenever you like. Everything runs on your own GPU, so there are no upload limits or minutes to count on either plan.
 
 ### Same house rules
 
@@ -884,11 +902,11 @@ Yes. Phoenix Editor is available now for Windows and Linux, and on the Microsoft
 
 ### Can I try Phoenix Editor before buying?
 
-Yes. The first 7 days are a full free trial — every feature unlocked and exports carry no watermark, with no card required. After the trial Phoenix Editor keeps working; exports just carry a small “Made with Phoenix Editor” mark until you buy.
+Yes. The first 7 days are a full free trial — every feature unlocked and exports carry no watermark, with no card required. After the trial Phoenix Editor keeps working; exports just carry a small “Made with Phoenix Editor” mark until you buy, and sending the edit to Premiere, Resolve or Vegas needs a licence.
 
 ### Is this a subscription?
 
-It's a $99 one-time payment that includes a full year of updates. After that it keeps working exactly as it is: full quality, no watermark, no expiry.
+It's your choice. Pay $99 once, with a full year of updates, and it keeps working after that: full quality, no watermark, no expiry. Or pay $12 a month with every update included, and cancel any time.
 
 ### Does my footage get uploaded anywhere?
 
@@ -1152,7 +1170,7 @@ Yes. Phoenix Upscaler does all its work on your own computer, and once activated
 
 ### What is the best software to restore old video?
 
-It depends on what you want to pay and how much you want to tinker. Phoenix Upscaler runs on your own Windows or Linux PC for $129 once and picks its settings for you. Topaz Video is the best-known alternative, on Windows and Mac, and is sold only as a subscription, $299 a year. If you're happy with scripts, free tools such as QTGMC for deinterlacing and Video2X for upscaling do a lot, with more setup.
+It depends on what you want to pay and how much you want to tinker. Phoenix Upscaler runs on your own Windows or Linux PC for $129 once, or $19 a month, and picks its settings for you. Topaz Video is the best-known alternative, on Windows and Mac, and is sold only as a subscription, $299 a year. If you're happy with scripts, free tools such as QTGMC for deinterlacing and Video2X for upscaling do a lot, with more setup.
 
 ### Are there free ways to restore old video?
 
@@ -1237,7 +1255,7 @@ Old tapes hold things you may not want online: private conversations, addresses,
 
 ### What is the best software for restoring VHS tapes?
 
-It depends on what you want to pay and how much you want to tinker. Phoenix Upscaler runs on your own Windows or Linux PC for $129 once and picks its settings for you. Topaz Video is the best-known alternative, on Windows and Mac, and is sold only as a subscription, $299 a year. If you're happy with scripts, free tools such as QTGMC for deinterlacing and Video2X for upscaling do a lot, with more setup. Whichever you choose, a good capture matters as much as the software.
+It depends on what you want to pay and how much you want to tinker. Phoenix Upscaler runs on your own Windows or Linux PC for $129 once, or $19 a month, and picks its settings for you. Topaz Video is the best-known alternative, on Windows and Mac, and is sold only as a subscription, $299 a year. If you're happy with scripts, free tools such as QTGMC for deinterlacing and Video2X for upscaling do a lot, with more setup. Whichever you choose, a good capture matters as much as the software.
 
 ### Can VHS be upscaled to 4K?
 
@@ -1371,7 +1389,7 @@ The free download restores 60-second clips with a small watermark, Generative an
 [Download Phoenix](https://getphoenixlabs.com/upscaler#download)
 
 ---
-title: "Topaz Video AI alternative: $129 once, no subscription"
+title: "Topaz Video AI alternative: buy it once for $129"
 description: "Topaz Video is now subscription-only at $299 a year. Phoenix Upscaler restores and upscales old video on your own PC for $129 once, updates included."
 url: https://getphoenixlabs.com/topaz-video-ai-alternative
 ---
@@ -1382,15 +1400,15 @@ Topaz alternative
 
 Topaz Video is a good tool. Since 2025 it's only sold as a subscription, and since September 2026 Topaz Labs has belonged to Adobe. If what you mostly need is to rescue old footage rather than finish commercial work, Phoenix Upscaler does that job on your own PC for $129, once, with every update included.
 
-Updated 17 December 2026
+Updated 23 December 2026
 
 ## Side by side
 
 |  | Phoenix Upscaler | Topaz Video |
 | --- | --- | --- |
-| Price | $129 once | $59 a month, or $299 a year |
+| Price | $129 once, or $19 a month | $59 a month, or $299 a year |
 | Owned by | Phoenix Labs, an independent company | Adobe, since September 2026 |
-| One-time licence | Yes. Every update included, nothing renews. | No. Subscription only since 2025. |
+| One-time licence | Yes, $129 with every update included. | No. Subscription only since 2025. |
 | Runs on | Windows and Linux | Windows and Mac |
 | Where the work happens | On your own PC. Nothing uploads. | On your own computer |
 | Built for | Old footage: tapes, DVDs, film scans, old phone clips | A wide pro toolkit: upscaling, frame interpolation, slow motion, stabilisation |
@@ -1433,7 +1451,7 @@ Yes. Adobe completed its purchase of Topaz Labs on 23 September 2026. Adobe says
 
 ### Is Phoenix Upscaler a subscription?
 
-No. It's $129 once, every future update is included, and you can install it on up to three of your own computers.
+It doesn't have to be. Buy it once for $129 with every future update, or pay $19 a month and cancel any time. Either way you can install it on up to three of your own computers.
 
 ### What PC do I need for Phoenix Upscaler?
 
@@ -1785,7 +1803,7 @@ A long restore writes large intermediates. Phoenix cleans them when a job finish
 
 - **Nothing is uploaded.** Restoration happens on your own GPU. Phoenix contacts the internet to check for updates (and download them) and to validate your licence, and for nothing else. Your video never leaves the machine.
 - **The trial restores 60-second clips** with a watermark, so you can see exactly what your own footage looks like before paying. Generative is included in the trial too.
-- **One payment, $129.** No subscription, no per-clip charge, no export limit. Updates are included.
+- **$129 once, or $19 a month.** No per-clip charge, no export limit. Updates are included.
 - **Your originals are never modified.** Every restore writes a new file.
 - **No gaming PC?** The [cloud studio](https://getphoenixlabs.com/studio) runs the same engine on rented GPUs, priced per clip, with the price shown before you pay.
 
@@ -1805,7 +1823,7 @@ A Windows 10/11 or Linux PC. On Windows, any modern graphics card with 4 GB of v
 
 ### Is there a free trial, and what does it cost?
 
-The free trial restores 60-second clips with a watermark, so you can see your own footage before paying. Generative is included in the trial too. Phoenix Upscaler is $129 once, with no subscription, no per-clip charge, no export limit, and updates included.
+The free trial restores 60-second clips with a watermark, so you can see your own footage before paying. Generative is included in the trial too. Phoenix Upscaler is $129 once, or $19 a month if you only need it for a while, with no per-clip charge, no export limit, and updates included.
 
 ### Does Phoenix Upscaler upload my video?
 
@@ -1849,7 +1867,7 @@ Nothing is uploaded at any point. Transcription, detection and rendering all hap
 
 ## 3. Let it analyze
 
-Press **Detect cuts + highlights**. Phoenix transcribes the audio, then looks for three things: dead air, filler words like “um” and “uh”, and the points where the picture changes.
+Press **Make the first cut**, or **Do it all for me** to have it export the video and Shorts as well. Phoenix transcribes the audio, then looks for three things: dead air, filler words like “um” and “uh”, and the points where the picture changes.
 
 This is the slow part, and it scales with the length of your recording and the speed of your GPU. The progress bar shows elapsed time and an estimate once it has enough to go on. You can leave it running and come back.
 
@@ -1916,7 +1934,7 @@ About Phoenix Labs
 
 # Why Phoenix exists
 
-Phoenix Labs makes video tools that bring old footage back without charging you rent for them. It was started by a computer science engineering graduate who'd rather stay anonymous. This is how it began, in their own words.
+Phoenix Labs makes video tools that bring old footage back, and you can buy them once and keep them. It was started by a computer science engineering graduate who'd rather stay anonymous. This is how it began, in their own words.
 
 ## Where it started
 
@@ -1942,7 +1960,7 @@ A lot of what people bring to Phoenix is the only recording of a moment that mat
 
 ## How that shaped Phoenix
 
-- **Pay once.** [Phoenix Upscaler](https://getphoenixlabs.com/upscaler) is $129, one time, with every future update. No subscription and no credits.
+- **Pay once.** [Phoenix Upscaler](https://getphoenixlabs.com/upscaler) is $129, one time, with every future update. If you only need it for a month, it's $19. No credits.
 - **Use the computer you already have.** It runs on NVIDIA and AMD graphics cards, on Windows and Linux. Getting AMD right took a lot of work, because not everyone owns the card the tutorials assume.
 - **No suitable computer? Pay per clip.** [Cloud Restore](https://getphoenixlabs.com/studio) runs the same restoration on our GPUs. You see the price in dollars before you pay, and a job that fails is refunded.
 - **Your footage is yours.** The desktop app never uploads anything. Cloud uploads are deleted automatically and never used to train a model.
@@ -2090,11 +2108,15 @@ url: https://getphoenixlabs.com/terms
 
 # Terms of Service
 
-Last updated 27 November 2026. By buying or using Phoenix Upscaler, Phoenix Cloud Studio or Phoenix Motion (“the products”), you agree to these terms with Phoenix Labs (“we”, “us”).
+Last updated 23 December 2026. By buying or using Phoenix Upscaler, Phoenix Cloud Studio or Phoenix Motion (“the products”), you agree to these terms with Phoenix Labs (“we”, “us”).
 
 ## Desktop licence
 
-The desktop app is sold as a one-time purchase for a perpetual licence, including future updates, activatable on up to three computers you own or control at a time. There are two Phoenix Upscaler licences. The **Personal** licence covers footage that is yours or your family's, including videos you publish on your own channels, even if those channels earn money. The **Business** licence additionally covers paid work on footage that belongs to someone else, such as a transfer service, a videographer or an archivist working for clients, and can be activated on up to five computers your business owns or controls at a time. If you bought a Personal licence before 8 November 2026 and already used it for client work, you may keep doing so; you don't need to upgrade. You may not resell, redistribute, or share your licence key. We grant you a non-exclusive, non-transferable right to use the software; we retain all intellectual-property rights in it.
+The desktop app is sold as a one-time purchase for a perpetual licence, including future updates, or as a monthly licence (see below), activatable on up to three computers you own or control at a time. There are two Phoenix Upscaler licences. The **Personal** licence covers footage that is yours or your family's, including videos you publish on your own channels, even if those channels earn money. The **Business** licence additionally covers paid work on footage that belongs to someone else, such as a transfer service, a videographer or an archivist working for clients, and can be activated on up to five computers your business owns or controls at a time. If you bought a Personal licence before 8 November 2026 and already used it for client work, you may keep doing so; you don't need to upgrade. You may not resell, redistribute, or share your licence key. We grant you a non-exclusive, non-transferable right to use the software; we retain all intellectual-property rights in it.
+
+## Monthly licences
+
+Phoenix Upscaler and Phoenix Editor can also be licensed by the month. A monthly licence covers the same uses and the same number of computers as the one-time licence of the same name, with updates included while it runs. It renews automatically each month, at the price shown when you subscribed, until you cancel. You can cancel any time from the link in your receipt or at [creem.io/portal](https://creem.io/portal/login); the licence then works until the end of the month you have paid for. Monthly payments are not refundable except as set out in our [refund policy](https://getphoenixlabs.com/refund) or where the law requires it. If a renewal payment fails, we keep the licence working for five more days while the payment is retried. When a monthly licence ends, the app goes back to what it does without a licence, and your files are not affected. The app needs to reach the internet about once a month to confirm the renewal. If we ever change the price, we will tell you by email before it applies to you.
 
 ## Phoenix Local AI
 
@@ -2179,7 +2201,7 @@ Affiliates
 
 # Earn 35% when you send someone to Phoenix Upscaler
 
-Phoenix Upscaler restores old video on the buyer's own PC for $129, once. There's no subscription to talk anyone into, and it's an easy thing to show: a before and after sells it in ten seconds. You get $45 for every licence sold through your link.
+Phoenix Upscaler restores old video on the buyer's own PC for $129 once, or $19 a month. It's an easy thing to show: a before and after sells it in ten seconds. You get $45 for every one-time licence sold through your link.
 
 Last updated 27 November 2026.
 
@@ -2193,7 +2215,7 @@ Last updated 27 November 2026.
 | Phoenix Upscaler Business | $299 once | 30%, about $90 |
 | Phoenix Editor | $99 once | 25% of the first payment |
 
-Commission is worked out on the price before sales tax.
+Commission is paid on the one-time licences, worked out on the price before sales tax.
 
 ## How it works
 
@@ -2215,7 +2237,7 @@ The biggest group of buyers isn't tape collectors. It's people with blurry phone
 
 ## What to say about it
 
-- **$129 once, no subscription.** Topaz Video costs $299 a year.
+- **$129 once, or $19 a month.** Topaz Video costs $299 a year or $59 a month.
 - **It runs on your own PC.** Videos never leave the computer. It works on NVIDIA and AMD graphics cards.
 - **The free download restores 60-second clips** (with a small watermark), so people can check it on their own footage first.
 - **Old VHS, camcorder, DVD and phone video.** It cleans up noise, fixes interlacing and upscales to 1080p.
@@ -2241,7 +2263,7 @@ No. If you make videos or write reviews and want to show it properly, email us a
 
 ### What happens if someone asks for a refund?
 
-The commission on that order is cancelled. The app comes with a 14-day refund, so that's the window where it can happen.
+The commission on that order is cancelled. The one-time licence comes with a 14-day refund, so that's the window where it can happen.
 
 ### Can I buy through my own link?
 
@@ -2269,15 +2291,19 @@ url: https://getphoenixlabs.com/refund
 
 # Refund Policy
 
-Last updated 27 November 2026.
+Last updated 23 December 2026.
 
-## Phoenix Upscaler ($129, Business $299)
+## Phoenix Upscaler, one-time licence ($129, Business $299)
 
 If Phoenix Upscaler doesn’t work for you, email us within **14 days** of purchase for a full refund. This covers the personal and the Business licence. There’s a free trial on short clips so you can confirm it runs on your machine before buying, but we’ll still honour the 14-day window if something goes wrong.
 
-## Phoenix Editor ($99)
+## Phoenix Editor, one-time licence ($99)
 
 If Phoenix Editor doesn’t work for you, email us within **14 days** of purchase for a full refund.
+
+## Monthly licences (Upscaler, Business and Editor)
+
+Monthly payments aren't refundable, including for part of a month or time you didn't use. You can try both apps free before you subscribe, and cancel any time: you won't be charged again, and the licence works until the end of the month you've paid for. If you were charged twice or charged after cancelling, email us and we'll refund that payment. This doesn't affect any refund rights you have by law.
 
 ## Phoenix Motion desktop ($49 for two years)
 
@@ -2979,7 +3005,7 @@ It works one frame at a time, with models trained mostly on still images and ani
 - **Graphics card:** AMD Radeon RX 6000 series or newer, or NVIDIA, with 8 GB of video memory or more.
 - **Setup:** the first time, the app downloads its own Python environment, PyTorch (ROCm or CUDA) and the model, about 25 GB, in 30 to 90 minutes. Nothing needs root. If your account isn't allowed to use the GPU for compute yet, the app shows the one command that fixes it.
 - **Distribution:** built and tested on Ubuntu 24.04. Other current 64-bit distributions from 2024 on should work.
-- **Price:** $129 once, no subscription. The free download restores 60-second clips with a small watermark.
+- **Price:** $129 once, or $19 a month. The free download restores 60-second clips with a small watermark.
 
 It's honest to say what it isn't. The Linux version has no lighter mode for small cards (the Windows version does), so a card under 8 GB can't run it. And it's built for old footage. For clean HD or anime, Video2X is free and very good.
 
@@ -3336,7 +3362,7 @@ If you have an NVIDIA or AMD gaming GPU and a lot of footage, yes: [the desktop 
 
 ---
 title: "How to auto-edit stream VODs into YouTube videos and Shorts"
-description: "Editing a three-hour stream by hand takes a day. How to cut the dead air and filler words automatically and pull captioned Shorts out of the best moments."
+description: "Editing a three-hour stream by hand takes a day. How to cut the dead air and filler words automatically and draft captioned Shorts to pick from."
 url: https://getphoenixlabs.com/auto-edit-stream-vods
 ---
 
@@ -3344,7 +3370,7 @@ url: https://getphoenixlabs.com/auto-edit-stream-vods
 
 A three-hour stream holds maybe forty minutes worth watching and a handful of moments worth a Short. Finding them by hand is the part that burns streamers out. Here's how to hand that part to software, and what to still check yourself.
 
-Updated 12 December 2026
+Updated 22 December 2026
 
 [Try Phoenix Editor free](https://getphoenixlabs.com/editor#download)
 
@@ -3375,7 +3401,7 @@ Good auto-editors show you every cut before rendering. Spend five minutes here o
 
 ## Step 4: Shorts from the same pass
 
-The transcript also tells software where whole sentences start and end, so it can cut Shorts that don't start mid-word. Phoenix Editor picks the moments, crops them to vertical (your facecam on top, gameplay underneath if you have one), and burns in captions a few words at a time. You can trim each one or drop the ones you don't like.
+The transcript also tells software where whole sentences start and end, so it can cut Shorts that don't start mid-word. Phoenix Editor suggests moments, crops them to vertical (your facecam on top, gameplay underneath if you have one), and burns in captions a few words at a time. You can trim each one or drop the ones you don't like.
 
 ## Step 5: render on your own machine
 
@@ -3562,7 +3588,7 @@ Online enhancers are easy, but you upload your video, wait in a queue, and usual
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) runs all four steps on your own Windows or Linux PC, on NVIDIA or AMD. It reads the clip, deinterlaces and cleans it only when needed, rebuilds detail up to 4K with a generative model that adds to the original frame, and can smooth motion to 50 or 60 fps. It saves MP4, ProRes 422 HQ or lossless FFV1. It costs $129 once, with no subscription.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) runs all four steps on your own Windows or Linux PC, on NVIDIA or AMD. It reads the clip, deinterlaces and cleans it only when needed, rebuilds detail up to 4K with a generative model that adds to the original frame, and can smooth motion to 50 or 60 fps. It saves MP4, ProRes 422 HQ or lossless FFV1. It costs $129 once, or $19 a month.
 
 ## Questions
 
@@ -3874,7 +3900,7 @@ Pick one 30-second clip with a face, some motion and a dark area. Run it through
 
 ## Where Phoenix fits
 
-[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) is a desktop app for restoring old and low-quality video on your own Windows or Linux PC, on NVIDIA or AMD. It deinterlaces and cleans tape damage first, rebuilds detail up to 4K with a FlashVSR-based generative engine that adds to the original frame instead of replacing it, can smooth motion to 50 or 60 fps, and saves MP4, ProRes 422 HQ or lossless FFV1. It's $129 once, with no subscription. If you mainly finish commercial work and want dozens of model choices, Topaz is the stronger fit. See also [Phoenix vs Topaz](https://getphoenixlabs.com/topaz-video-ai-alternative) and [SeedVR2 alternatives](https://getphoenixlabs.com/seedvr2-alternative).
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) is a desktop app for restoring old and low-quality video on your own Windows or Linux PC, on NVIDIA or AMD. It deinterlaces and cleans tape damage first, rebuilds detail up to 4K with a FlashVSR-based generative engine that adds to the original frame instead of replacing it, can smooth motion to 50 or 60 fps, and saves MP4, ProRes 422 HQ or lossless FFV1. It's $129 once, or $19 a month if you only need it for a while. If you mainly finish commercial work and want dozens of model choices, Topaz is the stronger fit. See also [Phoenix vs Topaz](https://getphoenixlabs.com/topaz-video-ai-alternative) and [SeedVR2 alternatives](https://getphoenixlabs.com/seedvr2-alternative).
 
 ## Questions
 
@@ -3892,7 +3918,7 @@ Phoenix Upscaler runs its full generative engine on AMD Radeon cards on Windows 
 
 ### Is there a good Topaz Video alternative without a subscription?
 
-Yes. Phoenix Upscaler is $129 once with every update included. Video2X is free. The Phoenix vs Topaz page compares the two in detail.
+Yes. Phoenix Upscaler can be bought once for $129 with every update included. Video2X is free. The Phoenix vs Topaz page compares the two in detail.
 
 ### Can AI upscaling make 480p look like real 4K?
 

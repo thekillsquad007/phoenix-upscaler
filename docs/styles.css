@@ -354,6 +354,10 @@ p { margin: 0 0 1em; }
 .price-eyebrow { color: var(--ink-faint); font-size: 14px; margin: 0 0 6px; }
 .price-amount { font-size: 3.1rem; font-weight: 700; letter-spacing: -0.03em; margin: 0 0 18px; }
 .price-amount span { font-size: 1rem; font-weight: 500; color: var(--ink-faint); margin-left: 9px; letter-spacing: 0; }
+.price-or { margin: -8px 0 20px; color: var(--ink-dim); }
+.price-or strong { color: var(--ink); }
+.price-card .btn-block + .btn-block { margin-top: 12px; }
+.price-try { margin: 16px 0 0; text-align: center; }
 .price-card ul { list-style: none; padding: 0; margin: 0 0 26px; display: grid; gap: 11px; }
 .price-card li { padding-left: 26px; position: relative; color: var(--ink-dim); font-size: 15.5px; }
 .price-card li::before {

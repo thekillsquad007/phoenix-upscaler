@@ -1,5 +1,5 @@
 ---
-title: "Topaz Video AI alternative: $129 once, no subscription"
+title: "Topaz Video AI alternative: buy it once for $129"
 description: "Topaz Video is now subscription-only at $299 a year. Phoenix Upscaler restores and upscales old video on your own PC for $129 once, updates included."
 url: https://getphoenixlabs.com/topaz-video-ai-alternative
 ---
@@ -10,15 +10,15 @@ Topaz alternative
 
 Topaz Video is a good tool. Since 2025 it's only sold as a subscription, and since September 2026 Topaz Labs has belonged to Adobe. If what you mostly need is to rescue old footage rather than finish commercial work, Phoenix Upscaler does that job on your own PC for $129, once, with every update included.
 
-Updated 17 December 2026
+Updated 23 December 2026
 
 ## Side by side
 
 |  | Phoenix Upscaler | Topaz Video |
 | --- | --- | --- |
-| Price | $129 once | $59 a month, or $299 a year |
+| Price | $129 once, or $19 a month | $59 a month, or $299 a year |
 | Owned by | Phoenix Labs, an independent company | Adobe, since September 2026 |
-| One-time licence | Yes. Every update included, nothing renews. | No. Subscription only since 2025. |
+| One-time licence | Yes, $129 with every update included. | No. Subscription only since 2025. |
 | Runs on | Windows and Linux | Windows and Mac |
 | Where the work happens | On your own PC. Nothing uploads. | On your own computer |
 | Built for | Old footage: tapes, DVDs, film scans, old phone clips | A wide pro toolkit: upscaling, frame interpolation, slow motion, stabilisation |
@@ -61,7 +61,7 @@ Yes. Adobe completed its purchase of Topaz Labs on 23 September 2026. Adobe says
 
 ### Is Phoenix Upscaler a subscription?
 
-No. It's $129 once, every future update is included, and you can install it on up to three of your own computers.
+It doesn't have to be. Buy it once for $129 with every future update, or pay $19 a month and cancel any time. Either way you can install it on up to three of your own computers.
 
 ### What PC do I need for Phoenix Upscaler?
 

@@ -1,6 +1,6 @@
 ---
 title: "Phoenix Editor: automatic video editing for streamers"
-description: "Phoenix Editor cuts dead air and filler words from long recordings and turns the best moments into captioned Shorts, on your own GPU. $99 with updates."
+description: "Phoenix Editor cuts dead air and filler words from long recordings and drafts captioned Shorts for you to pick from, on your own GPU. $99 with updates."
 url: https://getphoenixlabs.com/editor
 ---
 
@@ -8,7 +8,7 @@ url: https://getphoenixlabs.com/editor
 
 # Stop editing your VODs by hand.
 
-Phoenix Editor watches your Let's Play or stream recording, cuts the dead air and filler words, and turns your best moments into captioned, vertically-cropped Shorts automatically.
+Phoenix Editor watches your Let's Play or stream recording, cuts the dead air and filler words, and drafts captioned, vertical Shorts for you to pick from.
 
 Reacting to someone else's video? The [Reactor template](https://getphoenixlabs.com/editor#reactor) composites your cam over their footage, cuts your own dead air, and ducks their audio under your commentary — no manual timeline work.
 
@@ -40,7 +40,15 @@ Transcribes your recording, then removes silence, dead air and filler words auto
 
 ### Auto-generate Shorts
 
-Finds the moments worth a Short, in whole sentences, then builds the vertical clip for Shorts, TikTok or Reels. If you have a facecam, it sits on top with the gameplay underneath; if not, the crop follows the action. Captions are burned in a few words at a time.
+Suggests moments from across the recording, in whole sentences. Keep the ones you like, and it builds the vertical clip for Shorts, TikTok or Reels. If you have a facecam, it sits on top with the gameplay underneath; if not, the crop follows the action. Captions are burned in a few words at a time.
+
+### Tell it what to do
+
+Type “cut the first 2 minutes” or “make a Short from the bit about the dragon” and the edit is made. One Undo takes it back. The AI runs on your own computer, as an optional one-time 5 GB download.
+
+### Take over, or let it finish
+
+Let it do the tedious first cut and carry on yourself, or press one button and get the finished video and Shorts. You can also send the edit to Premiere Pro, DaVinci Resolve or Vegas, with subtitles.
 
 ### Reactor template
 
@@ -51,7 +59,7 @@ Give it your reaction cam and the source video. It composites your cam as a posi
 Hardware encode/decode and transcription on AMD (VAAPI/Vulkan) or NVIDIA (NVENC/CUDA) — picked automatically for your machine.
 
 1. 1 Drop in your recording (or your reaction cam + source, for Reactor).
-2. 2 Phoenix detects dead air, filler words and highlight moments.
+2. 2 Phoenix detects dead air, filler words and moments that could make a Short.
 3. 3 Review the detected cuts and Shorts before anything renders.
 4. 4 Render — GPU-accelerated, on your own machine.
 
@@ -59,7 +67,9 @@ Hardware encode/decode and transcription on AMD (VAAPI/Vulkan) or NVIDIA (NVENC/
 
 Phoenix Editor
 
-$99 first year
+$99once
+
+**or $12 a month**, cancel any time
 
 - Auto-cut long-form VODs.
 - Auto-generate captioned Shorts.
@@ -67,17 +77,17 @@ $99 first year
 - GPU-accelerated on AMD or NVIDIA.
 - Nothing uploads — runs on your machine.
 
-[Get Phoenix Editor](https://api.phoenixlabs.space/buy/editor)
+[Buy it once, $99](https://api.phoenixlabs.space/buy/editor) [Pay monthly, $12](https://api.phoenixlabs.space/buy/editor-monthly)
 
-**Try it free for 7 days first** — every feature unlocked, exports with no watermark, no card needed. After that it keeps working; exports just carry a small mark until you buy.
+**Try it free for 7 days first** — every feature unlocked, exports with no watermark, no card needed. After that it keeps working; exports just carry a small mark until you buy, and sending the edit to Premiere, Resolve or Vegas needs a licence.
 
-$99 once, with a full year of updates included. Nothing renews: you keep using it, full quality, no watermark, no expiry. Billed and handled by Creem.
+$99 once includes a full year of updates, and the app is yours to keep after that. $12 a month includes every update, renews until you cancel, and works until the end of the month you paid for. Monthly payments aren't refundable. Billed and handled by Creem.
 
 [Microsoft Store](https://apps.microsoft.com/detail/9PKDKHW5X0QN)[itch.io](https://phoenixlabsgames.itch.io/phoenix-editor)
 
-### Not a subscription trap
+### No subscription trap
 
-It runs on your own GPU, so you're not paying for our hosting or compute — $99 unlocks everything and includes a year of new detection models and templates (Reactor was the first). Nothing renews: Phoenix Editor keeps working exactly as it is, full quality, no watermark, forever.
+Buy it for $99 and it keeps working exactly as it is, full quality, no watermark, forever. Rather pay as you go? $12 a month, and you can cancel from your receipt whenever you like. Everything runs on your own GPU, so there are no upload limits or minutes to count on either plan.
 
 ### Same house rules
 
@@ -114,11 +124,11 @@ Yes. Phoenix Editor is available now for Windows and Linux, and on the Microsoft
 
 ### Can I try Phoenix Editor before buying?
 
-Yes. The first 7 days are a full free trial — every feature unlocked and exports carry no watermark, with no card required. After the trial Phoenix Editor keeps working; exports just carry a small “Made with Phoenix Editor” mark until you buy.
+Yes. The first 7 days are a full free trial — every feature unlocked and exports carry no watermark, with no card required. After the trial Phoenix Editor keeps working; exports just carry a small “Made with Phoenix Editor” mark until you buy, and sending the edit to Premiere, Resolve or Vegas needs a licence.
 
 ### Is this a subscription?
 
-It's a $99 one-time payment that includes a full year of updates. After that it keeps working exactly as it is: full quality, no watermark, no expiry.
+It's your choice. Pay $99 once, with a full year of updates, and it keeps working after that: full quality, no watermark, no expiry. Or pay $12 a month with every update included, and cancel any time.
 
 ### Does my footage get uploaded anywhere?
 

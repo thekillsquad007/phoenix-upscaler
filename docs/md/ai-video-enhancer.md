@@ -35,7 +35,7 @@ Online enhancers are easy, but you upload your video, wait in a queue, and usual
 
 ## Doing it with Phoenix
 
-[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) runs all four steps on your own Windows or Linux PC, on NVIDIA or AMD. It reads the clip, deinterlaces and cleans it only when needed, rebuilds detail up to 4K with a generative model that adds to the original frame, and can smooth motion to 50 or 60 fps. It saves MP4, ProRes 422 HQ or lossless FFV1. It costs $129 once, with no subscription.
+[Phoenix Upscaler](https://getphoenixlabs.com/upscaler) runs all four steps on your own Windows or Linux PC, on NVIDIA or AMD. It reads the clip, deinterlaces and cleans it only when needed, rebuilds detail up to 4K with a generative model that adds to the original frame, and can smooth motion to 50 or 60 fps. It saves MP4, ProRes 422 HQ or lossless FFV1. It costs $129 once, or $19 a month.
 
 ## Questions
 

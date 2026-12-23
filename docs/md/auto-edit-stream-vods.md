@@ -1,6 +1,6 @@
 ---
 title: "How to auto-edit stream VODs into YouTube videos and Shorts"
-description: "Editing a three-hour stream by hand takes a day. How to cut the dead air and filler words automatically and pull captioned Shorts out of the best moments."
+description: "Editing a three-hour stream by hand takes a day. How to cut the dead air and filler words automatically and draft captioned Shorts to pick from."
 url: https://getphoenixlabs.com/auto-edit-stream-vods
 ---
 
@@ -8,7 +8,7 @@ url: https://getphoenixlabs.com/auto-edit-stream-vods
 
 A three-hour stream holds maybe forty minutes worth watching and a handful of moments worth a Short. Finding them by hand is the part that burns streamers out. Here's how to hand that part to software, and what to still check yourself.
 
-Updated 12 December 2026
+Updated 22 December 2026
 
 [Try Phoenix Editor free](https://getphoenixlabs.com/editor#download)
 
@@ -39,7 +39,7 @@ Good auto-editors show you every cut before rendering. Spend five minutes here o
 
 ## Step 4: Shorts from the same pass
 
-The transcript also tells software where whole sentences start and end, so it can cut Shorts that don't start mid-word. Phoenix Editor picks the moments, crops them to vertical (your facecam on top, gameplay underneath if you have one), and burns in captions a few words at a time. You can trim each one or drop the ones you don't like.
+The transcript also tells software where whole sentences start and end, so it can cut Shorts that don't start mid-word. Phoenix Editor suggests moments, crops them to vertical (your facecam on top, gameplay underneath if you have one), and burns in captions a few words at a time. You can trim each one or drop the ones you don't like.
 
 ## Step 5: render on your own machine
 

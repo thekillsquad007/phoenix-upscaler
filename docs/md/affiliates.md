@@ -8,7 +8,7 @@ Affiliates
 
 # Earn 35% when you send someone to Phoenix Upscaler
 
-Phoenix Upscaler restores old video on the buyer's own PC for $129, once. There's no subscription to talk anyone into, and it's an easy thing to show: a before and after sells it in ten seconds. You get $45 for every licence sold through your link.
+Phoenix Upscaler restores old video on the buyer's own PC for $129 once, or $19 a month. It's an easy thing to show: a before and after sells it in ten seconds. You get $45 for every one-time licence sold through your link.
 
 Last updated 27 November 2026.
 
@@ -22,7 +22,7 @@ Last updated 27 November 2026.
 | Phoenix Upscaler Business | $299 once | 30%, about $90 |
 | Phoenix Editor | $99 once | 25% of the first payment |
 
-Commission is worked out on the price before sales tax.
+Commission is paid on the one-time licences, worked out on the price before sales tax.
 
 ## How it works
 
@@ -44,7 +44,7 @@ The biggest group of buyers isn't tape collectors. It's people with blurry phone
 
 ## What to say about it
 
-- **$129 once, no subscription.** Topaz Video costs $299 a year.
+- **$129 once, or $19 a month.** Topaz Video costs $299 a year or $59 a month.
 - **It runs on your own PC.** Videos never leave the computer. It works on NVIDIA and AMD graphics cards.
 - **The free download restores 60-second clips** (with a small watermark), so people can check it on their own footage first.
 - **Old VHS, camcorder, DVD and phone video.** It cleans up noise, fixes interlacing and upscales to 1080p.
@@ -70,7 +70,7 @@ No. If you make videos or write reviews and want to show it properly, email us a
 
 ### What happens if someone asks for a refund?
 
-The commission on that order is cancelled. The app comes with a 14-day refund, so that's the window where it can happen.
+The commission on that order is cancelled. The one-time licence comes with a 14-day refund, so that's the window where it can happen.
 
 ### Can I buy through my own link?
 

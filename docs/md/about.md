@@ -8,7 +8,7 @@ About Phoenix Labs
 
 # Why Phoenix exists
 
-Phoenix Labs makes video tools that bring old footage back without charging you rent for them. It was started by a computer science engineering graduate who'd rather stay anonymous. This is how it began, in their own words.
+Phoenix Labs makes video tools that bring old footage back, and you can buy them once and keep them. It was started by a computer science engineering graduate who'd rather stay anonymous. This is how it began, in their own words.
 
 ## Where it started
 
@@ -34,7 +34,7 @@ A lot of what people bring to Phoenix is the only recording of a moment that mat
 
 ## How that shaped Phoenix
 
-- **Pay once.** [Phoenix Upscaler](https://getphoenixlabs.com/upscaler) is $129, one time, with every future update. No subscription and no credits.
+- **Pay once.** [Phoenix Upscaler](https://getphoenixlabs.com/upscaler) is $129, one time, with every future update. If you only need it for a month, it's $19. No credits.
 - **Use the computer you already have.** It runs on NVIDIA and AMD graphics cards, on Windows and Linux. Getting AMD right took a lot of work, because not everyone owns the card the tutorials assume.
 - **No suitable computer? Pay per clip.** [Cloud Restore](https://getphoenixlabs.com/studio) runs the same restoration on our GPUs. You see the price in dollars before you pay, and a job that fails is refunded.
 - **Your footage is yours.** The desktop app never uploads anything. Cloud uploads are deleted automatically and never used to train a model.

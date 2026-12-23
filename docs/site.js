@@ -59,7 +59,7 @@ const withCreemRef = (url) => {
   return u.toString();
 };
 
-for (const [attr, url] of [["data-ls-checkout", withCreemRef(LEMON_CHECKOUT_URL)], ["data-ls-checkout-editor", withCreemRef(LEMON_EDITOR_CHECKOUT_URL)], ["data-ls-checkout-business", withCreemRef(LEMON_BUSINESS_CHECKOUT_URL)], ["data-ls-checkout-local-ai", withCreemRef(LOCAL_AI_CHECKOUT_URL)]]) {
+for (const [attr, url] of [["data-ls-checkout", withCreemRef(LEMON_CHECKOUT_URL)], ["data-ls-checkout-monthly", withCreemRef(`${LEMON_CHECKOUT_URL}-monthly`)], ["data-ls-checkout-editor-monthly", withCreemRef(`${LEMON_EDITOR_CHECKOUT_URL}-monthly`)], ["data-ls-checkout-business-monthly", withCreemRef(`${LEMON_BUSINESS_CHECKOUT_URL}-monthly`)], ["data-ls-checkout-editor", withCreemRef(LEMON_EDITOR_CHECKOUT_URL)], ["data-ls-checkout-business", withCreemRef(LEMON_BUSINESS_CHECKOUT_URL)], ["data-ls-checkout-local-ai", withCreemRef(LOCAL_AI_CHECKOUT_URL)]]) {
   document.querySelectorAll(`[${attr}]`).forEach((btn) => {
     if (!url) return;
     btn.href = url;

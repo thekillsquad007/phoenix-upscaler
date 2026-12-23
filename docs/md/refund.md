@@ -6,15 +6,19 @@ url: https://getphoenixlabs.com/refund
 
 # Refund Policy
 
-Last updated 27 November 2026.
+Last updated 23 December 2026.
 
-## Phoenix Upscaler ($129, Business $299)
+## Phoenix Upscaler, one-time licence ($129, Business $299)
 
 If Phoenix Upscaler doesn’t work for you, email us within **14 days** of purchase for a full refund. This covers the personal and the Business licence. There’s a free trial on short clips so you can confirm it runs on your machine before buying, but we’ll still honour the 14-day window if something goes wrong.
 
-## Phoenix Editor ($99)
+## Phoenix Editor, one-time licence ($99)
 
 If Phoenix Editor doesn’t work for you, email us within **14 days** of purchase for a full refund.
+
+## Monthly licences (Upscaler, Business and Editor)
+
+Monthly payments aren't refundable, including for part of a month or time you didn't use. You can try both apps free before you subscribe, and cancel any time: you won't be charged again, and the licence works until the end of the month you've paid for. If you were charged twice or charged after cancelling, email us and we'll refund that payment. This doesn't affect any refund rights you have by law.
 
 ## Phoenix Motion desktop ($49 for two years)
 

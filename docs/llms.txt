@@ -1,6 +1,6 @@
 # Phoenix Labs
 
-> Phoenix Labs makes video software. Phoenix Upscaler is an AI video upscaler that restores and upscales old video on your own PC for a one-time $129. Phoenix Cloud Restore does the same restoration on our GPUs, paid per clip. Phoenix Motion turns a still image into a five-second video with sound, paid per clip online, or runs on your own 8 GB NVIDIA or AMD graphics card with the desktop app ($49 for two years). Phoenix Editor is an automatic video editor that cuts long streams and recordings into edits and captioned Shorts, $99 with a year of updates. Nothing is sold as a subscription, and nothing uses credits.
+> Phoenix Labs makes video software. Phoenix Upscaler is an AI video upscaler that restores and upscales old video on your own PC for $129 once or $19 a month. Phoenix Cloud Restore does the same restoration on our GPUs, paid per clip. Phoenix Motion turns a still image into a five-second video with sound, paid per clip online, or runs on your own 8 GB NVIDIA or AMD graphics card with the desktop app ($49 for two years). Phoenix Editor is an automatic video editor that cuts long streams and recordings into edits and captioned Shorts, $99 with a year of updates. Nothing is sold as a subscription, and nothing uses credits.
 
 Prices are in US dollars. Payments are handled by Creem, the Merchant of Record. Support: support@phoenixlabs.space. Instagram: https://www.instagram.com/phoenixlabs.space/
 
@@ -24,7 +24,7 @@ The full text of every page, in one file: https://getphoenixlabs.com/llms-full.t
 
 - What it fixes: VHS, Hi8 and MiniDV tapes, DVDs, 8mm and Super 8 film scans, phone video from the 2010s, old uploads, gameplay and webcam recordings. It removes noise, deinterlaces combed motion and rebuilds detail lost to compression, with output up to 4K.
 - Where it runs: Windows 10 and 11, and Linux, on your own graphics card. On Windows any modern card works; Generative, the mode that rebuilds the most detail, needs a stronger NVIDIA or AMD card. Video never leaves your computer, and it works offline once activated. There is no macOS version; Mac users can use Cloud Restore.
-- Price: $129 once. Every future update is included, nothing renews, and it installs on up to three of your own computers. That Personal licence covers your own and your family's footage, including a channel that earns money. Paid work on other people's footage (transfer services, videographers) needs the Business licence: $299 once, five computers, priority support. The free download restores 60-second clips with a small watermark. Refundable within 14 days.
+- Price: $129 once with every future update included, or $19 a month, cancel any time. Either way it installs on up to three of your own computers. That Personal licence covers your own and your family's footage, including a channel that earns money. Paid work on other people's footage (transfer services, videographers) needs the Business licence: $299 once, five computers, priority support. The free download restores 60-second clips with a small watermark. One-time licences are refundable within 14 days; monthly payments are not.
 - Opens MP4, MOV, MKV and AVI.
 - Microsoft Store: https://apps.microsoft.com/detail/9MZ5X1KL22NF (Windows 10 and 11, 64-bit; free trial, $129 licence bought from Phoenix Labs).
 - itch.io: https://phoenixlabsgames.itch.io/phoenix-upscaler (Windows and Linux installers; $129 licence, free trial).
@@ -57,9 +57,9 @@ The full text of every page, in one file: https://getphoenixlabs.com/llms-full.t
 
 ## Phoenix Editor (desktop, automatic editing for streamers)
 
-- For streamers, Let's Players and reaction channels: cuts dead air and filler words from long recordings, finds highlight moments and turns them into captioned vertical Shorts, and composites reaction videos with the Reactor template.
+- For streamers, Let's Players and reaction channels: cuts dead air and filler words from long recordings, drafts captioned vertical Shorts for you to pick from, and composites reaction videos with the Reactor template.
 - Where it runs: Windows 10 and 11, and Linux (.deb and .rpm), GPU-accelerated on AMD and NVIDIA. A macOS version is planned. Footage is not uploaded.
-- Price: $99 once, including a year of updates. Nothing renews; the app keeps working after that year. 7-day free trial with every feature and no watermark.
+- Price: $99 once, including a year of updates (the app keeps working after that year), or $12 a month with every update, cancel any time. 7-day free trial with every feature and no watermark.
 - [Phoenix Editor](https://getphoenixlabs.com/editor)
 - Microsoft Store: https://apps.microsoft.com/detail/9PKDKHW5X0QN (Windows 10 and 11, 64-bit; 7-day free trial, $99 licence bought from Phoenix Labs).
 - itch.io: https://phoenixlabsgames.itch.io/phoenix-editor (Windows and Linux; $99 licence, 7-day free trial).

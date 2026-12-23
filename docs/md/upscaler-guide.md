@@ -145,7 +145,7 @@ A long restore writes large intermediates. Phoenix cleans them when a job finish
 
 - **Nothing is uploaded.** Restoration happens on your own GPU. Phoenix contacts the internet to check for updates (and download them) and to validate your licence, and for nothing else. Your video never leaves the machine.
 - **The trial restores 60-second clips** with a watermark, so you can see exactly what your own footage looks like before paying. Generative is included in the trial too.
-- **One payment, $129.** No subscription, no per-clip charge, no export limit. Updates are included.
+- **$129 once, or $19 a month.** No per-clip charge, no export limit. Updates are included.
 - **Your originals are never modified.** Every restore writes a new file.
 - **No gaming PC?** The [cloud studio](https://getphoenixlabs.com/studio) runs the same engine on rented GPUs, priced per clip, with the price shown before you pay.
 
@@ -165,7 +165,7 @@ A Windows 10/11 or Linux PC. On Windows, any modern graphics card with 4 GB of v
 
 ### Is there a free trial, and what does it cost?
 
-The free trial restores 60-second clips with a watermark, so you can see your own footage before paying. Generative is included in the trial too. Phoenix Upscaler is $129 once, with no subscription, no per-clip charge, no export limit, and updates included.
+The free trial restores 60-second clips with a watermark, so you can see your own footage before paying. Generative is included in the trial too. Phoenix Upscaler is $129 once, or $19 a month if you only need it for a while, with no per-clip charge, no export limit, and updates included.
 
 ### Does Phoenix Upscaler upload my video?
 

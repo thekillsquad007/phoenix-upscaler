@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="assets/brand/products/upscaler-touch.png" />
 <meta name="theme-color" content="#0b0c0e" />
   <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=a6b6a0db" />
+  <link rel="stylesheet" href="styles.css?v=f97ec3ed" />
 <link rel="manifest" href="site.webmanifest" />
 <script type="application/ld+json">
 {
@@ -49,6 +49,32 @@
           "price": "129",
           "priceCurrency": "USD",
           "url": "https://getphoenixlabs.com/upscaler#price"
+        },
+        {
+          "@type": "Offer",
+          "name": "Personal licence, monthly",
+          "price": "19",
+          "priceCurrency": "USD",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "19",
+            "priceCurrency": "USD",
+            "billingDuration": "P1M"
+          },
+          "url": "https://getphoenixlabs.com/upscaler#price"
+        },
+        {
+          "@type": "Offer",
+          "name": "Business licence, monthly",
+          "price": "39",
+          "priceCurrency": "USD",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "39",
+            "priceCurrency": "USD",
+            "billingDuration": "P1M"
+          },
+          "url": "https://getphoenixlabs.com/upscaler#business"
         },
         {
           "@type": "Offer",
@@ -92,7 +118,7 @@
           "name": "Is this a subscription?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. You pay $129 once and it's yours, including every update afterwards. Nothing expires, nothing renews."
+            "text": "Only if you want it to be. Pay $129 once and it's yours, including every update afterwards. Or pay $19 a month and cancel any time: it works until the end of the month you paid for, then goes back to the free trial."
           }
         },
         {
@@ -238,7 +264,7 @@
 
   <section class="strip">
     <div><strong>Nothing uploads.</strong> Your video stays on your machine.</div>
-    <div><strong>No subscription.</strong> Pay once, keep it.</div>
+    <div><strong>Own it for $129.</strong> Or pay $19 a month.</div>
     <div><strong>Runs on your own GPU.</strong> NVIDIA or AMD. No gaming PC? Use the <a href="/studio">cloud studio</a>.</div>
   </section>
 
@@ -445,34 +471,41 @@
   </section>
 
   <section id="price" class="section">
-    <h2>One price</h2>
+    <h2>Own it, or pay by the month</h2>
     <div class="price-wrap">
       <div class="price-card">
         <p class="price-eyebrow">Phoenix Upscaler</p>
         <p class="price-amount">$129<span>once</span></p>
+        <p class="price-or"><strong>or $19 a month</strong>, cancel any time</p>
         <ul>
-          <li>Yours permanently. Nothing renews.</li>
+          <li>Buy it once and it's yours for good.</li>
           <li>Every future update included, free.</li>
           <li>No watermark, any clip length.</li>
           <li>Upscale up to 4K resolution.</li>
           <li>Install on 3 of your own computers.</li>
-          <li>Works offline once activated.</li>
+          <li>Works offline. The monthly plan checks in once a month.</li>
         </ul>
-        <a class="btn btn-lg btn-block" id="buyBtn" href="https://api.phoenixlabs.space/buy/upscaler" data-ls-checkout>Buy Phoenix, $129</a>
-        <a class="btn btn-ghost btn-block" href="https://github.com/thekillsquad007/phoenix-upscaler/releases/latest" data-download-latest="upscaler">Or try it free first</a>
-        <p class="fineprint">Card payment handled by Creem. Your key arrives by email immediately.</p>
+        <a class="btn btn-lg btn-block" id="buyBtn" href="https://api.phoenixlabs.space/buy/upscaler" data-ls-checkout>Buy it once, $129</a>
+        <a class="btn btn-ghost btn-block" href="https://api.phoenixlabs.space/buy/upscaler-monthly" data-ls-checkout-monthly>Pay monthly, $19</a>
+        <p class="price-try"><a href="https://github.com/thekillsquad007/phoenix-upscaler/releases/latest" data-download-latest="upscaler">Try it free first</a></p>
+        <p class="fineprint">Same app either way. The monthly plan renews at $19 until you cancel, and works until the end of the month you paid for. Monthly payments aren't refundable. Card payment handled by Creem. Your key arrives by email immediately.</p>
         <div class="store-links"><a class="store-chip" href="https://apps.microsoft.com/detail/9MZ5X1KL22NF" target="_blank" rel="noopener"><img class="" src="assets/brand/platforms/microsoft-store.svg" alt="" width="20" height="20" aria-hidden="true" loading="lazy">Microsoft Store</a><a class="store-chip" href="https://phoenixlabsgames.itch.io/phoenix-upscaler" target="_blank" rel="noopener"><img class="" src="assets/brand/platforms/itch-io.svg" alt="" width="20" height="20" aria-hidden="true" loading="lazy">itch.io</a></div>
       </div>
       <div class="price-aside">
+        <h3>Which one?</h3>
+        <p>
+          One box of tapes to get through? Take a month. If you'll still be using it
+          after half a year, buying it once is cheaper.
+        </p>
         <h3 id="business">Restoring footage for clients?</h3>
         <p>
           The Business licence is for paid work on other people's footage:
-          transfer services, videographers, archivists. Same app, $299 once,
-          on up to five computers, with priority email support. Your own and
-          your family's videos are covered by the $129 licence, including a
+          transfer services, videographers, archivists. Same app, $299 once
+          or $39 a month, on up to five computers, with priority email support. Your own and
+          your family's videos are covered by the personal licence, including a
           channel that earns money.
         </p>
-        <p><a class="btn btn-ghost" href="mailto:support@phoenixlabs.space" data-ls-checkout-business>Buy Business, $299</a></p>
+        <p><a class="btn btn-ghost" href="mailto:support@phoenixlabs.space" data-ls-checkout-business>Buy Business, $299</a> <a class="btn btn-ghost" href="https://api.phoenixlabs.space/buy/upscaler-business-monthly" data-ls-checkout-business-monthly>Business monthly, $39</a></p>
         <h3>Try it first</h3>
         <p>
           The free download restores 60-second clips with a small watermark, with
@@ -566,7 +599,7 @@
       </details>
       <details>
         <summary>Is this a subscription?</summary>
-        <p>No. You pay $129 once and it's yours, including every update afterwards. Nothing expires, nothing renews.</p>
+        <p>Only if you want it to be. Pay $129 once and it's yours, including every update afterwards. Or pay $19 a month and cancel any time: it works until the end of the month you paid for, then goes back to the free trial.</p>
       </details>
       <details>
         <summary>What files can it open?</summary>
@@ -621,6 +654,6 @@
   <div class="foot-legal"><span>© 2026 Phoenix Labs</span><span>Payments handled by Creem, our Merchant of Record.</span></div>
 </footer>
 
-<script src="site.js?v=af3a29dd"></script>
+<script src="site.js?v=2fd4b9ca"></script>
 <!--/email_off--></body>
 </html>
